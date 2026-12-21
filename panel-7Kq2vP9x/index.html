@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>مدیر کل</title>
+<meta name="claude:search" content="نمونهٔ قابل کلیک پنل مدیر کل سایت موبایل‌تست: ورود با لینک مخفی و کد پیامکی، فروشندگان و اشتراک‌ها، تأیید مدارک و تیک آبی، تعرفه‌ها، کاتالوگ، منوهای کشویی، منابع قیمت، پوسترها و شهرهای اصفهان، سفارش‌ها، شکایات، پیامک و امنیت.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eef7f4,#0b1614);--card:light-dark(#ffffff,#13221f);--ink:light-dark(#10241f,#e7f2ef);--mute:light-dark(#5f7671,#93aaa4);
+--line:light-dark(#e2ece9,#22352f);--deep:light-dark(#0e4d43,#0e4d43);--teal:light-dark(#139a83,#2cc3a8);--mint:light-dark(#dff3ee,#17332d);
+--coral:#f07a5c;--coralbg:light-dark(#fde9e3,#3a221c);--up:light-dark(#c4412b,#ff8a73);--down:light-dark(#0f8a5f,#4fd39c);--sun:#f3c74b;--sunbg:light-dark(#fff6da,#3a3218)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Vazirmatn,Tahoma,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+input,select,textarea{font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;min-height:44px}
+textarea{width:100%;min-height:150px;resize:vertical}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+a{color:var(--teal)}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:0;font-weight:800}
+h2{font-size:18px;margin:0 0 12px;font-weight:700}
+h3{font-size:15px;margin:0 0 8px}
+
+.side{background:var(--deep);color:#e6f6f2;padding:20px 14px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:4px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;padding:4px 10px 18px}
+.logo i{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#3fd6b8,#139a83);display:grid;place-items:center;font-style:normal}
+.logo small{display:block;font-weight:400;font-size:12px;opacity:.75}
+.nav a{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;padding:10px 12px;border-radius:12px;min-height:44px;opacity:.85}
+.nav a:hover{background:rgba(255,255,255,.08);opacity:1}
+.nav a.on{background:#dff3ee;color:#0e4d43;opacity:1;font-weight:700}
+.nav svg{width:20px;height:20px;flex:none}
+.navh{font-size:12px;opacity:.6;padding:14px 12px 4px}
+.side .demo{margin-top:auto;background:rgba(255,255,255,.08);border-radius:16px;padding:14px;font-size:13px}
+.side .demo b{display:block;font-size:15px;margin-bottom:4px}
+.main{padding:18px clamp(14px,3vw,32px) 60px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.fx{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+.fx span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;white-space:nowrap}
+.fx b{margin-inline-start:6px}
+.ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;position:relative}
+.ib svg{width:20px;height:20px}
+.dot{position:absolute;top:9px;left:11px;width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.avatar{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 4px 4px 14px;font-size:14px}
+.avatar i{width:36px;height:36px;border-radius:50%;background:var(--mint);color:var(--deep);display:grid;place-items:center;font-style:normal;font-weight:800}
+.ticker{background:var(--deep);color:#e6f6f2;border-radius:14px;padding:8px 14px;font-size:13px;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;animation:tk 60s linear infinite}
+@keyframes tk{from{transform:translateX(-30%)}to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.head p{margin:6px 0 0;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 6px 24px -14px rgba(14,77,67,.25)}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.kpi .v{font-size:28px;font-weight:800;line-height:1.2}
+.kpi .s{font-size:13px;color:var(--mute)}
+.kpi.peach{background:linear-gradient(160deg,var(--coralbg),var(--card) 70%)}
+.kpi.mint{background:linear-gradient(160deg,var(--mint),var(--card) 70%)}
+.kpi.sun{background:linear-gradient(160deg,var(--sunbg),var(--card) 70%)}
+.btn{border:0;border-radius:999px;padding:10px 18px;min-height:44px;background:var(--deep);color:#fff;font-weight:700;display:inline-flex;align-items:center;gap:8px;justify-content:center}
+.btn.c{background:var(--coral)}
+.btn.g{background:var(--mint);color:var(--deep)}
+.btn.o{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:13px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;min-height:38px;font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.chip small{background:var(--mint);color:var(--deep);border-radius:999px;padding:0 8px;font-size:12px}
+.chip.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.chip.on small{background:rgba(255,255,255,.2);color:#fff}
+.seg{display:inline-flex;background:var(--mint);border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;border-radius:999px;padding:6px 14px;min-height:36px;font-size:14px;color:var(--deep)}
+.seg button.on{background:var(--deep);color:#fff}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1;min-width:200px;position:relative}
+.search input{width:100%;padding-inline-start:40px;border-radius:999px}
+.search svg{position:absolute;right:14px;top:12px;width:20px;height:20px;color:var(--mute)}
+.tag{font-size:12px;border-radius:999px;padding:2px 10px;display:inline-block;white-space:nowrap;font-weight:500}
+.t-up{background:var(--coralbg);color:var(--up)}
+.t-dn{background:var(--mint);color:var(--down)}
+.t-n{background:var(--line);color:var(--mute)}
+.t-sun{background:var(--sunbg);color:#9a7400}
+.up{color:var(--up)}.dn{color:var(--down)}.mu{color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:500;color:var(--mute);text-align:start;padding:8px 10px;background:var(--bg);font-size:13px}
+th:first-child{border-radius:0 10px 10px 0}th:last-child{border-radius:10px 0 0 10px}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--mint)}
+.scroll{overflow-x:auto}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.prod{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.pc{text-align:start;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:6px;position:relative}
+.pc:hover{border-color:var(--teal)}
+.pc .nm{font-weight:700}
+.pc .pr{font-size:20px;font-weight:800}
+.pin{position:absolute;left:12px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:16px}
+.pin.on{background:var(--sun);border-color:var(--sun)}
+.ph{width:46px;height:46px;border-radius:14px;background:var(--mint);display:grid;place-items:center;flex:none}
+.ph svg{width:24px;height:24px;color:var(--deep)}
+.row{display:flex;gap:10px;align-items:center}
+.sp{justify-content:space-between}
+.wrap{flex-wrap:wrap}
+.hbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.hbar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.modal{position:fixed;inset:0;background:rgba(6,30,26,.45);display:none;align-items:flex-start;justify-content:center;padding:24px 12px;overflow:auto;z-index:20}
+.modal.on{display:flex}
+.sheet{background:var(--bg);border-radius:26px;width:min(1080px,100%);padding:20px;display:flex;flex-direction:column;gap:16px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--deep);color:#fff;padding:12px 20px;border-radius:999px;z-index:30;display:none}
+.toast.on{display:block}
+.steps{display:flex;align-items:center;gap:0}
+.steps div{flex:1;text-align:center;font-size:13px;color:var(--mute);position:relative}
+.steps div::before{content:"";display:block;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);background:var(--card);margin:0 auto 6px}
+.steps div.ok::before{background:var(--teal);border-color:var(--teal)}
+.steps div.cur{color:var(--ink);font-weight:700}
+.steps div.cur::before{border-color:var(--teal);box-shadow:inset 0 0 0 4px var(--card),inset 0 0 0 11px var(--teal)}
+.switch{position:relative;width:48px;height:28px;flex:none}
+.switch input{opacity:0;position:absolute;inset:0;margin:0;min-height:0;cursor:pointer}
+.switch span{position:absolute;inset:0;background:var(--line);border-radius:99px;transition:.2s;pointer-events:none}
+.switch span::after{content:"";position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}
+.switch input:checked+span{background:var(--teal)}
+.switch input:checked+span::after{right:23px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.lbl{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+.f{display:flex;flex-direction:column}
+.desk{display:grid;grid-template-columns:300px minmax(0,1fr) 300px;gap:16px;align-items:start}
+.dlist{max-height:72vh;overflow:auto;display:flex;flex-direction:column;gap:6px;padding:4px}
+.dlist button{text-align:start;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;display:flex;justify-content:space-between;gap:8px}
+.dlist button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.dlist button.on .mu{color:#cfe9e3}
+.a4{background:#fff;color:#14211e;border-radius:12px;padding:22px;box-shadow:0 10px 30px -18px rgba(0,0,0,.4);font-size:13px}
+.a4 table td,.a4 table th{color:#14211e;border-color:#e6e6e6}
+.a4 .tt{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-radius:10px;color:#fff;margin-bottom:12px}
+.feed{display:flex;flex-direction:column;gap:14px}
+.post{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px}
+.thumb{background:#fff;border-radius:12px;border:1px solid var(--line);padding:8px;font-size:10px;color:#333;line-height:1.5;height:170px;overflow:hidden}
+.thumb b{display:block;background:var(--deep);color:#fff;border-radius:6px;padding:2px 6px;margin-bottom:4px}
+.empty{text-align:center;color:var(--mute);padding:30px}
+.note{font-size:13px;color:var(--mute)}
+.mob{display:none}
+
+.hd{display:flex;align-items:center;gap:12px;padding:10px clamp(12px,2vw,24px);background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;flex-wrap:wrap}
+.hd .logo{color:var(--ink);text-decoration:none;padding:0}
+.hd .logo i{color:#fff}
+.hs{flex:1;min-width:220px;max-width:460px}
+.hs kbd{position:absolute;left:12px;top:10px;border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--mute)}
+.tools{display:flex;gap:4px}
+.tools a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:var(--deep);text-decoration:none}
+.tools a:hover,.tools a.on{background:var(--mint)}
+.tools svg{width:21px;height:21px}
+:root[data-theme=dark] .tools a,.tools a{color:var(--teal)}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--teal)}
+.live i{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.2)}
+.avatar{text-decoration:none;color:inherit;padding:8px 14px;gap:8px}
+.fxs{background:var(--deep);color:#e6f6f2;display:flex;gap:22px;flex-wrap:wrap;align-items:center;padding:8px clamp(12px,2vw,24px);font-size:14px}
+.fxs b{font-size:16px;margin:0 6px;color:#fff}
+.fxs .r{margin-inline-start:auto;opacity:.8;font-size:13px}
+.fxs a{color:#9ff0dc}
+.main{padding:16px clamp(12px,2vw,24px) 60px}
+/* desk */
+.dk{display:grid;grid-template-columns:330px minmax(0,1fr) 300px;gap:14px;align-items:start}
+.dk>.card{padding:14px}
+.dsel{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dsel select{width:100%;border-radius:999px}
+.ditems{max-height:calc(100vh - 290px);min-height:420px;overflow:auto;margin:8px -6px 0;padding:0 6px}
+.di{width:100%;text-align:start;border:0;border-bottom:1px solid var(--line);background:none;padding:12px 10px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;border-inline-start:3px solid transparent}
+.di.on{background:var(--mint);border-inline-start-color:var(--teal);border-radius:10px}
+.di .n{font-weight:700}.di .p{font-weight:800;text-align:left}
+.di .m{font-size:12px;color:var(--mute)}.di .c{font-size:12px;text-align:left}
+.ctabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.ctab{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:8px;text-align:center;line-height:1.4}
+.ctab b{display:block;font-size:15px}.ctab small{color:var(--mute)}
+.ctab.on{background:var(--deep);color:#fff;border-color:var(--deep)}.ctab.on small{color:#cfe9e3}
+.cdot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line);vertical-align:middle;margin-inline-end:4px}
+.pt td{padding:8px 6px;text-align:center}.pt td:first-child{text-align:start}
+.pt td.sel{background:color-mix(in srgb,var(--teal) 7%,transparent)}
+.pt td.lo{background:color-mix(in srgb,var(--teal) 18%,transparent);color:var(--down);font-weight:800;position:relative}
+.pt td.sec{background:var(--sunbg)}
+.pt .pv{font-weight:700;display:block;border:0;background:none;width:100%;padding:0}
+.pt .dd{font-size:11px;color:var(--mute)}
+.kf{position:absolute;top:2px;right:2px;font-size:10px;background:var(--teal);color:#fff;border-radius:6px;padding:0 5px}
+.slogo{width:30px;height:30px;border-radius:8px;display:inline-grid;place-items:center;color:#fff;font-weight:800;font-size:13px;margin-inline-start:8px;vertical-align:middle;float:left}
+.info{background:var(--bg);border-radius:12px;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
+.ic2{border:0;background:none;color:var(--mute);width:30px;height:30px;border-radius:8px}
+.ic2:hover{background:var(--mint);color:var(--deep)}
+.ptabs{display:flex;background:var(--bg);border-radius:12px;padding:4px;margin-bottom:12px}
+.ptabs button{flex:1;border:0;background:none;border-radius:9px;padding:6px;min-height:36px}
+.ptabs button.on{background:var(--card);font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.mstate{display:flex;height:12px;gap:3px;margin:10px 0 6px}.mstate i{border-radius:99px}
+.feedi{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}.chk input{min-height:0;width:16px;height:16px}
+@media(max-width:1250px){.dk{grid-template-columns:300px minmax(0,1fr)}.dk>.pl{grid-column:1/-1}.ditems{max-height:60vh}}
+@media(max-width:820px){.dk{grid-template-columns:1fr}.ditems{max-height:300px;min-height:0}.tools{order:5;width:100%;overflow-x:auto}.hs{order:4;max-width:none}.avatar span{display:none}}
+@media(max-width:1180px){.desk{grid-template-columns:260px minmax(0,1fr)}.desk>.pulse{grid-column:1/-1}}
+@media(max-width:900px){
+.app{grid-template-columns:1fr}
+.side{position:sticky;top:0;height:auto;z-index:10;flex-direction:row;align-items:center;padding:8px 10px;overflow-x:auto;gap:4px}
+.side .logo{padding:0 4px;font-size:15px}.side .logo small,.navh,.side .demo{display:none}
+.nav{display:flex;gap:4px}.nav a{white-space:nowrap;padding:8px 12px}
+.desk{grid-template-columns:1fr}.dlist{max-height:260px}
+.post{grid-template-columns:1fr}.thumb{height:120px}
+}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+
+/* compact */
+body{font-size:13.5px}
+input,select,textarea{font-size:14px;min-height:38px;padding:6px 10px}
+.btn{min-height:38px;padding:7px 14px;font-size:13.5px}.btn.sm{min-height:32px;padding:4px 10px;font-size:12.5px}
+.chip{min-height:32px;padding:3px 11px;font-size:13px}
+.seg button{min-height:30px;padding:3px 11px;font-size:13px}
+.card{padding:14px;border-radius:18px}
+h1{font-size:clamp(22px,3vw,30px)}h2{font-size:15.5px;margin-bottom:10px}
+.hd{padding:7px clamp(10px,1.6vw,20px);gap:10px}
+.logo{font-size:16px}.logo i{width:30px;height:30px}
+.ib{width:38px;height:38px}.tools a{width:36px;height:36px}.tools svg{width:19px;height:19px}
+.avatar{padding:6px 12px;font-size:13px}
+.fxs{padding:6px clamp(10px,1.6vw,20px);font-size:13px}.fxs b{font-size:14px}
+.main{padding:12px clamp(10px,1.6vw,20px) 40px;gap:12px}
+.ticker{padding:5px 12px;font-size:12px;border-radius:10px}
+.dk{grid-template-columns:290px minmax(0,1fr) 270px;gap:12px}
+.dk>.card{padding:12px}
+.di{padding:8px;font-size:13px}.di .p{font-size:13px}
+.ditems{max-height:calc(100vh - 250px)}
+.ctab{padding:5px;border-radius:11px;font-size:12.5px}.ctab b{font-size:13.5px}
+.pt td{padding:6px 4px;font-size:13px}.slogo{width:26px;height:26px;font-size:12px}
+.kpi .v{font-size:22px}
+.ph{width:38px;height:38px}
+td{padding:8px}
+.info{padding:6px 10px;font-size:13px}
+.ptabs button{min-height:30px;font-size:13px}
+@media(max-width:1250px){.dk{grid-template-columns:270px minmax(0,1fr)}}
+@media(max-width:820px){.dk{grid-template-columns:1fr}}
+
+[hidden]{display:none!important}
+.switch{display:inline-block;vertical-align:middle}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100%}
+.side .logo i{width:36px;height:36px;border-radius:12px;background:var(--teal);display:grid;place-items:center;font-style:normal}
+.side .logo small{display:block;font-size:12px;font-weight:400;opacity:.7}
+.nav{display:flex;flex-direction:column;gap:2px}
+.nav a{min-height:40px;padding:8px 12px}
+.nb{margin-inline-start:auto;background:var(--coral);color:#fff;border-radius:999px;font-size:11.5px;padding:0 8px;line-height:20px}
+.side .out{margin-top:auto;background:transparent;border:1px solid rgba(255,255,255,.25);color:#e6f6f2;border-radius:12px;padding:8px;min-height:40px}
+.slogo{float:none;margin:0;flex:none;border-radius:10px}
+.mu{color:var(--mute)}
+.t-blue{background:#e3f2fd;color:#1565c0}
+.btn.danger{background:var(--up);color:#fff}.btn.danger.o{background:transparent;color:var(--up);border-color:var(--up)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.todo{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;text-decoration:none;color:inherit;border:1px solid var(--line);margin-bottom:8px}
+.todo:hover{background:var(--mint)}.todo b{font-size:20px;color:var(--coral);min-width:30px}.todo span:nth-child(2){flex:1}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:12px 0}
+.doc{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:6px;font-size:13px;text-align:center}
+.doc:hover{border-color:var(--teal)}
+.ch2{display:inline-flex;align-items:center;gap:4px;background:var(--mint);color:var(--deep);border-radius:999px;padding:3px 4px 3px 12px;font-size:13.5px}
+.ch2 button{border:0;background:transparent;color:inherit;width:26px;height:26px;border-radius:50%;padding:0;font-size:12px}
+.ch2 button:hover{background:rgba(0,0,0,.08)}
+h3{font-size:14.5px;margin:10px 0 6px}
+.topad{display:block;color:#fff;text-decoration:none;text-align:center;padding:10px 14px;border-radius:12px;font-weight:700;min-height:44px}
+.posters{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.pcard{border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;background:var(--card)}
+.pcard.off{opacity:.55}
+.pst{aspect-ratio:3/1;border-radius:12px;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:10px 14px;gap:2px}
+.pst b{font-size:15px}.pst span{font-size:12px;opacity:.85}
+.tops{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,120px),1fr));gap:10px}
+.topc{border:1px solid var(--line);border-radius:14px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;font-size:13.5px}
+.cities{display:flex;flex-wrap:wrap;gap:6px}
+.cityc{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13.5px;cursor:pointer}
+.cityc input{min-height:0;width:16px;height:16px;margin:0}
+.cityc.on{background:var(--mint);border-color:var(--teal);color:var(--deep)}
+.kpi .v small{font-size:13px;font-weight:400}
+body.locked{overflow:hidden}
+#login{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;background:radial-gradient(circle at 30% 20%,var(--mint),var(--bg) 60%)}
+.urlbar{direction:ltr;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13.5px;color:var(--mute);display:flex;gap:8px;align-items:center}
+.urlbar b{color:var(--ink);font-weight:500}
+#lgbox{background:var(--card);border-radius:24px;padding:26px;width:min(400px,100%);display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 60px rgba(14,77,67,.12)}
+#lgbox h1{font-size:24px}#lgbox .note{margin:0}
+@media(max-width:900px){.app{grid-template-columns:1fr}.side{position:sticky;top:0;height:auto;z-index:10;flex-direction:row;align-items:center;padding:8px 10px;overflow-x:auto;gap:4px}.side .logo{padding:0 6px}.side .logo small{display:none}.nav{flex-direction:row}.navh{display:none}.nav a{white-space:nowrap}.side .out{margin:0;white-space:nowrap}.side>*,.nav a{flex:none}.nav a{min-height:38px}.side .logo>div{white-space:nowrap}}
+
+</style>
+</head>
+<body>
+<div id="login" hidden><div class="urlbar">🔒 <b id="lgurl"></b></div><div id="lgbox"></div><p class="note" style="max-width:400px;text-align:center">در نسخهٔ واقعی این آدرس جایی لینک نمی‌شود، در گوگل ثبت نمی‌شود و هر آدرس دیگری «پیدا نشد» نشان می‌دهد.</p></div>
+<div class="app" id="app" hidden>
+<aside class="side"><div class="logo"><i>م</i><div>موبایل‌تست<small>پنل مدیر کل</small></div></div><nav class="nav" id="nav" aria-label="بخش‌ها"></nav><button class="out" data-a="logout">خروج</button></aside>
+<main class="main" id="view"></main>
+</div>
+<div class="modal" id="modal"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const fa=n=>Math.round(n).toLocaleString('fa-IR');
+const faN=n=>Number(n).toLocaleString('fa-IR',{useGrouping:false});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),2200)};
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('adm_'+k));localStorage.setItem('adm_'+k,JSON.stringify(v))}catch(e){return null}};
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const readImg=(file,max,cb)=>{if(!file)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.85))};im.onerror=()=>toast('این فایل عکس نیست');im.src=r.result};r.readAsDataURL(file)};
+const TICK=(z=16)=>`<svg viewBox="0 0 24 24" width="${z}" height="${z}" style="vertical-align:-3px;flex:none" role="img" aria-label="تأییدشده"><path fill="#1d9bf0" d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.4 13 2.1 9.8l3-1.7.9-3.3 3.4.4z"/><path d="M7.5 12.2l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const sw=(attr,on,label)=>`<span class="switch"><input type="checkbox" ${attr} ${on?'checked':''} aria-label="${esc(label)}"><span></span></span>`;
+const SECRET='x-admin-7Kq2vP9';
+const ISF=['اصفهان','کاشان','خمینی‌شهر','نجف‌آباد','شاهین‌شهر','شهرضا','فولادشهر','بهارستان','مبارکه','آران و بیدگل','گلپایگان','زرین‌شهر','درچه','فلاورجان','نطنز','اردستان','نائین','خوانسار','سمیرم','فریدون‌شهر','دهاقان','تیران','چادگان','زواره','کوهپایه','ورزنه','میمه','بوئین‌میاندشت','گز','دولت‌آباد','خور','هرند','ابریشم','قهدریجان','سده لنجان','کلیشاد'];
+const COLS=['#139a83','#0e4d43','#f07a5c','#3d7be0','#8a5cd6','#d6a10f','#d24f7a','#2c8f4e','#5b6b8c','#c4412b'];
+const SHOPNAMES=['موبایل کیاتک','موبایل آریا','دیجی‌فون','همراه‌شاپ','تک‌لند','موبایل پارسه','فون‌سرا','کیان‌تل','موبایل ستاره','موبایل نوین','جانبی‌سنتر','تعمیرات سامان','موبایل امید','گلکسی‌شاپ','اپل‌کده نقش جهان','لوازم جانبی رها','تعمیرات فوری پارس','موبایل سپاهان','هوم‌فون','موبایل البرز','دیجی‌کاشان','موبایل زاینده‌رود','فون‌کالا','تعمیرات اطلس'];
+const SLUGS=['kiateck','arya','digiphone','hamrah-shop','tekland','parseh','fonsara','kiantel','setareh','novin','janebi-center','saman-repair','omid','galaxyshop','applekade','raha-acc','pars-repair','sepahan','homefone','alborz','digikashan','zayanderud','fonkala','atlas-repair'];
+
+/* ---------- داده‌های نمونه ---------- */
+const mkSellers=()=>SHOPNAMES.map((n,i)=>{const type=/تعمیرات/.test(n)?'تعمیرات':/جانبی/.test(n)?'لوازم جانبی':'موبایل';const st=i===3?'suspended':[7,15,21].includes(i)?'expired':[19,22].includes(i)?'trial':'active';
+ return{id:i+1,name:n,slug:SLUGS[i],type,city:i<14?'اصفهان':ISF[1+(i%9)],owner:'مالک '+(i+1),tel:'۰۹۱۳۰۰۰'+faN(1000+i*37).slice(-4),plan:st==='trial'?'آزمایشی':i%3===0?'سه‌ماهه':'ماهانه',days:st==='expired'?0:st==='trial'?2:Math.floor(3+rnd()*80),status:st,
+  ver:[0,1,2,4,6,8,10,13,16].includes(i)?'verified':[5,11,14,20].includes(i)?'pending':i===9?'rejected':'none',users:1+(i%4===0?1:0)+(i%7===0?1:0),items:Math.floor(6+rnd()*25),orders:Math.floor(rnd()*40),rating:+(3.6+rnd()*1.4).toFixed(1),joined:['۱۴۰۵/۰۲/۱۱','۱۴۰۵/۰۴/۰۳','۱۴۰۵/۰۶/۱۹','۱۴۰۵/۰۸/۲۷','۱۴۰۵/۰۹/۱۸'][i%5],col:COLS[i%COLS.length],showOn:st==='active'||st==='trial',last:['همین الان','۱۰ دقیقه پیش','۱ ساعت پیش','دیروز','۳ روز پیش'][i%5]}});
+const DEF={
+ plans:[{k:'m1',name:'ماهانه',days:30,price:2990000,on:true},{k:'m3',name:'سه‌ماهه',days:90,price:7990000,on:true},{k:'m12',name:'سالانه',days:365,price:27900000,on:false}],
+ extraUser:990000,trialDays:2,freeAnalyses:2,analysisPrice:5000,maxItems:30,
+ sources:[['دیجی‌کالا',true,'ok',3,1840],['تکنولایف',true,'ok',5,1210],['موبایل ۱۴۰',true,'ok',4,980],['کیان دیجیتال',true,'warn',38,760],['ایران‌رهنما',true,'ok',6,690],['همراه مکانیک',false,'off',0,0],['سایت ترب (مقایسه)',true,'err',125,0],['لیست همکار بازار اصفهان',true,'ok',12,430]].map(([n,on,st,m,c],i)=>({id:i,n,on,st,m,c,partner:i===7})),
+ channels:[['پخش البرز موبایل','تلگرام',8],['پخش سپهر','تلگرام',6],['پخش اطلس','بله',5],['پخش تک‌سان','ایتا',4],['همراه پخش اصفهان','تلگرام',9],['پخش رایان جانبی','واتساپ',3],['پخش آرمان قطعات','بله',2]].map(([n,p,d],i)=>({id:i,n,p,d,on:i!==5,last:['۵ دقیقه پیش','۲۰ دقیقه پیش','۱ ساعت پیش','۲ ساعت پیش','۱۲ دقیقه پیش','دیروز','۳ ساعت پیش'][i]})),
+ aiMonth:{pages:2412,cost:5420000,seller:318},
+ catalog:[['Galaxy A07','phone','Samsung','۶۴ گیگ · رم ۴',['مشکی','سبز','بنفش']],['Galaxy A17','phone','Samsung','۱۲۸ گیگ · رم ۶',['مشکی','آبی','خاکستری']],['Galaxy A56','phone','Samsung','۲۵۶ گیگ · رم ۸',['مشکی','صورتی','خاکستری']],['Galaxy S25 FE','phone','Samsung','۲۵۶ گیگ · رم ۸',['مشکی','آبی','سفید']],['iPhone 16','phone','Apple','۱۲۸ گیگ',['مشکی','سفید','صورتی','سبز','آبی']],['iPhone 17 Pro','phone','Apple','۲۵۶ گیگ',['نقره‌ای','نارنجی','سرمه‌ای']],['Redmi Note 15','phone','Xiaomi','۲۵۶ گیگ · رم ۸',['مشکی','آبی','بنفش']],['Poco X7 Pro','phone','Xiaomi','۵۱۲ گیگ · رم ۱۲',['مشکی','زرد','سبز']],['Honor X7c','phone','Honor','۲۵۶ گیگ · رم ۸',['مشکی','سبز','سفید']],['Redmi Pad 2','tablet','Xiaomi','۱۲۸ گیگ · رم ۶',['خاکستری','سبز']],['Galaxy Watch7','watch','Samsung','۴۴ میلی‌متر',['سبز','نقره‌ای']],['AirPods 4 ANC','audio','Apple','نویز کنسلینگ',['سفید']],['Redmi Buds 6','audio','Xiaomi','بی‌سیم',['سفید','مشکی']],['PowerCore 20000','power','Anker','۲۰ وات',['مشکی']],['Samsung 25W Adapter','charger','Samsung','Type-C',['سفید','مشکی']],['LCD Galaxy A15','parts','Samsung','سرویس‌پک',['مشکی']]].map(([n,cat,b,spec,colors],i)=>({id:i,n,cat,b,spec,colors,on:i!==12,shops:Math.floor(8+rnd()*40)})),
+ newq:[['Galaxy A27','Samsung','phone','دیجی‌کالا، تکنولایف'],['Redmi Note 15 Pro 5G','Xiaomi','phone','دیجی‌کالا'],['Honor X9d','Honor','phone','موبایل ۱۴۰'],['iPad Air M3','Apple','tablet','تکنولایف'],['Redmi Watch 6','Xiaomi','watch','کیان دیجیتال']].map(([n,b,cat,src],i)=>({id:i,n,b,cat,src})),
+ cats:[['phone','گوشی موبایل',true],['tablet','تبلت',true],['watch','ساعت و مچ‌بند',true],['audio','هندزفری و هدفون',true],['power','پاوربانک',true],['charger','شارژر و آداپتور',true],['holder','هولدر',true],['flash','فلش و رم',true],['gadget','گجت',true],['console','کنسول بازی',true],['parts','قطعات تعمیرات',true],['used','کارکرده',true]],
+ dd:{brands:{'Samsung':['Galaxy S25 Ultra','Galaxy S25','Galaxy A56','Galaxy A36','Galaxy A17','Galaxy A07'],'Apple':['iPhone 17 Pro Max','iPhone 17 Pro','iPhone 17','iPhone 16','iPhone 15','iPhone 13','iPhone 11'],'Xiaomi':['Redmi Note 15 Pro','Redmi Note 15','Poco X7 Pro','Poco F7','Redmi 15C'],'Honor':['Honor 400','Honor X9c','Honor X7c'],'Nokia':['Nokia 105','Nokia 3210']},
+  storage:['۸ گیگ','۱۶ گیگ','۳۲ گیگ','۶۴ گیگ','۱۲۸ گیگ','۲۵۶ گیگ','۵۱۲ گیگ','۱ ترابایت'],ram:['۲ گیگ','۳ گیگ','۴ گیگ','۶ گیگ','۸ گیگ','۱۲ گیگ','۱۶ گیگ'],
+  colors:['مشکی','سفید','نقره‌ای','خاکستری','طلایی','آبی','سبز','بنفش','صورتی','قرمز','زرد','تیتانیوم طبیعی'],cond:['در حد نو (آک)','خیلی تمیز','تمیز با خط و خش جزئی','معمولی','ضربه‌خورده'],
+  box:['کارتن و لوازم کامل','کارتن و شارژر','فقط کارتن','فقط شارژر','بدون کارتن و لوازم'],accType:['قاب و کاور','گلس و محافظ صفحه','شارژر و آداپتور','کابل شارژ','هندزفری و هدفون','پاوربانک','هولدر','رم و فلش','اسپیکر'],
+  partType:['ال‌سی‌دی و تاچ','باتری','درب پشت','دوربین','برد شارژ','فلت','اسپیکر'],quality:['اورجینال','اورجینال شرکتی','سرویس‌پک','درجه یک','های‌کپی']},
+ topad:{on:true,text:'جشنوارهٔ زمستانه: تا ۱۵٪ تخفیف هندزفری و ساعت هوشمند در فروشگاه‌های عضو',link:'https://www.mobiletest.ir/c-audio',img:null,bg:'#f07a5c'},
+ posters:[['گلکسی S25 FE رسید','https://www.mobiletest.ir/p-3','#0e4d43'],['آیفون ۱۷ پرو با گارانتی','https://www.mobiletest.ir/p-5','#3d7be0'],['هفتهٔ هندزفری و ایرپاد','https://www.mobiletest.ir/c-audio','#8a5cd6'],['ارزان‌ترین گوشی‌های اقتصادی','https://www.mobiletest.ir/c-phone','#139a83'],['خرید اقساطی با اسنپ‌پی','https://www.mobiletest.ir/snappay','#d24f7a'],['گوشی کارکردهٔ تست‌شده','https://www.mobiletest.ir/c-used','#d6a10f']].map(([t,l,c],i)=>({id:i,t,l,c,img:null,on:true,from:'۱۴۰۵/۰۹/۱۵',to:i<3?'۱۴۰۵/۱۰/۱۵':'—',clicks:Math.floor(300+rnd()*2500)})),
+ topMode:'auto',topPick:[1,2,3,5,7,9,11],
+ cities:ISF.map((c,i)=>({c,on:i<20})),
+ orders:[['MT-10582','موبایل کیاتک',41200000,'کارت‌به‌کارت','receipt'],['MT-10577','دیجی‌فون',268000000,'کارت‌به‌کارت','paid'],['MT-10571','موبایل آریا',48600000,'اسنپ‌پی','sent'],['MT-10566','تک‌لند',72300000,'اسنپ‌پی','sent'],['MT-10560','فون‌سرا',3800000,'کارت‌به‌کارت','dispute'],['MT-10554','همراه‌شاپ',121500000,'کارت‌به‌کارت','cancel'],['MT-10549','موبایل ستاره',9400000,'اسنپ‌پی','sent'],['MT-10541','موبایل کیاتک',146100000,'کارت‌به‌کارت','sent']].map(([code,shop,amt,m,st],i)=>({code,shop,amt,m,st,buyer:'خریدار '+(i+1),t:['امروز ۱۴:۱۰','امروز ۱۲:۴۰','امروز ۱۱:۰۲','دیروز ۲۱:۱۵','دیروز ۱۸:۳۰','دیروز ۱۰:۰۵','۲ روز پیش','۳ روز پیش'][i]})),
+ reports:[['فون‌سرا','کالا بعد از پرداخت ارسال نشد','فاکتور ۱۰۴۲','open'],['موبایل پارسه','قیمت در مغازه با قیمت سایت فرق داشت','بدون خرید','open'],['همراه‌شاپ','فروشگاه فاکتور نمی‌دهد','خرید بدون فاکتور','review'],['موبایل نوین','برخورد نامناسب فروشنده','بدون خرید','closed']].map(([shop,r,ord,st],i)=>({id:i,shop,r,ord,st,by:'خریدار '+(20+i),t:['امروز','امروز','دیروز','۴ روز پیش'][i]})),
+ sms:[{to:'همهٔ فروشندگان فعال',txt:'به‌روزرسانی جدید: بخش حسابداری و فاکتور به پنل اضافه شد.',n:21,t:'۱۴۰۵/۰۹/۲۰'},{to:'اشتراک رو به پایان',txt:'اشتراک شما تا ۳ روز دیگر تمام می‌شود. برای تمدید وارد پنل شوید.',n:4,t:'۱۴۰۵/۰۹/۱۸'}],
+ auto:{expire3:true,newOrder:true,verDone:true,receipt:true},
+ admins:[{n:'مدیر کل (شما)',role:'owner',last:'همین الان',on:true},{n:'پشتیبان ۱',role:'support',last:'۲ ساعت پیش',on:true},{n:'اپراتور محتوا',role:'content',last:'دیروز',on:false}],
+ sec:{otp:true,ips:['5.160.0.0/16 (اینترنت مغازه)','185.120.0.0/16 (موبایل شما)'],ipOn:false,timeout:30,captcha:true},
+ log:[['ورود به پنل','مدیر کل','همین الان'],['تأیید مدارک «تک‌لند»','مدیر کل','دیروز ۱۸:۲۰'],['تغییر پوستر ۲','اپراتور محتوا','دیروز ۱۲:۰۵'],['تعلیق «همراه‌شاپ» به‌خاطر شکایت','مدیر کل','۲ روز پیش'],['تمدید دستی اشتراک «موبایل ستاره»','پشتیبان ۱','۳ روز پیش'],['ورود ناموفق (رمز اشتباه) از IP ناشناس','—','۳ روز پیش']].map(([a,w,t])=>({a,w,t}))};
+
+const A=store('s1')||Object.assign(JSON.parse(JSON.stringify(DEF)),{sellers:mkSellers()});
+if(!A.pays)A.pays=A.sellers.filter(s=>s.plan!=='آزمایشی').slice(0,14).map((s,i)=>({id:'TX-'+(58210-i*7),shop:s.name,what:i%4===3?'کاربر اضافه':i%5===4?'شارژ کیف پول':'تمدید '+s.plan,amt:i%4===3?A.extraUser:i%5===4?200000*(1+i%3):s.plan==='سه‌ماهه'?7990000:2990000,gw:i%3===0?'زرین‌پال':'به‌پرداخت ملت',st:i===6?'fail':'ok',t:['امروز ۱۳:۲۰','امروز ۰۹:۴۵','دیروز ۲۲:۱۰','دیروز ۱۷:۳۰','دیروز ۱۱:۰۵','۲ روز پیش','۲ روز پیش','۳ روز پیش','۳ روز پیش','۴ روز پیش','۵ روز پیش','۵ روز پیش','۶ روز پیش','۷ روز پیش'][i]}));
+const CITYCODES=["اصفهان", "کاشان", "خمینی\u200cشهر", "نجف\u200cآباد", "شاهین\u200cشهر", "شهرضا", "فولادشهر", "بهارستان", "مبارکه", "زرین\u200cشهر", "سده لنجان", "فلاورجان", "قهدریجان", "درچه", "کلیشاد", "گلپایگان", "خوانسار", "دولت\u200cآباد", "سمیرم", "دهاقان", "نطنز", "بادرود", "اردستان", "نائین", "کوهپایه", "آران و بیدگل", "تیران", "علویجه", "داران", "فریدون\u200cشهر", "چادگان", "بوئین و میاندشت", "میمه", "گز", "حبیب\u200cآباد", "ورزنه", "هرند", "خور", "اژیه", "ابریشم", "باغ\u200cبهادران", "زواره"];
+const faD=v=>String(v).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);const codeFmt=c=>faD(c.slice(0,2)+'-'+c.slice(2,4)+'-'+c.slice(4));
+const cityCode=c=>String(Math.max(0,CITYCODES.indexOf(c))+1).padStart(2,'0');
+A.sellers.forEach((s,i)=>{if(!s.code)s.code='31'+cityCode(s.city)+String(Math.floor(((i+7)*2654435761)%1e6)).padStart(6,'0')});
+const save=()=>store('s1',A);
+const sById=id=>A.sellers.find(s=>s.id===id);
+const CATN=Object.fromEntries(DEF.cats.map(c=>[c[0],c[1]]));
+const STN={active:['فعال','t-dn'],trial:['آزمایشی','t-sun'],expired:['منقضی','t-up'],suspended:['معلق','t-up']};
+const VERN={verified:['تیک آبی','t-blue'],pending:['در انتظار بررسی','t-sun'],none:['مدارک ارسال نشده','t-n'],rejected:['رد شده','t-up']};
+const ORDN={receipt:['منتظر تأیید رسید','t-sun'],paid:['پرداخت‌شده','t-dn'],sent:['ارسال‌شده','t-n'],dispute:['اختلاف','t-up'],cancel:['لغو شده','t-n']};
+const ROLES={owner:'مدیر کل (همهٔ دسترسی‌ها)',support:'پشتیبان (فروشندگان، سفارش‌ها، شکایات)',content:'اپراتور محتوا (پوسترها، کاتالوگ)'};
+const I={
+ dash:'<rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/>',
+ sellers:'<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/>',
+ verify:'<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+ plans:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>',
+ catalog:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/>',
+ lists:'<path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>',
+ sources:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',
+ site:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><rect x="6" y="12" width="5" height="5" rx="1"/><path d="M14 13h4M14 16h3"/>',
+ orders:'<path d="M3 4h2l2.5 11h11L21 7H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
+ reports:'<path d="M4 4h16v12H8l-4 4z"/><path d="M12 7v4M12 13.5v.5"/>',
+ sms:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+ sec:'<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/>'};
+const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
+const NAV=[['اصلی',[['dash','داشبورد']]],['فروشندگان',[['sellers','فروشندگان و اشتراک‌ها'],['verify','مدارک و تیک آبی'],['plans','تعرفه‌ها و پرداخت‌ها']]],['داده‌ها',[['catalog','کاتالوگ کالاها'],['lists','منوهای کشویی'],['sources','منابع قیمت و لیست پخش']]],['سایت خریداران',[['site','صفحهٔ اول، پوستر، شهرها'],['orders','سفارش‌های آنلاین'],['reports','شکایات']]],['سیستم',[['sms','پیامک و اعلان'],['sec','امنیت و مدیران']]]];
+const badge=k=>{const n=k==='verify'?A.sellers.filter(s=>s.ver==='pending').length:k==='reports'?A.reports.filter(r=>r.st!=='closed').length:k==='orders'?A.orders.filter(o=>o.st==='dispute').length:k==='catalog'?A.newq.length:0;return n?`<b class="nb">${fa(n)}</b>`:''};
+const renderNav=()=>{const cur=(location.hash.slice(1)||'dash').split('/')[0];$('#nav').innerHTML=NAV.map(([h,items])=>`<div class="navh">${h}</div>`+items.map(([k,l])=>`<a href="#${k}" class="${cur===k?'on':''}" ${cur===k?'aria-current="page"':''}>${ico(k)}<span>${l}</span>${badge(k)}</a>`).join('')).join('')};
+const head=(t,p,extra='')=>`<div class="head"><div><h1>${t}</h1>${p?`<p>${p}</p>`:''}</div>${extra}</div>`;
+const kpi=(s,v,cls='',sub='')=>`<div class="card kpi ${cls}"><div class="s">${s}</div><div class="v">${v}</div>${sub?`<div class="s">${sub}</div>`:''}</div>`;
+const tag=([t,c])=>`<span class="tag ${c}">${t}</span>`;
+const slogo=(s,z=34)=>`<span class="slogo" style="width:${z}px;height:${z}px;background:${s.col}">${esc(s.name.replace('موبایل ','')[0])}</span>`;
+
+/* ---------- views ---------- */
+const UI=store('ui')||{sq:'',sst:'all',stype:'all',sver:'all',ost:'all',brand:'Samsung',ddk:'storage'};const saveUI=()=>store('ui',UI);
+const V={};
+V.dash=()=>{const act=A.sellers.filter(s=>s.status==='active').length,trial=A.sellers.filter(s=>s.status==='trial').length,exp7=A.sellers.filter(s=>s.status==='active'&&s.days<=7),pend=A.sellers.filter(s=>s.ver==='pending').length;
+ const rev=A.pays.filter(p=>p.st==='ok').reduce((a,p)=>a+p.amt,0);const months=[['تیر',38],['مرداد',52],['شهریور',61],['مهر',74],['آبان',88],['آذر',96]];const mx=Math.max(...months.map(m=>m[1]));
+ const todo=[[pend,'مدارک منتظر بررسی','#verify'],[A.newq.length,'مدل جدید منتظر تأیید در کاتالوگ','#catalog'],[A.reports.filter(r=>r.st==='open').length,'شکایت باز','#reports'],[A.orders.filter(o=>o.st==='dispute').length,'سفارش دارای اختلاف','#orders'],[exp7.length,'اشتراک که تا ۷ روز دیگر تمام می‌شود','#sellers'],[A.sources.filter(s=>s.st==='err').length,'منبع قیمت با خطا','#sources']].filter(x=>x[0]);
+ return head('داشبورد','نمای کلی سایت: فروشندگان، درآمد، کارهای منتظر شما.')+
+ `<div class="grid g4">${kpi('مشترک فعال',fa(act),'mint',`${fa(trial)} آزمایشی · ${fa(A.sellers.length)} کل`)}${kpi('درآمد ۷ روز اخیر',fa(rev)+' <small>تومان</small>','peach')}${kpi('سفارش آنلاین امروز',fa(A.orders.filter(o=>o.t.startsWith('امروز')).length),'',`${fa(A.orders.filter(o=>o.t.startsWith('امروز')).reduce((a,o)=>a+o.amt,0))} تومان`)}${kpi('هزینهٔ هوش مصنوعی این ماه',fa(A.aiMonth.cost)+' <small>تومان</small>','sun',`${fa(A.aiMonth.pages)} صفحهٔ خوانده‌شده`)}</div>
+ <div class="grid g2"><div class="card"><h2>کارهای منتظر شما</h2>${todo.length?todo.map(([n,t,h])=>`<a class="todo" href="${h}"><b>${fa(n)}</b><span>${t}</span><span class="mu">←</span></a>`).join(''):'<div class="empty">کاری منتظر نیست</div>'}</div>
+ <div class="card"><h2>رشد مشترک‌ها (۶ ماه اخیر)</h2><svg viewBox="0 0 360 170" width="100%" role="img" aria-label="نمودار رشد مشترک‌ها">${months.map(([m,v],i)=>{const h=v/mx*120;const x=20+i*56;return`<rect x="${x}" y="${140-h}" width="34" height="${h}" rx="6" fill="${i===5?'#f07a5c':'#139a83'}"/><text x="${x+17}" y="${134-h}" text-anchor="middle" font-size="12" fill="currentColor">${fa(v)}</text><text x="${x+17}" y="160" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${m}</text>`}).join('')}</svg></div></div>
+ <div class="grid g2"><div class="card"><h2>آخرین پرداخت‌ها</h2><table><tbody>${A.pays.slice(0,5).map(p=>`<tr><td><b>${esc(p.shop)}</b><div class="mu" style="font-size:12px">${esc(p.what)} · ${p.t}</div></td><td class="num">${fa(p.amt)}</td><td>${p.st==='ok'?tag(['موفق','t-dn']):tag(['ناموفق','t-up'])}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card"><h2>آخرین فعالیت‌ها</h2><table><tbody>${A.log.slice(0,5).map(l=>`<tr><td>${esc(l.a)}<div class="mu" style="font-size:12px">${esc(l.w)}</div></td><td class="mu" style="white-space:nowrap">${l.t}</td></tr>`).join('')}</tbody></table></div></div>`};
+
+V.sellers=()=>{const q=UI.sq.trim();const L=A.sellers.filter(s=>(UI.sst==='all'||s.status===UI.sst)&&(UI.stype==='all'||s.type===UI.stype)&&(UI.sver==='all'||s.ver===UI.sver)&&(!q||s.name.includes(q)||s.code.includes(q.replace(/[۰-۹]/g,x=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(x)).replace(/\D/g,'')||'x')||s.slug.includes(q.toLowerCase())||s.tel.includes(q)));
+ const sel=(id,k,opts)=>`<select id="${id}" data-ui="${k}" aria-label="فیلتر">${opts.map(([v,t])=>`<option value="${v}" ${UI[k]===v?'selected':''}>${t}</option>`).join('')}</select>`;
+ return head('فروشندگان و اشتراک‌ها','همهٔ فروشگاه‌های عضو. تمدید، تعلیق، تغییر تعرفه، مخفی کردن ویترین و ورود به پنل فروشنده برای پشتیبانی.',`<button class="btn c" data-a="newseller">+ فروشندهٔ جدید</button>`)+
+ `<div class="grid g4">${kpi('فعال',fa(A.sellers.filter(s=>s.status==='active').length),'mint')}${kpi('آزمایشی',fa(A.sellers.filter(s=>s.status==='trial').length),'sun')}${kpi('منقضی',fa(A.sellers.filter(s=>s.status==='expired').length),'peach')}${kpi('معلق',fa(A.sellers.filter(s=>s.status==='suspended').length))}</div>
+ <div class="card"><div class="row wrap" style="margin-bottom:10px"><input id="sq" value="${esc(UI.sq)}" placeholder="جستجوی نام، لینک، کد ۱۰ رقمی یا موبایل" style="flex:1;min-width:200px" aria-label="جستجو">
+  ${sel('f1','sst',[['all','همهٔ وضعیت‌ها'],['active','فعال'],['trial','آزمایشی'],['expired','منقضی'],['suspended','معلق']])}${sel('f2','stype',[['all','همهٔ صنف‌ها'],['موبایل','موبایل‌فروشی'],['لوازم جانبی','لوازم جانبی'],['تعمیرات','تعمیرات']])}${sel('f3','sver',[['all','تیک آبی: همه'],['verified','دارای تیک آبی'],['pending','در انتظار بررسی'],['none','بدون مدارک'],['rejected','رد شده']])}</div>
+ <div class="scroll"><table class="stack"><thead><tr><th>فروشگاه</th><th>صنف و شهر</th><th>تعرفه</th><th>باقی‌مانده</th><th>وضعیت</th><th>ویترین</th><th></th></tr></thead><tbody>
+ ${L.map(s=>`<tr><td data-l="فروشگاه"><div class="row">${slogo(s)}<div><b>${esc(s.name)}</b> ${s.ver==='verified'?TICK():''}<div class="mu" style="font-size:12px;direction:ltr;text-align:right">/${esc(s.slug)} · ${codeFmt(s.code)}</div></div></div></td><td data-l="صنف و شهر">${s.type}<div class="mu" style="font-size:12px">${esc(s.city)}</div></td><td data-l="تعرفه">${s.plan}<div class="mu" style="font-size:12px">${fa(s.users)} کاربر</div></td>
+  <td data-l="باقی‌مانده" class="num">${s.status==='expired'?'—':`<b class="${s.days<=7?'up':''}">${fa(s.days)} روز</b>`}</td><td data-l="وضعیت">${tag(STN[s.status])}</td><td data-l="ویترین">${fa(s.items)} محصول</td><td><button class="btn o sm" data-a="seller" data-v="${s.id}">مدیریت</button></td></tr>`).join('')||'<tr><td colspan="7"><div class="empty">فروشگاهی پیدا نشد</div></td></tr>'}
+ </tbody></table></div></div>`};
+const sellerSheet=id=>{const s=sById(id);
+ return`<div class="row sp"><div class="row">${slogo(s,48)}<div><h2 style="margin:0">${esc(s.name)} ${s.ver==='verified'?TICK(18):''}</h2><div class="mu" style="direction:ltr;text-align:right">www.mobiletest.ir/${esc(s.slug)}</div></div></div><button class="btn o" data-a="close">بستن</button></div>
+ <div class="grid g4">${kpi('وضعیت',tag(STN[s.status]))}${kpi('روز باقی‌مانده',s.status==='expired'?'۰':fa(s.days),s.days<=7?'peach':'mint')}${kpi('محصول ویترین',fa(s.items)+' <small>از '+fa(A.maxItems)+'</small>')}${kpi('سفارش آنلاین',fa(s.orders),'',`امتیاز ${s.rating.toLocaleString('fa-IR')}`)}</div>
+ <div class="grid g2"><div class="card"><h2>مشخصات</h2><table><tbody>${[['کد فروشگاه',codeFmt(s.code)],['صاحب فروشگاه',s.owner],['موبایل',s.tel],['صنف',s.type],['شهر',s.city],['تعرفه',s.plan],['تعداد کاربر',fa(s.users)],['تاریخ عضویت',s.joined],['آخرین ورود',s.last],['تیک آبی',VERN[s.ver][0]]].map(([k,v])=>`<tr><td class="mu">${k}</td><td><b>${esc(v)}</b></td></tr>`).join('')}</tbody></table></div>
+ <div class="card" style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0">اقدام‌ها</h2>
+  <div class="row wrap"><select id="ext" aria-label="مدت تمدید"><option value="30">۳۰ روز</option><option value="90">۹۰ روز</option><option value="7">۷ روز (هدیه)</option></select><button class="btn" data-a="extend" data-v="${s.id}">تمدید دستی</button></div>
+  <div class="row wrap"><select id="plan" aria-label="تعرفه">${A.plans.map(p=>`<option ${s.plan===p.name?'selected':''}>${p.name}</option>`).join('')}<option ${s.plan==='آزمایشی'?'selected':''}>آزمایشی</option></select><button class="btn o" data-a="setplan" data-v="${s.id}">تغییر تعرفه</button></div>
+  <div class="row wrap"><button class="btn o" data-a="users" data-v="${s.id}" data-d="1">+ کاربر اضافه</button><button class="btn o" data-a="users" data-v="${s.id}" data-d="-1" ${s.users<=1?'disabled':''}>− کاربر</button></div>
+  <label class="row">${sw(`data-a2="showon" data-v="${s.id}"`,s.showOn,'نمایش ویترین')} ویترین در سایت خریداران نمایش داده شود</label>
+  <div class="row wrap"><button class="btn o" data-a="impersonate" data-v="${s.id}">ورود به پنل فروشنده (پشتیبانی)</button><button class="btn o" data-a="smsone" data-v="${s.id}">پیامک به فروشنده</button></div>
+  ${s.status==='suspended'?`<button class="btn" data-a="suspend" data-v="${s.id}" data-d="0">رفع تعلیق</button>`:`<button class="btn danger" data-a="suspend" data-v="${s.id}" data-d="1">تعلیق فروشگاه</button>`}
+  <p class="note" style="margin:0">با تعلیق، پنل فروشنده بسته و ویترینش از سایت خریداران حذف می‌شود. همهٔ اقدام‌ها در «گزارش فعالیت» ثبت می‌شوند.</p></div></div>`};
+const newSellerSheet=()=>`<div class="row sp"><h2 style="margin:0">فروشندهٔ جدید</h2><button class="btn o" data-a="close">بستن</button></div>
+ <div class="card"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px">
+ <div class="f"><label class="lbl" for="ns-n">نام فروشگاه</label><input id="ns-n" placeholder="مثلاً موبایل مهر"></div>
+ <div class="f"><label class="lbl" for="ns-s">لینک اختصاصی</label><input id="ns-s" placeholder="mehr" style="direction:ltr"></div>
+ <div class="f"><label class="lbl" for="ns-t">موبایل صاحب فروشگاه</label><input id="ns-t" inputmode="numeric" placeholder="۰۹۱۳…"></div>
+ <div class="f"><label class="lbl" for="ns-ty">صنف</label><select id="ns-ty"><option>موبایل</option><option>لوازم جانبی</option><option>تعمیرات</option></select></div>
+ <div class="f"><label class="lbl" for="ns-c">شهر</label><select id="ns-c">${A.cities.filter(c=>c.on).map(c=>`<option>${c.c}</option>`).join('')}</select></div>
+ <div class="f"><label class="lbl" for="ns-p">تعرفه</label><select id="ns-p"><option>آزمایشی</option>${A.plans.filter(p=>p.on).map(p=>`<option>${p.name}</option>`).join('')}</select></div></div>
+ <p class="note">رمز ورود برای فروشنده پیامک می‌شود. معمولاً فروشنده‌ها خودشان در سایت ثبت‌نام می‌کنند؛ این فرم برای ثبت دستی است.</p><button class="btn c" data-a="addseller">ثبت فروشنده</button></div>`;
+
+const DOCS=[['کارت ملی صاحب فروشگاه','#3d7be0'],['جواز کسب یا پروانهٔ صنفی','#139a83'],['سند یا اجاره‌نامهٔ محل','#8a5cd6'],['عکس تابلوی فروشگاه','#f07a5c']];
+const docThumb=(t,c)=>`<button class="doc" data-a="doc" data-t="${esc(t)}" aria-label="نمایش ${esc(t)}"><svg viewBox="0 0 120 80" width="100%" aria-hidden="true"><rect width="120" height="80" rx="8" fill="${c}" opacity=".15"/><rect x="10" y="12" width="34" height="42" rx="4" fill="${c}" opacity=".5"/><rect x="52" y="16" width="56" height="6" rx="3" fill="${c}" opacity=".6"/><rect x="52" y="28" width="44" height="6" rx="3" fill="${c}" opacity=".4"/><rect x="52" y="40" width="50" height="6" rx="3" fill="${c}" opacity=".4"/><rect x="10" y="62" width="98" height="6" rx="3" fill="${c}" opacity=".3"/></svg><span>${t}</span></button>`;
+V.verify=()=>{const P=A.sellers.filter(s=>s.ver==='pending'),Ve=A.sellers.filter(s=>s.ver==='verified');
+ return head('مدارک و تیک آبی','فروشنده مدارک را از پنل خودش می‌فرستد. بعد از تأیید شما، تیک آبی کنار اسمش در پنل، ویترین و لیست قیمت‌های سایت خریداران نمایش داده می‌شود.')+
+ `<div class="grid g4">${kpi('منتظر بررسی',fa(P.length),'sun')}${kpi('دارای تیک آبی',fa(Ve.length),'mint')}${kpi('رد شده',fa(A.sellers.filter(s=>s.ver==='rejected').length),'peach')}${kpi('بدون مدارک',fa(A.sellers.filter(s=>s.ver==='none').length))}</div>
+ ${P.length?P.map(s=>`<div class="card"><div class="row sp wrap"><div class="row">${slogo(s,42)}<div><b>${esc(s.name)}</b><div class="mu" style="font-size:13px">${esc(s.owner)} · ${esc(s.city)} · ارسال: امروز</div></div></div>${tag(VERN.pending)}</div>
+  <div class="docs">${DOCS.map(d=>docThumb(d[0],d[1])).join('')}</div>
+  <div class="row wrap"><button class="btn" data-a="vok" data-v="${s.id}">${TICK(16)} تأیید و دادن تیک آبی</button><select id="rr-${s.id}" aria-label="دلیل رد"><option>تصویر کارت ملی خوانا نیست</option><option>جواز کسب منقضی شده</option><option>نام فروشگاه با جواز یکی نیست</option><option>عکس تابلو مربوط به این فروشگاه نیست</option></select><button class="btn danger o" data-a="vno" data-v="${s.id}">رد مدارک</button></div></div>`).join(''):'<div class="card"><div class="empty">مدرکی منتظر بررسی نیست</div></div>'}
+ <div class="card"><h2>فروشگاه‌های دارای تیک آبی</h2><div class="scroll"><table><tbody>${Ve.map(s=>`<tr><td><div class="row">${slogo(s,30)}<b>${esc(s.name)}</b> ${TICK()}</div></td><td class="mu">${esc(s.city)}</td><td><button class="btn o sm" data-a="vrevoke" data-v="${s.id}">لغو تیک</button></td></tr>`).join('')}</tbody></table></div></div>`};
+
+V.plans=()=>{const ok=A.pays.filter(p=>p.st==='ok');
+ return head('تعرفه‌ها و پرداخت‌ها','قیمت اشتراک‌ها و تنظیمات پولی سایت. تغییر قیمت فقط روی خریدها و تمدیدهای بعدی اثر دارد.')+
+ `<div class="grid g3">${A.plans.map((p,i)=>`<div class="card" style="display:flex;flex-direction:column;gap:10px"><div class="row sp"><h2 style="margin:0">${p.name}</h2>${sw(`data-pl="${i}" data-k="on"`,p.on,'فعال')}</div>
+  <div class="f"><label class="lbl" for="pl-${i}">قیمت (تومان)</label><input id="pl-${i}" type="number" data-pl="${i}" data-k="price" value="${p.price}"></div>
+  <div class="f"><label class="lbl" for="pd-${i}">مدت (روز)</label><input id="pd-${i}" type="number" data-pl="${i}" data-k="days" value="${p.days}"></div>
+  <span class="note">${p.days>30?`معادل ماهی ${fa(p.price/(p.days/30))} تومان`:'پایهٔ محاسبه'}</span></div>`).join('')}</div>
+ <div class="card"><h2>تنظیمات دیگر</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+  ${[['extraUser','کاربر اضافه (تومان در ماه)'],['trialDays','روزهای اشتراک آزمایشی'],['freeAnalyses','تحلیل سبد رایگان در ماه'],['analysisPrice','قیمت هر تحلیل اضافه (تومان)'],['maxItems','سقف محصولات ویترین']].map(([k,l])=>`<div class="f"><label class="lbl" for="g-${k}">${l}</label><input id="g-${k}" type="number" data-g="${k}" value="${A[k]}"></div>`).join('')}</div>
+  <p class="note">درگاه پرداخت اشتراک‌ها جدا از پرداخت خریدارهاست: پول اشتراک به حساب شما می‌آید، اما پول خرید مشتری مستقیم به کارت یا اسنپ‌پی خود فروشنده می‌رود.</p></div>
+ <div class="grid g3">${kpi('جمع پرداخت‌های موفق',fa(ok.reduce((a,p)=>a+p.amt,0))+' <small>تومان</small>','mint')}${kpi('تعداد تراکنش',fa(A.pays.length))}${kpi('ناموفق',fa(A.pays.filter(p=>p.st!=='ok').length),'peach')}</div>
+ <div class="card"><h2>تراکنش‌ها</h2><div class="scroll"><table class="stack"><thead><tr><th>شناسه</th><th>فروشگاه</th><th>بابت</th><th>مبلغ</th><th>درگاه</th><th>وضعیت</th></tr></thead><tbody>${A.pays.map(p=>`<tr><td data-l="شناسه" style="direction:ltr;text-align:right">${p.id}<div class="mu" style="font-size:12px">${p.t}</div></td><td data-l="فروشگاه"><b>${esc(p.shop)}</b></td><td data-l="بابت">${esc(p.what)}</td><td data-l="مبلغ" class="num">${fa(p.amt)}</td><td data-l="درگاه">${p.gw}</td><td data-l="وضعیت">${p.st==='ok'?tag(['موفق','t-dn']):tag(['ناموفق','t-up'])}</td></tr>`).join('')}</tbody></table></div></div>`};
+
+V.catalog=()=>`${head('کاتالوگ کالاها','فهرست کالاهای نو که قیمتشان از فروشگاه‌ها جمع می‌شود و فروشنده‌ها در پنل و ویترین می‌بینند. فقط شما می‌توانید کالا اضافه یا حذف کنید.')}
+ ${A.newq.length?`<div class="card" style="background:var(--sunbg)"><h2>مدل‌های جدید پیدا شده (${fa(A.newq.length)})</h2><p class="note" style="margin-top:0">این مدل‌ها تازه در فروشگاه‌های مرجع دیده شده‌اند. با تأیید، به کاتالوگ اضافه می‌شوند و قیمتشان جمع می‌شود.</p>
+  <table><tbody>${A.newq.map(n=>`<tr><td><b>${esc(n.n)}</b><div class="mu" style="font-size:12px">${n.b} · ${CATN[n.cat]} · دیده‌شده در ${esc(n.src)}</div></td><td style="white-space:nowrap"><button class="btn sm" data-a="nqok" data-v="${n.id}">افزودن</button> <button class="btn o sm" data-a="nqno" data-v="${n.id}">نادیده</button></td></tr>`).join('')}</tbody></table></div>`:''}
+ <div class="card"><h2>افزودن دستی کالا</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;align-items:end">
+  <div class="f"><label class="lbl" for="c-cat">دسته</label><select id="c-cat">${A.cats.filter(c=>c[0]!=='used').map(c=>`<option value="${c[0]}">${c[1]}</option>`).join('')}</select></div>
+  <div class="f"><label class="lbl" for="c-b">برند</label><select id="c-b">${Object.keys(A.dd.brands).concat(['Anker','Baseus','Lenovo']).map(b=>`<option>${b}</option>`).join('')}</select></div>
+  <div class="f"><label class="lbl" for="c-n">نام مدل</label><input id="c-n" placeholder="مثلاً Galaxy A27"></div>
+  <div class="f"><label class="lbl" for="c-s">مشخصه</label><select id="c-s">${A.dd.storage.map(s=>`<option>${s}</option>`).join('')}<option>بدون حافظه</option></select></div>
+  <div class="f"><label class="lbl" for="c-c">رنگ‌ها (با ویرگول)</label><input id="c-c" placeholder="مشکی، آبی"></div>
+  <button class="btn c" data-a="cadd">+ افزودن به کاتالوگ</button></div></div>
+ <div class="card"><div class="scroll"><table class="stack"><thead><tr><th>کالا</th><th>دسته</th><th>رنگ‌ها</th><th>فروشگاه‌های دارای قیمت</th><th>فعال</th><th></th></tr></thead><tbody>${A.catalog.map(p=>`<tr><td data-l="کالا"><b>${esc(p.n)}</b><div class="mu" style="font-size:12px">${esc(p.b)} · ${esc(p.spec)}</div></td><td data-l="دسته">${CATN[p.cat]||p.cat}</td><td data-l="رنگ‌ها">${p.colors.map(c=>`<span class="tag t-n">${esc(c)}</span>`).join(' ')}</td><td data-l="فروشگاه‌ها" class="num">${fa(p.shops)}</td><td data-l="فعال">${sw(`data-cat="${p.id}"`,p.on,'فعال')}</td><td><button class="btn o sm" data-a="cdel" data-v="${p.id}" aria-label="حذف">✕</button></td></tr>`).join('')}</tbody></table></div>
+  <p class="note">کالای غیرفعال از پنل فروشنده‌ها و سایت خریداران پنهان می‌شود ولی سابقهٔ قیمتش می‌ماند.</p></div>`;
+
+const DDN={storage:'حافظه',ram:'رم',colors:'رنگ‌ها',cond:'وضعیت ظاهری کارکرده',box:'کارتن و لوازم',accType:'نوع لوازم جانبی',partType:'نوع قطعهٔ تعمیرات',quality:'کیفیت'};
+const chips=(arr,attr)=>`<div class="chips" style="flex-wrap:wrap">${arr.map((x,i)=>`<span class="ch2">${esc(x)}<button data-a="${attr}" data-v="${i}" aria-label="حذف ${esc(x)}">✕</button></span>`).join('')}</div>`;
+V.lists=()=>{const B=A.dd.brands;if(!B[UI.brand])UI.brand=Object.keys(B)[0];
+ return head('منوهای کشویی','گزینه‌هایی که فروشنده‌ها موقع افزودن دستی محصول به ویترین و انبار انتخاب می‌کنند. هر تغییری این‌جا، فوراً در فرم همهٔ فروشنده‌ها اعمال می‌شود.')+
+ `<div class="grid g2"><div class="card" style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0">برندها و مدل‌ها</h2>
+  <div class="chips" style="flex-wrap:wrap">${Object.keys(B).map(b=>`<button class="chip ${UI.brand===b?'on':''}" data-a="brand" data-v="${esc(b)}">${esc(b)} <small>${fa(B[b].length)}</small></button>`).join('')}</div>
+  <div class="row"><input id="nb" placeholder="برند جدید" style="flex:1" aria-label="برند جدید"><button class="btn o" data-a="addbrand">+ برند</button></div>
+  <h3 style="margin:6px 0 0">مدل‌های ${esc(UI.brand)}</h3>${chips(B[UI.brand],'delmodel')}
+  <div class="row"><input id="nm" placeholder="مدل جدید، مثلاً Galaxy A27" style="flex:1" aria-label="مدل جدید"><button class="btn" data-a="addmodel">+ مدل</button></div>
+  <button class="btn o sm" data-a="delbrand" style="align-self:flex-start">حذف برند ${esc(UI.brand)}</button></div>
+ <div class="card" style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0">سایر منوها</h2>
+  <div class="chips" style="flex-wrap:wrap">${Object.entries(DDN).map(([k,l])=>`<button class="chip ${UI.ddk===k?'on':''}" data-a="ddk" data-v="${k}">${l}</button>`).join('')}</div>
+  <h3 style="margin:6px 0 0">${DDN[UI.ddk]}</h3>${chips(A.dd[UI.ddk],'delopt')}
+  <div class="row"><input id="no" placeholder="گزینهٔ جدید" style="flex:1" aria-label="گزینهٔ جدید"><button class="btn" data-a="addopt">+ افزودن</button></div>
+  <p class="note" style="margin:0">سلامت باتری (۱۰۰٪ تا ۷۰٪) خودکار ساخته می‌شود و نیازی به تنظیم ندارد.</p></div></div>`};
+
+V.sources=()=>`${head('منابع قیمت و لیست‌های پخش','فروشگاه‌هایی که قیمتشان خودکار جمع می‌شود، و کانال‌های پخش‌کننده‌ها که لیست قیمتشان خوانده می‌شود.')}
+ <div class="grid g4">${kpi('منبع فعال',fa(A.sources.filter(s=>s.on).length),'mint')}${kpi('منبع با خطا',fa(A.sources.filter(s=>s.on&&s.st==='err').length),'peach')}${kpi('لیست پخش امروز',fa(A.channels.filter(c=>c.on).reduce((a,c)=>a+c.d,0)))}${kpi('هزینهٔ خواندن لیست‌ها (ماه)',fa(A.aiMonth.cost)+' <small>تومان</small>','sun',`${fa(A.aiMonth.pages)} صفحه · ${fa(A.aiMonth.seller)} تحلیل فروشنده‌ها`)}</div>
+ <div class="card"><h2>فروشگاه‌های مرجع قیمت</h2><div class="scroll"><table class="stack"><thead><tr><th>فروشگاه</th><th>وضعیت</th><th>آخرین به‌روزرسانی</th><th>کالای تطبیق‌شده</th><th>نوع قیمت</th><th>فعال</th><th></th></tr></thead><tbody>
+ ${A.sources.map(s=>`<tr><td data-l="فروشگاه"><b>${esc(s.n)}</b></td><td data-l="وضعیت">${!s.on?tag(['خاموش','t-n']):s.st==='ok'?tag(['سالم','t-dn']):s.st==='warn'?tag(['کند','t-sun']):tag(['خطا: صفحه تغییر کرده','t-up'])}</td><td data-l="آخرین به‌روزرسانی">${s.on?fa(s.m)+' دقیقه پیش':'—'}</td><td data-l="تطبیق‌شده" class="num">${fa(s.c)}</td><td data-l="نوع">${s.partner?'همکار':'مصرف‌کننده'}</td><td data-l="فعال">${sw(`data-src="${s.id}"`,s.on,'فعال')}</td><td><button class="btn o sm" data-a="srcrun" data-v="${s.id}" ${s.on?'':'disabled'}>به‌روزرسانی الان</button></td></tr>`).join('')}
+ </tbody></table></div><div class="row wrap" style="margin-top:10px"><input id="nsrc" placeholder="آدرس سایت فروشگاه جدید" style="flex:1;direction:ltr" aria-label="آدرس فروشگاه"><button class="btn o" data-a="addsrc">+ افزودن منبع</button></div>
+ <p class="note">وقتی یک فروشگاه ظاهر سایتش را عوض کند، وضعیت «خطا» می‌شود و برنامه‌نویس باید جمع‌کنندهٔ آن را اصلاح کند.</p></div>
+ <div class="card"><h2>کانال‌های پخش‌کننده‌ها</h2><div class="scroll"><table class="stack"><thead><tr><th>پخش</th><th>پیام‌رسان</th><th>لیست امروز</th><th>آخرین لیست</th><th>فعال</th></tr></thead><tbody>
+ ${A.channels.map(c=>`<tr><td data-l="پخش"><b>${esc(c.n)}</b></td><td data-l="پیام‌رسان">${c.p}</td><td data-l="لیست امروز" class="num">${fa(c.d)}</td><td data-l="آخرین">${c.last}</td><td data-l="فعال">${sw(`data-ch="${c.id}"`,c.on,'فعال')}</td></tr>`).join('')}
+ </tbody></table></div><div class="row wrap" style="margin-top:10px"><input id="nch" placeholder="نام پخش یا لینک کانال" style="flex:1" aria-label="کانال جدید"><select id="nchp" aria-label="پیام‌رسان"><option>تلگرام</option><option>بله</option><option>ایتا</option><option>واتساپ</option></select><button class="btn o" data-a="addch">+ افزودن کانال</button></div>
+ <p class="note">هر لیست فقط یک بار روی سرور خوانده می‌شود و همهٔ فروشنده‌ها نتیجه را می‌بینند، پس هزینه به تعداد لیست‌هاست نه تعداد فروشنده‌ها. برای کانال‌ها بهتر است با خود پخش‌کننده هماهنگ کنید.</p></div>`;
+
+const posterBox=p=>`<div class="pst" style="background:${p.img?`url(${p.img}) center/cover`:`linear-gradient(135deg,${p.c},${p.c}cc)`}">${p.img?'':`<b>${esc(p.t)}</b><span>مشاهده ←</span>`}</div>`;
+V.site=()=>{const T=A.topad;const act=A.sellers.filter(s=>s.status==='active'||s.status==='trial');const auto=[...act].sort((a,b)=>b.rating-a.rating).slice(0,7);
+ return head('سایت خریداران','هر چیزی که مردم در صفحهٔ اول www.mobiletest.ir می‌بینند.',`<a class="btn c" href="../" target="_blank" rel="noopener">دیدن سایت خریداران</a>`)+
+ `<div class="card" style="display:flex;flex-direction:column;gap:10px"><div class="row sp"><h2 style="margin:0">نوار تبلیغاتی بالای سایت</h2><label class="row">${sw('id="ta-on"',T.on,'نمایش نوار')} نمایش</label></div>
+  <a class="topad" style="background:${T.img?`url(${T.img}) center/cover`:T.bg}" href="#" data-a="nolink">${T.img?'':esc(T.text)}</a>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;align-items:end">
+   <div class="f" style="grid-column:span 2"><label class="lbl" for="ta-t">متن نوار</label><input id="ta-t" data-ta="text" value="${esc(T.text)}"></div>
+   <div class="f"><label class="lbl" for="ta-l">لینک مقصد</label><input id="ta-l" data-ta="link" value="${esc(T.link)}" style="direction:ltr"></div>
+   <div class="f"><label class="lbl" for="ta-bg">رنگ زمینه</label><select id="ta-bg" data-ta="bg">${[['#f07a5c','مرجانی'],['#0e4d43','سبز تیره'],['#139a83','سبز'],['#3d7be0','آبی'],['#d24f7a','صورتی']].map(([c,n])=>`<option value="${c}" ${T.bg===c?'selected':''}>${n}</option>`).join('')}</select></div>
+   <div class="f"><span class="lbl">یا عکس بنر (۱۲۰۰×۸۰)</span><div class="row"><label class="btn o sm" style="position:relative">${T.img?'تغییر عکس':'بارگذاری عکس'}<input type="file" accept="image/*" class="up-ta" style="position:absolute;inset:0;opacity:0" aria-label="عکس نوار"></label>${T.img?'<button class="btn o sm" data-a="ta-noimg">حذف عکس</button>':''}</div></div></div></div>
+ <div class="card"><h2>اسلایدر پوسترها (۶ تایی)</h2><p class="note" style="margin-top:0">هر پوستر لینک خودش را دارد. اندازهٔ پیشنهادی عکس ۱۲۰۰×۴۰۰. با فلش‌ها ترتیب را عوض کنید.</p>
+  <div class="posters">${A.posters.map((p,i)=>`<div class="pcard ${p.on?'':'off'}">${posterBox(p)}
+   <div class="row sp"><b>پوستر ${fa(i+1)}</b><div class="row" style="gap:4px"><button class="btn o sm" data-a="pup" data-v="${i}" ${i===0?'disabled':''} aria-label="بالا">↑</button><button class="btn o sm" data-a="pdown" data-v="${i}" ${i===5?'disabled':''} aria-label="پایین">↓</button>${sw(`data-pon="${i}"`,p.on,'فعال')}</div></div>
+   <div class="f"><label class="lbl" for="pt-${i}">عنوان</label><input id="pt-${i}" data-ps="${i}" data-k="t" value="${esc(p.t)}"></div>
+   <div class="f"><label class="lbl" for="pl2-${i}">لینک</label><input id="pl2-${i}" data-ps="${i}" data-k="l" value="${esc(p.l)}" style="direction:ltr"></div>
+   <div class="row wrap"><div class="f" style="flex:1"><label class="lbl" for="pf-${i}">از</label><input id="pf-${i}" data-ps="${i}" data-k="from" value="${esc(p.from)}"></div><div class="f" style="flex:1"><label class="lbl" for="pto-${i}">تا</label><input id="pto-${i}" data-ps="${i}" data-k="to" value="${esc(p.to)}"></div></div>
+   <div class="row sp"><label class="btn o sm" style="position:relative">${p.img?'تغییر عکس':'بارگذاری عکس'}<input type="file" accept="image/*" class="up-p" data-i="${i}" style="position:absolute;inset:0;opacity:0" aria-label="عکس پوستر ${fa(i+1)}"></label><span class="mu" style="font-size:12px">${fa(p.clicks)} کلیک</span></div></div>`).join('')}</div></div>
+ <div class="card"><div class="row sp wrap"><h2 style="margin:0">۷ فروشگاه برتر</h2><div class="seg"><button data-a="topmode" data-v="auto" class="${A.topMode==='auto'?'on':''}">خودکار (بر اساس امتیاز)</button><button data-a="topmode" data-v="manual" class="${A.topMode==='manual'?'on':''}">انتخاب دستی</button></div></div>
+  ${A.topMode==='auto'?`<div class="tops">${auto.map((s,i)=>`<div class="topc">${slogo(s,44)}<b>${esc(s.name)}</b><span class="mu">امتیاز ${s.rating.toLocaleString('fa-IR')}</span></div>`).join('')}</div><p class="note">فقط فروشگاه‌های فعال حساب می‌شوند. فروشگاه معلق یا منقضی خودکار حذف می‌شود.</p>`
+  :`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px">${A.topPick.map((id,i)=>`<div class="f"><label class="lbl" for="tp-${i}">جایگاه ${fa(i+1)}</label><select id="tp-${i}" data-tp="${i}">${act.map(s=>`<option value="${s.id}" ${s.id===id?'selected':''}>${esc(s.name)}</option>`).join('')}</select></div>`).join('')}</div><p class="note">می‌توانید جایگاه‌ها را به‌صورت تبلیغ پولی به فروشگاه‌ها بفروشید.</p>`}</div>
+ <div class="grid g2"><div class="card"><h2>دسته‌های منوی سایت</h2><table><tbody>${A.cats.map((c,i)=>`<tr><td>${c[1]}</td><td style="width:60px">${sw(`data-cg="${i}"`,c[2],c[1])}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card"><div class="row sp"><h2 style="margin:0">شهرهای استان اصفهان</h2><span class="mu">${fa(A.cities.filter(c=>c.on).length)} فعال</span></div><p class="note">فقط شهرهای فعال در انتخاب شهر خریدار و فروشنده نشان داده می‌شوند.</p>
+  <div class="cities">${A.cities.map((c,i)=>`<label class="cityc ${c.on?'on':''}"><input type="checkbox" data-city="${i}" ${c.on?'checked':''}> ${c.c}</label>`).join('')}</div>
+  <div class="row" style="margin-top:10px"><button class="btn o sm" data-a="cityall" data-v="1">همه فعال</button><button class="btn o sm" data-a="cityall" data-v="0">همه غیرفعال</button></div></div></div>`};
+
+V.orders=()=>{const L=A.orders.filter(o=>UI.ost==='all'||o.st===UI.ost);
+ return head('سفارش‌های آنلاین','همهٔ خریدهای آنلاین از ویترین فروشگاه‌ها. پول مستقیم به فروشنده می‌رسد؛ شما فقط نظارت و رسیدگی به اختلاف را انجام می‌دهید.')+
+ `<div class="grid g4">${kpi('سفارش این هفته',fa(A.orders.length),'mint')}${kpi('ارزش سفارش‌ها',fa(A.orders.filter(o=>o.st!=='cancel').reduce((a,o)=>a+o.amt,0))+' <small>تومان</small>')}${kpi('منتظر تأیید رسید',fa(A.orders.filter(o=>o.st==='receipt').length),'sun')}${kpi('اختلاف',fa(A.orders.filter(o=>o.st==='dispute').length),'peach')}</div>
+ <div class="card"><div class="chips" style="margin-bottom:10px;flex-wrap:wrap">${[['all','همه'],...Object.entries(ORDN).map(([k,v])=>[k,v[0]])].map(([k,l])=>`<button class="chip ${UI.ost===k?'on':''}" data-a="ost" data-v="${k}">${l}</button>`).join('')}</div>
+ <div class="scroll"><table class="stack"><thead><tr><th>سفارش</th><th>فروشگاه</th><th>مبلغ</th><th>پرداخت</th><th>وضعیت</th><th></th></tr></thead><tbody>${L.map(o=>`<tr><td data-l="سفارش"><b>${o.code}</b><div class="mu" style="font-size:12px">${esc(o.buyer)} · ${o.t}</div></td><td data-l="فروشگاه">${esc(o.shop)}</td><td data-l="مبلغ" class="num">${fa(o.amt)}</td><td data-l="پرداخت">${o.m}</td><td data-l="وضعیت">${tag(ORDN[o.st])}</td><td>${o.st==='dispute'?`<button class="btn sm" data-a="odone" data-v="${o.code}">حل شد</button>`:''}</td></tr>`).join('')||'<tr><td colspan="6"><div class="empty">سفارشی نیست</div></td></tr>'}</tbody></table></div>
+ <p class="note">اگر سفارشی بیش از ۲۴ ساعت در «منتظر تأیید رسید» بماند، به فروشنده و شما یادآوری فرستاده می‌شود.</p></div>`};
+
+V.reports=()=>head('شکایات','شکایت‌هایی که مشتری‌ها از پنل خودشان ثبت می‌کنند، حتی بدون خرید. اگر مشتری گفته خرید کرده، شمارهٔ فاکتور هم دارد، مگر موضوع «فروشگاه فاکتور نمی‌دهد» باشد. فروشگاهی که چند شکایت تأییدشده داشته باشد را می‌توانید معلق کنید.')+
+ `<div class="card"><div class="scroll"><table class="stack"><thead><tr><th>فروشگاه</th><th>موضوع</th><th>خرید / فاکتور</th><th>وضعیت</th><th></th></tr></thead><tbody>${A.reports.map(r=>`<tr><td data-l="فروشگاه"><b>${esc(r.shop)}</b><div class="mu" style="font-size:12px">${esc(r.by)} · ${r.t}</div></td><td data-l="موضوع">${esc(r.r)}</td><td data-l="خرید / فاکتور">${r.ord}</td><td data-l="وضعیت">${r.st==='open'?tag(['جدید','t-up']):r.st==='review'?tag(['در حال بررسی','t-sun']):tag(['بسته شد','t-n'])}</td>
+ <td style="white-space:nowrap">${r.st!=='closed'?`${r.st==='open'?`<button class="btn o sm" data-a="rrev" data-v="${r.id}">بررسی</button>`:''} <button class="btn o sm" data-a="rwarn" data-v="${r.id}">اخطار به فروشگاه</button> <button class="btn sm" data-a="rclose" data-v="${r.id}">بستن</button>`:''}</td></tr>`).join('')}</tbody></table></div></div>`;
+
+const AUD=[['all','همهٔ فروشندگان فعال',()=>A.sellers.filter(s=>s.status==='active'||s.status==='trial')],['exp','اشتراک رو به پایان (۷ روز)',()=>A.sellers.filter(s=>s.status==='active'&&s.days<=7)],['expired','اشتراک منقضی',()=>A.sellers.filter(s=>s.status==='expired')],['nover','بدون تیک آبی',()=>A.sellers.filter(s=>s.ver!=='verified')],['trial','کاربران آزمایشی',()=>A.sellers.filter(s=>s.status==='trial')]];
+let SMS={aud:'all',txt:''};
+V.sms=()=>{const a=AUD.find(x=>x[0]===SMS.aud);const n=a[2]().length;const parts=Math.max(1,Math.ceil(SMS.txt.length/70));
+ return head('پیامک و اعلان','پیام گروهی به فروشنده‌ها و پیامک‌های خودکار سیستم.')+
+ `<div class="grid g2"><div class="card" style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0">ارسال پیام گروهی</h2>
+  <div class="f"><label class="lbl" for="sm-a">گیرنده‌ها</label><select id="sm-a">${AUD.map(x=>`<option value="${x[0]}" ${SMS.aud===x[0]?'selected':''}>${x[1]} (${fa(x[2]().length)})</option>`).join('')}</select></div>
+  <div class="f"><label class="lbl" for="sm-t">متن پیام</label><textarea id="sm-t" style="min-height:110px" placeholder="مثلاً: بخش جدید … به پنل اضافه شد.">${esc(SMS.txt)}</textarea></div>
+  <div class="row sp wrap"><span class="mu" id="sm-info">${fa(SMS.txt.length)} حرف · ${fa(parts)} پیامک · ${fa(n)} گیرنده</span><div class="row"><label class="row" style="gap:6px"><input type="checkbox" id="sm-push" checked> اعلان داخل پنل</label><label class="row" style="gap:6px"><input type="checkbox" id="sm-sms" checked> پیامک</label></div></div>
+  <button class="btn c" data-a="smssend">ارسال به ${fa(n)} فروشنده</button></div>
+ <div class="card"><h2>پیامک‌های خودکار</h2><table><tbody>${[['expire3','۳ روز قبل از تمام شدن اشتراک'],['newOrder','سفارش آنلاین جدید برای فروشنده'],['receipt','یادآوری رسید تأییدنشده بعد از ۲۴ ساعت'],['verDone','نتیجهٔ بررسی مدارک و تیک آبی']].map(([k,l])=>`<tr><td>${l}</td><td style="width:60px">${sw(`data-auto="${k}"`,A.auto[k],l)}</td></tr>`).join('')}</tbody></table>
+  <h2 style="margin-top:16px">ارسال‌های قبلی</h2><table><tbody>${A.sms.map(m=>`<tr><td>${esc(m.txt)}<div class="mu" style="font-size:12px">${esc(m.to)} · ${fa(m.n)} نفر · ${m.t}</div></td></tr>`).join('')}</tbody></table></div></div>`};
+
+V.sec=()=>{const S=A.sec;
+ return head('امنیت و مدیران','پنل مدیر کل فقط از لینک مخفی باز می‌شود و بدون رمز و کد پیامکی کسی وارد نمی‌شود.')+
+ `<div class="card" style="background:var(--mint)"><div class="row sp wrap"><div><div class="lbl">لینک مخفی پنل مدیر</div><div style="direction:ltr;font-size:18px;font-weight:700;text-align:right">www.mobiletest.ir/<span style="color:var(--teal)">${esc(SECRET_CUR())}</span></div><div class="note">این لینک را جایی منتشر نکنید. هر آدرس دیگری صفحهٔ «پیدا نشد» نشان می‌دهد.</div></div><button class="btn o" data-a="newsecret">ساخت لینک جدید</button></div></div>
+ <div class="grid g2"><div class="card"><h2>تنظیمات ورود</h2><table><tbody>
+  <tr><td>کد یک‌بارمصرف پیامکی بعد از رمز</td><td style="width:60px">${sw('data-sec="otp"',S.otp,'کد پیامکی')}</td></tr>
+  <tr><td>کپچا بعد از ۳ تلاش ناموفق</td><td>${sw('data-sec="captcha"',S.captcha,'کپچا')}</td></tr>
+  <tr><td>فقط از IPهای مجاز</td><td>${sw('data-sec="ipOn"',S.ipOn,'محدودیت IP')}</td></tr>
+  <tr><td>خروج خودکار بعد از بی‌کاری</td><td><select data-sec2="timeout" aria-label="زمان">${[15,30,60].map(m=>`<option value="${m}" ${S.timeout===m?'selected':''}>${fa(m)} دقیقه</option>`).join('')}</select></td></tr></tbody></table>
+  <h3>IPهای مجاز</h3>${S.ips.map((ip,i)=>`<div class="row sp" style="padding:6px 0;border-bottom:1px solid var(--line)"><span style="direction:ltr">${esc(ip)}</span><button class="btn o sm" data-a="delip" data-v="${i}" aria-label="حذف">✕</button></div>`).join('')}
+  <div class="row" style="margin-top:8px"><input id="nip" placeholder="مثلاً 5.160.12.0/24" style="flex:1;direction:ltr" aria-label="IP جدید"><button class="btn o" data-a="addip">+ افزودن</button></div></div>
+ <div class="card"><h2>مدیران پنل</h2><table><tbody>${A.admins.map((a,i)=>`<tr><td><b>${esc(a.n)}</b><div class="mu" style="font-size:12px">${ROLES[a.role]} · آخرین ورود: ${a.last}</div></td><td style="width:60px">${a.role==='owner'?'':sw(`data-adm="${i}"`,a.on,'فعال')}</td></tr>`).join('')}</tbody></table>
+  <div class="grid" style="grid-template-columns:1fr 1fr auto;gap:8px;margin-top:10px;align-items:end"><div class="f"><label class="lbl" for="na-n">نام</label><input id="na-n"></div><div class="f"><label class="lbl" for="na-r">نقش</label><select id="na-r"><option value="support">پشتیبان</option><option value="content">اپراتور محتوا</option></select></div><button class="btn" data-a="addadm">+ افزودن</button></div>
+  <p class="note">هر مدیر رمز و کد پیامکی خودش را دارد و فقط بخش‌های نقش خودش را می‌بیند.</p></div></div>
+ <div class="card"><h2>گزارش فعالیت</h2><p class="note" style="margin-top:0">همهٔ کارهای مدیران ثبت می‌شود و قابل پاک کردن نیست.</p><div class="scroll"><table><tbody>${A.log.map(l=>`<tr><td>${esc(l.a)}</td><td class="mu">${esc(l.w)}</td><td class="mu" style="white-space:nowrap">${l.t}</td></tr>`).join('')}</tbody></table></div></div>`};
+
+const SECRET_CUR=()=>A.secret||SECRET;
+const addLog=a=>{A.log.unshift({a,w:'مدیر کل',t:'همین الان'});A.log=A.log.slice(0,40)};
+const openSheet=h=>{$('#sheet').innerHTML=h;$('#modal').classList.add('on');$('#sheet').querySelector('button,input,select')?.focus()};
+const closeSheet=()=>$('#modal').classList.remove('on');
+let lastView='';
+const route=()=>{const k=(location.hash.slice(1)||'dash').split('/')[0];const f=V[k]||V.dash;const ae=document.activeElement;const aid=ae&&ae.id&&$('#view').contains(ae)?ae.id:null;const sel=aid&&ae.selectionStart!=null?ae.selectionStart:null;
+ $('#view').innerHTML=f();renderNav();if(lastView!==k){window.scrollTo(0,0);lastView=k}
+ if(aid){const el=document.getElementById(aid);if(el){el.focus();if(sel!=null&&el.setSelectionRange)try{el.setSelectionRange(sel,sel)}catch(e){}}}
+ document.title='مدیر کل · '+(NAV.flatMap(n=>n[1]).find(x=>x[0]===k)||['','داشبورد'])[1]};
+const R=()=>{save();route()};
+const val=id=>(document.getElementById(id)?.value||'').trim();
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a,v=t.dataset.v;const id=+v;
+ if(t.tagName==='A'&&t.getAttribute('href')==='#')e.preventDefault();
+ if(a==='close'){closeSheet();return}
+ if(a==='logout'){sessionStorage.removeItem('adm_in');showLogin();return}
+ if(a==='newseller'){openSheet(newSellerSheet());return}
+ if(a==='addseller'){const n=val('ns-n'),sl=val('ns-s').toLowerCase().replace(/[^a-z0-9-]/g,'');if(!n||!sl){toast('نام و لینک را وارد کن');return}if(A.sellers.some(s=>s.slug===sl)){toast('این لینک قبلاً گرفته شده');return}
+  const pl=val('ns-p');const cty=val('ns-c');let code;do{code='31'+cityCode(cty)+String(Math.floor(Math.random()*1e6)).padStart(6,'0')}while(A.sellers.some(x=>x.code===code));A.sellers.unshift({code,id:Math.max(...A.sellers.map(s=>s.id))+1,name:n,slug:sl,type:val('ns-ty'),city:val('ns-c'),owner:'مالک جدید',tel:val('ns-t')||'—',plan:pl,days:pl==='آزمایشی'?A.trialDays:(A.plans.find(p=>p.name===pl)||{days:30}).days,status:pl==='آزمایشی'?'trial':'active',ver:'none',users:1,items:0,orders:0,rating:0,joined:'امروز',col:COLS[A.sellers.length%COLS.length],showOn:true,last:'—'});addLog(`ثبت دستی فروشنده «${n}»`);closeSheet();toast('فروشنده ثبت شد و رمز ورود برایش پیامک شد (نمایشی)');R();return}
+ if(a==='seller'){openSheet(sellerSheet(id));return}
+ const s=['extend','setplan','users','impersonate','smsone','suspend','vok','vno','vrevoke'].includes(a)?sById(id):null;
+ if(a==='extend'){const d=+val('ext');s.days=(s.status==='expired'?0:s.days)+d;if(s.status!=='suspended')s.status='active';addLog(`تمدید دستی «${s.name}» به مدت ${fa(d)} روز`);toast('اشتراک تمدید شد');save();openSheet(sellerSheet(id));route();return}
+ if(a==='setplan'){s.plan=val('plan');addLog(`تغییر تعرفهٔ «${s.name}» به ${s.plan}`);toast('تعرفه تغییر کرد');save();openSheet(sellerSheet(id));route();return}
+ if(a==='users'){s.users=Math.max(1,s.users+ +t.dataset.d);addLog(`تغییر تعداد کاربران «${s.name}» به ${fa(s.users)}`);save();openSheet(sellerSheet(id));route();return}
+ if(a==='impersonate'){addLog(`ورود به پنل «${s.name}» برای پشتیبانی`);save();toast('در نسخهٔ واقعی پنل این فروشنده در تب جدید باز می‌شود. ثبت شد.');return}
+ if(a==='smsone'){SMS.aud='all';SMS.txt=`${s.name} عزیز، `;closeSheet();location.hash='sms';return}
+ if(a==='suspend'){const on=t.dataset.d==='1';s.status=on?'suspended':'active';s.showOn=!on;if(!on&&!s.days)s.days=1;addLog(`${on?'تعلیق':'رفع تعلیق'} «${s.name}»`);toast(on?'فروشگاه معلق شد':'تعلیق برداشته شد');save();openSheet(sellerSheet(id));route();return}
+ if(a==='doc'){openSheet(`<div class="row sp"><h2 style="margin:0">${esc(t.dataset.t)}</h2><button class="btn o" data-a="close">بستن</button></div><div class="card" style="display:grid;place-items:center;min-height:360px">${t.querySelector('svg').outerHTML.replace('width="100%"','width="min(560px,100%)"')}<p class="note">پیش‌نمایش نمونه. در نسخهٔ واقعی عکس اصلی مدرک با امکان بزرگ‌نمایی نمایش داده می‌شود.</p></div>`);return}
+ if(a==='vok'){s.ver='verified';addLog(`تأیید مدارک و تیک آبی «${s.name}»`);toast('تیک آبی فعال شد و به فروشنده پیامک شد')}
+ if(a==='vno'){s.ver='rejected';addLog(`رد مدارک «${s.name}»: ${val('rr-'+id)}`);toast('مدارک رد شد و دلیلش برای فروشنده پیامک شد')}
+ if(a==='vrevoke'){s.ver='none';addLog(`لغو تیک آبی «${s.name}»`);toast('تیک آبی برداشته شد')}
+ if(a==='nqok'){const n=A.newq.find(x=>x.id===id);A.catalog.unshift({id:Date.now(),n:n.n,cat:n.cat,b:n.b,spec:'—',colors:['مشکی'],on:true,shops:0});A.newq=A.newq.filter(x=>x.id!==id);addLog(`افزودن «${n.n}» به کاتالوگ`);toast('به کاتالوگ اضافه شد')}
+ if(a==='nqno'){A.newq=A.newq.filter(x=>x.id!==id)}
+ if(a==='cadd'){const n=val('c-n');if(!n){toast('نام مدل را بنویس');return}A.catalog.unshift({id:Date.now(),n,cat:val('c-cat'),b:val('c-b'),spec:val('c-s'),colors:val('c-c').split(/[،,]/).map(x=>x.trim()).filter(Boolean).concat(val('c-c')?[]:['مشکی']),on:true,shops:0});addLog(`افزودن دستی «${n}» به کاتالوگ`);toast('اضافه شد')}
+ if(a==='cdel'){const p=A.catalog.find(x=>x.id===id);A.catalog=A.catalog.filter(x=>x.id!==id);addLog(`حذف «${p.n}» از کاتالوگ`);toast('حذف شد')}
+ const B=A.dd.brands;
+ if(a==='brand')UI.brand=v;
+ if(a==='addbrand'){const n=val('nb');if(!n)return;if(!B[n])B[n]=[];UI.brand=n}
+ if(a==='delbrand'){delete B[UI.brand];UI.brand=Object.keys(B)[0]}
+ if(a==='addmodel'){const n=val('nm');if(!n)return;if(!B[UI.brand].includes(n))B[UI.brand].push(n)}
+ if(a==='delmodel')B[UI.brand].splice(id,1);
+ if(a==='ddk')UI.ddk=v;
+ if(a==='addopt'){const n=val('no');if(!n)return;if(!A.dd[UI.ddk].includes(n))A.dd[UI.ddk].push(n)}
+ if(a==='delopt')A.dd[UI.ddk].splice(id,1);
+ if(a==='srcrun'){const x=A.sources[id];x.m=0;x.st='ok';toast(`قیمت‌های ${x.n} به‌روز شد`)}
+ if(a==='addsrc'){const n=val('nsrc');if(!n)return;A.sources.push({id:A.sources.length,n,on:false,st:'off',m:0,c:0,partner:false});toast('منبع اضافه شد؛ بعد از ساخت جمع‌کننده فعالش کنید')}
+ if(a==='addch'){const n=val('nch');if(!n)return;A.channels.push({id:A.channels.length,n,p:val('nchp'),d:0,on:true,last:'—'});toast('کانال اضافه شد')}
+ if(a==='nolink'){toast('لینک: '+A.topad.link);return}
+ if(a==='ta-noimg')A.topad.img=null;
+ if(a==='pup'||a==='pdown'){const j=a==='pup'?id-1:id+1;[A.posters[id],A.posters[j]]=[A.posters[j],A.posters[id]]}
+ if(a==='topmode')A.topMode=v;
+ if(a==='cityall')A.cities.forEach(c=>c.on=v==='1');
+ if(a==='ost')UI.ost=v;
+ if(a==='odone'){const o=A.orders.find(x=>x.code===v);o.st='sent';addLog(`حل اختلاف سفارش ${v}`);toast('اختلاف بسته شد')}
+ if(a==='rrev')A.reports[id].st='review';
+ if(a==='rwarn'){addLog(`اخطار به «${A.reports[id].shop}»`);toast('اخطار برای فروشگاه پیامک شد')}
+ if(a==='rclose'){A.reports[id].st='closed';addLog(`بستن شکایت از «${A.reports[id].shop}»`)}
+ if(a==='smssend'){if(!SMS.txt.trim()){toast('متن پیام را بنویس');return}const x=AUD.find(q=>q[0]===SMS.aud);const n=x[2]().length;A.sms.unshift({to:x[1],txt:SMS.txt.trim(),n,t:'امروز'});addLog(`ارسال پیام گروهی به ${fa(n)} فروشنده`);SMS.txt='';toast(`پیام برای ${fa(n)} فروشنده فرستاده شد (نمایشی)`)}
+ if(a==='newsecret'){const c='abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';A.secret='x-admin-'+Array.from({length:8},()=>c[Math.floor(Math.random()*c.length)]).join('');addLog('ساخت لینک مخفی جدید برای پنل مدیر');toast('لینک جدید ساخته شد؛ لینک قبلی دیگر کار نمی‌کند')}
+ if(a==='delip')A.sec.ips.splice(id,1);
+ if(a==='addip'){const n=val('nip');if(!/^[0-9.:/a-fA-F]+$/.test(n)){toast('IP معتبر نیست');return}A.sec.ips.push(n)}
+ if(a==='addadm'){const n=val('na-n');if(!n){toast('نام را وارد کن');return}A.admins.push({n,role:val('na-r'),last:'—',on:true});addLog(`افزودن مدیر «${n}»`);toast('مدیر اضافه شد و لینک ورود برایش پیامک شد')}
+ saveUI();R()});
+
+document.addEventListener('change',e=>{const t=e.target;const d=t.dataset;const ck=t.type==='checkbox'?t.checked:null;
+ if(d.ui){UI[d.ui]=t.value;saveUI();route();return}
+ if(d.a2==='showon'){const s=sById(+d.v);s.showOn=ck;addLog(`${ck?'نمایش':'مخفی کردن'} ویترین «${s.name}»`);save();return}
+ if(d.pl!==undefined){const p=A.plans[+d.pl];if(d.k==='on')p.on=ck;else p[d.k]=+t.value||0;addLog(`تغییر تعرفهٔ ${p.name}`);R();return}
+ if(d.g){A[d.g]=+t.value||0;addLog('تغییر تنظیمات تعرفه');save();toast('ذخیره شد');return}
+ if(d.cat!==undefined){A.catalog.find(x=>x.id===+d.cat).on=ck;save();return}
+ if(d.src!==undefined){const x=A.sources[+d.src];x.on=ck;x.st=ck?'ok':'off';R();return}
+ if(d.ch!==undefined){A.channels[+d.ch].on=ck;R();return}
+ if(t.id==='ta-on'){A.topad.on=ck;save();return}
+ if(d.ta){A.topad[d.ta]=t.value;R();return}
+ if(t.classList.contains('up-ta')){readImg(t.files[0],1400,u=>{A.topad.img=u;R();toast('بنر ذخیره شد')});return}
+ if(t.classList.contains('up-p')){const i=+d.i;readImg(t.files[0],1400,u=>{A.posters[i].img=u;addLog(`تغییر عکس پوستر ${fa(i+1)}`);R();toast('عکس پوستر ذخیره شد')});return}
+ if(d.pon!==undefined){A.posters[+d.pon].on=ck;R();return}
+ if(d.ps!==undefined){A.posters[+d.ps][d.k]=t.value;save();if(d.k==='t')route();return}
+ if(d.tp!==undefined){A.topPick[+d.tp]=+t.value;save();toast('ذخیره شد');return}
+ if(d.cg!==undefined){A.cats[+d.cg][2]=ck;save();return}
+ if(d.city!==undefined){A.cities[+d.city].on=ck;R();return}
+ if(t.id==='sm-a'){SMS.aud=t.value;route();return}
+ if(d.sec){A.sec[d.sec]=ck;addLog('تغییر تنظیمات امنیتی');save();return}
+ if(d.sec2){A.sec[d.sec2]=+t.value;save();return}
+ if(d.adm!==undefined){A.admins[+d.adm].on=ck;addLog(`${ck?'فعال':'غیرفعال'} کردن «${A.admins[+d.adm].n}»`);save();return}
+ if(d.auto){A.auto[d.auto]=ck;save();return}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='sq'){UI.sq=t.value;saveUI();route();return}
+ if(t.id==='sm-t'){SMS.txt=t.value;const a=AUD.find(x=>x[0]===SMS.aud);$('#sm-info').textContent=`${fa(SMS.txt.length)} حرف · ${fa(Math.max(1,Math.ceil(SMS.txt.length/70)))} پیامک · ${fa(a[2]().length)} گیرنده`;return}
+ if(t.dataset.ta){A.topad[t.dataset.ta]=t.value;const b=document.querySelector('.topad');if(b&&!A.topad.img&&t.dataset.ta==='text')b.textContent=t.value;save()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeSheet()});
+
+/* ---------- ورود ---------- */
+let LG={step:1};
+const showLogin=()=>{document.body.classList.add('locked');$('#login').hidden=false;$('#app').hidden=true;$('#lgurl').textContent='www.mobiletest.ir/'+SECRET_CUR();renderLogin()};
+const renderLogin=()=>{$('#lgbox').innerHTML=LG.step===1?`<h1>ورود مدیر کل</h1><p class="note">این صفحه فقط از لینک مخفی باز می‌شود.</p>
+ <div class="f"><label class="lbl" for="lg-u">نام کاربری</label><input id="lg-u" autocomplete="username" dir="ltr"></div>
+ <div class="f"><label class="lbl" for="lg-p">رمز عبور</label><input id="lg-p" type="password" autocomplete="current-password" dir="ltr"></div>
+ <button class="btn c" id="lg-go">ادامه</button><button class="btn o" id="lg-demo">ورود نمایشی بدون رمز</button>`
+ :`<h1>کد تأیید</h1><p class="note">کد ۶ رقمی به موبایل مدیر پیامک شد. در این نمونه هر ۶ رقمی قبول است.</p>
+ <div class="f"><label class="lbl" for="lg-o">کد پیامکی</label><input id="lg-o" inputmode="numeric" maxlength="6" autocomplete="one-time-code" dir="ltr" style="letter-spacing:8px;text-align:center;font-size:22px"></div>
+ <button class="btn c" id="lg-ok">ورود به پنل</button><button class="btn o" id="lg-back">بازگشت</button>`;$('#lgbox').querySelector('input')?.focus()};
+const enter=()=>{sessionStorage.setItem('adm_in','1');document.body.classList.remove('locked');$('#login').hidden=true;$('#app').hidden=false;LG.step=1;route()};
+$('#login').addEventListener('click',e=>{const id=e.target.id;
+ if(id==='lg-demo'){enter();return}
+ if(id==='lg-go'){if(!val('lg-u')||!val('lg-p')){toast('نام کاربری و رمز را وارد کن');return}LG.step=2;renderLogin()}
+ if(id==='lg-back'){LG.step=1;renderLogin()}
+ if(id==='lg-ok'){const o=val('lg-o').replace(/[۰-۹]/g,x=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(x));if(!/^\d{6}$/.test(o)){toast('کد ۶ رقمی را وارد کن');return}enter()}});
+$('#login').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('#lg-go')||$('#lg-ok');b&&b.click()}});
+window.addEventListener('hashchange',()=>{if(sessionStorage.getItem('adm_in')==='1'){closeSheet();route()}});
+if(sessionStorage.getItem('adm_in')==='1')enter();else showLogin();
+
+
+</script>
+</body>
+</html>

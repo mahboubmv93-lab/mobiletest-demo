@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>موبایل‌تست، سایت خریداران</title>
+<meta name="claude:search" content="نمونهٔ قابل کلیک سایت عمومی خرید موبایل برای مردم، با تیک آبی فروشگاه‌های تأییدشده، گوشی کارکرده، سبد خرید و پرداخت کارت‌به‌کارت یا اسنپ‌پی، با بنر تبلیغاتی بالا، اسلایدر ۶ پوستری و ردیف ۷ فروشگاه برتر، شبیه سایت‌های مقایسهٔ قیمت. خریدار گوشی و لوازم جانبی را جستجو و فیلتر می‌کند، در صفحهٔ هر کالا قیمت همهٔ فروشگاه‌های عضو را با مرتب‌سازی ارزان‌ترین، امتیاز و منطقه می‌بیند و با کلیک روی هر فروشگاه به ویترین اختصاصی آن با آدرس، ساعت کاری و محصولاتش می‌رود. طراحی فارسی راست‌به‌چپ با کارت‌های سفید و سبز تیره.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f8f6,#0b1614);--card:light-dark(#ffffff,#13221f);--ink:light-dark(#10241f,#e7f2ef);--mute:light-dark(#5f7671,#93aaa4);
+--line:light-dark(#e2ece9,#22352f);--deep:#0e4d43;--teal:light-dark(#139a83,#2cc3a8);--mint:light-dark(#dff3ee,#17332d);
+--coral:#f07a5c;--coralbg:light-dark(#fde9e3,#3a221c);--up:light-dark(#c4412b,#ff8a73);--down:light-dark(#0f8a5f,#4fd39c);--sun:#f3c74b;--sunbg:light-dark(#fff6da,#3a3218)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 Vazirmatn,Tahoma,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+input,select{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 10px;min-height:38px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+a{color:var(--teal)}
+h1{font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0;font-weight:800}
+h2{font-size:16px;margin:0 0 10px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sp{justify-content:space-between}
+.url{background:#1d2b28;color:#cfe3de;font-size:12.5px;padding:5px 14px;display:flex;gap:8px;align-items:center;direction:ltr;justify-content:flex-start}
+.url b{color:#fff;font-weight:500}.url span{opacity:.6}
+.hd{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.hd .in{max-width:1280px;margin:auto;padding:10px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#3fd6b8,#139a83);display:grid;place-items:center;font-style:normal;color:#fff}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;border-radius:999px;padding-inline-start:40px;min-height:42px;background:var(--bg)}
+.search svg{position:absolute;right:14px;top:11px;width:20px;height:20px;color:var(--mute)}
+.cats{max-width:1280px;margin:auto;padding:0 16px 8px;display:flex;gap:4px;overflow-x:auto}
+.cats button{border:0;background:none;padding:6px 12px;border-radius:999px;white-space:nowrap;color:var(--mute)}
+.cats button.on,.cats button:hover{background:var(--mint);color:var(--deep);font-weight:700}
+main{max-width:1280px;margin:auto;padding:16px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 6px 24px -16px rgba(14,77,67,.25)}
+.btn{border:0;border-radius:999px;padding:7px 16px;min-height:38px;background:var(--deep);color:#fff;font-weight:700;display:inline-flex;align-items:center;gap:6px;justify-content:center;text-decoration:none;font-size:14px}
+.btn.g{background:var(--mint);color:var(--deep)}.btn.o{background:transparent;border:1px solid var(--line);color:var(--ink)}.btn.c{background:var(--coral)}
+.btn.sm{min-height:32px;padding:4px 12px;font-size:13px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px 12px;min-height:32px;font-size:13px}
+.chip.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--mint);border-radius:999px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:none;border-radius:999px;padding:3px 12px;min-height:30px;font-size:13px;color:var(--deep)}
+.seg button.on{background:var(--deep);color:#fff}
+.tag{font-size:12px;border-radius:999px;padding:1px 9px;display:inline-block;white-space:nowrap}
+.t-dn{background:var(--mint);color:var(--down)}.t-sun{background:var(--sunbg);color:#9a7400}.t-n{background:var(--line);color:var(--mute)}.t-up{background:var(--coralbg);color:var(--up)}
+.mu{color:var(--mute)}.dn{color:var(--down)}.up{color:var(--up)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:12.5px;color:var(--mute)}
+.hero{background:linear-gradient(120deg,var(--deep),#139a83);color:#fff;border-radius:22px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:center;overflow:hidden}
+.hero h1{color:#fff;font-size:clamp(24px,3.4vw,38px)}
+.hero p{opacity:.85;margin:8px 0 14px;max-width:46ch}
+.hero .ph3{display:flex;justify-content:center;gap:10px;align-items:flex-end}
+.stats{display:flex;gap:22px;flex-wrap:wrap}.stats b{display:block;font-size:22px}
+.lay{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px;align-items:start}
+.side{display:flex;flex-direction:column;gap:14px;position:sticky;top:120px}
+.side label{display:flex;align-items:center;gap:8px;padding:3px 0;cursor:pointer}
+.side input[type=checkbox]{min-height:0;width:16px;height:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:12px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;text-align:start;display:flex;flex-direction:column;gap:4px}
+.pc:hover{border-color:var(--teal);box-shadow:0 10px 24px -16px rgba(14,77,67,.4)}
+.pc .im{background:var(--bg);border-radius:14px;height:150px;display:grid;place-items:center;margin-bottom:6px}
+.pc .nm{font-weight:700;font-size:14px}
+.pc .pr{font-weight:800;font-size:16px}
+.dots{display:flex;gap:4px}.dots i{width:12px;height:12px;border-radius:50%;border:1px solid var(--line)}
+.pp{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px}
+.big{background:var(--bg);border-radius:18px;height:300px;display:grid;place-items:center}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.kv div{background:var(--bg);border-radius:12px;padding:8px 12px}.kv b{display:block;font-size:16px}
+.offer{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line)}
+.offer:last-child{border-bottom:0}
+.slogo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;flex:none}
+.stars{color:#e0a800;letter-spacing:1px}
+.cover{border-radius:22px;padding:clamp(18px,3vw,30px);color:#fff;display:flex;gap:16px;align-items:center;flex-wrap:wrap;position:relative;overflow:hidden}
+.cover .slogo{width:84px;height:84px;font-size:36px;border-radius:24px;border:3px solid rgba(255,255,255,.5)}
+.cover h1{color:#fff}
+.link{background:rgba(255,255,255,.15);border-radius:999px;padding:4px 12px;direction:ltr;display:inline-flex;gap:8px;align-items:center;font-size:13px}
+.link button{border:0;background:#fff;color:var(--deep);border-radius:999px;padding:1px 10px;font-size:12px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.info .card{display:flex;gap:10px;align-items:flex-start}
+.info svg{width:22px;height:22px;color:var(--teal);flex:none;margin-top:2px}
+.empty{text-align:center;color:var(--mute);padding:30px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--deep);color:#fff;padding:10px 18px;border-radius:999px;z-index:30;display:none}.toast.on{display:block}
+.crumb{font-size:13px;color:var(--mute)}.crumb a{text-decoration:none}
+footer{background:var(--deep);color:#cfe9e3;margin-top:20px}
+footer .in{max-width:1280px;margin:auto;padding:24px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;font-size:13px}
+footer b{color:#fff;display:block;margin-bottom:6px}
+footer a{color:#9ff0dc;display:block;text-decoration:none}
+
+.topad{display:block;text-decoration:none;color:#fff;background:linear-gradient(90deg,#c4412b,#f07a5c 55%,#f3c74b);overflow:hidden}
+.topad .in{max-width:1280px;margin:auto;height:64px;display:flex;align-items:center;justify-content:center;gap:18px;padding:0 16px;font-weight:800;font-size:clamp(14px,2vw,19px)}
+.topad .pill{background:#fff;color:#c4412b;border-radius:999px;padding:2px 12px;font-size:14px}
+.topad svg{height:56px;flex:none}
+.slider{position:relative;border-radius:22px;overflow:hidden}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:22px}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;height:clamp(200px,28vw,330px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;padding:0 clamp(18px,5vw,64px);color:#fff;text-decoration:none;position:relative;overflow:hidden}
+.slide h2{font-size:clamp(22px,3.6vw,44px);line-height:1.15;margin:0 0 10px;color:#fff}
+.slide p{margin:0 0 16px;opacity:.9;font-size:clamp(13px,1.4vw,16px)}
+.slide .cta{background:#fff;color:#14211e;border-radius:999px;padding:8px 22px;font-weight:700;display:inline-block}
+.slide .art{display:flex;justify-content:center;align-items:flex-end;gap:10px}
+.slide .circ{position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.sbtn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#14211e;font-size:20px;z-index:2}
+.sbtn.r{right:12px}.sbtn.l{left:12px}
+.sdots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.sdots button{width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);padding:0;min-height:0}
+.sdots button.on{width:24px;background:#fff}
+.tops{display:flex;gap:clamp(10px,2vw,28px);justify-content:space-between;overflow-x:auto;padding:4px 2px 8px}
+.tops a{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:var(--ink);min-width:92px;text-align:center;font-size:13px}
+.tops .lg{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:28px;box-shadow:0 8px 18px -10px rgba(0,0,0,.5);position:relative}
+.tops .rk{position:absolute;bottom:-4px;left:-2px;background:var(--sun);color:#14211e;font-size:11px;border-radius:99px;padding:0 7px;font-weight:800}
+@media(max-width:640px){.slide{grid-template-columns:1fr}.slide .art{display:none}.sbtn{display:none}}
+.modal{position:fixed;inset:0;background:rgba(6,30,26,.5);display:none;align-items:flex-start;justify-content:center;padding:24px 12px;overflow:auto;z-index:40}
+.modal.on{display:flex}
+.sheet{background:var(--card);border-radius:22px;width:min(620px,100%);padding:18px;display:flex;flex-direction:column;gap:12px}
+.stp{display:flex;gap:6px}.stp span{flex:1;height:5px;border-radius:9px;background:var(--line)}.stp span.on{background:var(--teal)}
+.f{display:flex;flex-direction:column;gap:4px}.f label,.lbl{font-size:12.5px;color:var(--mute)}
+.f input,.f select,.f textarea{width:100%}
+textarea{font:inherit;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-height:70px;color:inherit}
+.opt{border:2px solid var(--line);border-radius:14px;padding:12px;display:flex;gap:10px;align-items:flex-start;cursor:pointer;text-align:start;background:var(--card);width:100%}
+.opt.on{border-color:var(--teal);background:var(--mint)}.opt[disabled]{opacity:.55;cursor:not-allowed}
+.cartb{position:relative}.cartb b{position:absolute;top:-6px;left:-6px;background:var(--coral);color:#fff;border-radius:99px;font-size:11px;min-width:18px;height:18px;display:grid;place-items:center;padding:0 4px}
+.cartb b[hidden]{display:none}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px}.qty button{border:0;background:none;width:30px;height:30px;font-size:16px}
+.pc .acts{display:flex;gap:6px;margin-top:auto;padding-top:6px}
+.cardno{direction:ltr;font-size:20px;font-weight:800;letter-spacing:1px;text-align:center;background:var(--bg);border-radius:12px;padding:10px}
+.fbtn{display:none}
+@media(max-width:900px){.lay{grid-template-columns:1fr}.side{position:static;display:none}.side.on{display:flex}.fbtn{display:inline-flex}.pp{grid-template-columns:1fr}.big{height:220px}.hero{grid-template-columns:1fr}.hero .ph3{display:none}}
+@media(max-width:640px){.offer{grid-template-columns:1fr 1fr}.offer>div:first-child{grid-column:1/-1}}
+.seg2{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:999px;padding:4px;gap:4px}
+.seg2 button{border:0;background:transparent;border-radius:999px;min-height:40px;font-weight:700;color:var(--mute)}
+.seg2 button.on{background:var(--deep);color:#fff}
+.authf{display:flex;flex-direction:column;gap:10px}
+.lnk{border:0;background:none;color:var(--teal);font-weight:700;padding:6px 0;min-height:36px;cursor:pointer}
+.aerr{background:var(--coralbg,#fde9e3);color:#b23a22;border-radius:12px;padding:8px 12px;font-size:14px}
+.slugin{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--card);direction:ltr;overflow:hidden}
+.slugin span{padding:0 4px 0 12px;color:var(--mute);font-size:14px;white-space:nowrap}
+.slugin input{border:0;flex:1;min-width:0;padding-left:0}
+.codebox{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--mint);border-radius:16px;padding:12px 16px;margin-top:12px}
+.codebox b{font-size:24px;letter-spacing:2px;direction:ltr;color:var(--deep)}.codebox small{color:var(--mute)}
+.codeic{width:22px;height:22px;flex:none;margin-top:2px;color:var(--teal);font-weight:800;font-size:20px;line-height:22px;text-align:center}
+.cartempty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:50px 16px}
+.cartsteps{display:flex;align-items:center;gap:10px;justify-content:center;margin:6px 0 14px;flex-wrap:wrap}
+.cartsteps span{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:14px}.cartsteps span b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--line);font-size:13px}
+.cartsteps span.on{color:var(--ink);font-weight:700}.cartsteps span.on b{background:var(--coral);color:#fff}
+.cartsteps i{width:40px;height:2px;background:var(--line)}
+.cartwrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
+.csum{position:sticky;top:130px;display:flex;flex-direction:column;gap:10px}
+.ctot{border-top:1px dashed var(--line);padding-top:10px;font-size:17px}
+.cpays{display:flex;gap:6px;flex-wrap:wrap}.cpays span{background:var(--bg);border-radius:999px;padding:3px 10px;font-size:12.5px}
+.cshop{display:flex;align-items:center;gap:12px}.cshop .slogo{float:none;margin:0}
+.citem{display:flex;gap:14px;align-items:stretch}
+.cimg{width:120px;flex:none;background:var(--bg);border-radius:14px;display:grid;place-items:center;padding:8px}.cimg.sm{width:100%;height:96px}
+.cinfo{flex:1;display:flex;flex-direction:column;gap:8px}
+.cmeta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute)}.cmeta span{display:inline-flex;align-items:center;gap:5px}
+.cdot{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid var(--line)}
+.cbot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:10px;flex-wrap:wrap}
+.qty2{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:12px;padding:3px}
+.qty2 button{width:34px;height:34px;border:0;border-radius:9px;background:var(--bg);font-size:16px;color:var(--coral);font-weight:800}.qty2 b{min-width:28px;text-align:center}
+.cmore{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.cm{display:flex;flex-direction:column;gap:4px;font-size:13.5px;border:1px solid var(--line);border-radius:14px;padding:8px}
+.mewrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:16px;align-items:start}
+.meside{display:flex;flex-direction:column;gap:12px;position:sticky;top:130px}
+.meuser{display:flex;gap:10px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.meav{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}
+.meside nav{display:flex;flex-direction:column;gap:2px}
+.meside nav a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;color:inherit;text-decoration:none;min-height:44px}
+.meside nav a:hover{background:var(--bg)}.meside nav a.on{background:var(--mint);color:var(--deep);font-weight:700}
+.mebadge{margin-inline-start:auto;background:var(--coral);color:#fff;border-radius:999px;font-size:11.5px;padding:0 8px}
+.memain{display:flex;flex-direction:column;gap:14px}
+.mehero{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(120deg,var(--teal),var(--deep));color:#fff;border-radius:22px;padding:22px}
+.mehero h1{color:#fff}.mehero p{margin:4px 0 0;opacity:.9}
+.mekpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.mekpi a{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:2px}.mekpi span{font-size:22px}.mekpi b{font-size:26px}.mekpi small{color:var(--mute)}
+.mecta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--sunbg)}
+.orow{border-bottom:1px solid var(--line);padding:10px 0}.orow:last-child{border:0}
+.cpf h3{margin:0 0 10px;font-size:15.5px}
+.cpmatch{display:flex;gap:10px;align-items:center;margin-top:10px;background:var(--mint);border-radius:14px;padding:10px}.cpmatch .slogo{float:none;margin:0}
+.reasons{display:flex;flex-wrap:wrap;gap:8px}
+.rsn{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+.rsn.on{border-color:var(--coral);background:var(--coralbg);color:var(--up);font-weight:700}
+@media(max-width:860px){.cartwrap,.mewrap{grid-template-columns:1fr}.csum,.meside{position:static}.meside nav{flex-direction:row;overflow-x:auto}.meside nav a{white-space:nowrap}.citem{flex-direction:column}.cimg{width:100%;height:140px}}
+</style>
+</head>
+<body>
+<div class="url"><span>🔒</span><b id="url">www.mobiletest.ir</b></div>
+<a class="topad" href="#c-audio" title="لینک بنر بالای سایت"><div class="in"><svg viewBox="0 0 120 60"><rect x="8" y="14" width="40" height="40" rx="10" fill="#fff" opacity=".9"/><path d="M28 24a8 8 0 0 1 8 8v8h-4v-8a4 4 0 0 0-8 0v8h-4v-8a8 8 0 0 1 8-8z" fill="#c4412b"/><rect x="56" y="6" width="26" height="50" rx="6" fill="#14211e"/><rect x="59" y="10" width="20" height="40" rx="3" fill="#f3c74b"/><circle cx="100" cy="34" r="14" fill="#fff" opacity=".9"/><text x="100" y="39" font-size="14" text-anchor="middle" fill="#c4412b" font-family="sans-serif" font-weight="700">%</text></svg><span>جشنوارهٔ یلدا: تا ۱۵٪ تخفیف لوازم جانبی</span><span class="pill">مشاهده</span></div></a>
+<header class="hd">
+ <div class="in">
+  <a class="logo" href="#home"><i>م</i>موبایل‌تست</a>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" placeholder="جستجوی گوشی، لوازم جانبی یا فروشگاه" aria-label="جستجو"></label>
+  <select id="city" aria-label="شهر"><option>همهٔ شهرهای استان اصفهان</option><option>اصفهان</option><option>کاشان</option><option>خمینی‌شهر</option><option>نجف‌آباد</option><option>شاهین‌شهر</option><option>شهرضا</option><option>فولادشهر</option><option>بهارستان</option><option>مبارکه</option><option>زرین‌شهر</option><option>سده لنجان</option><option>فلاورجان</option><option>قهدریجان</option><option>درچه</option><option>کلیشاد</option><option>گلپایگان</option><option>خوانسار</option><option>دولت‌آباد</option><option>سمیرم</option><option>دهاقان</option><option>نطنز</option><option>بادرود</option><option>اردستان</option><option>نائین</option><option>کوهپایه</option><option>آران و بیدگل</option><option>تیران</option><option>علویجه</option><option>داران</option><option>فریدون‌شهر</option><option>چادگان</option><option>بوئین و میاندشت</option><option>میمه</option><option>گز</option><option>حبیب‌آباد</option><option>ورزنه</option><option>هرند</option><option>خور</option><option>اژیه</option><option>ابریشم</option><option>باغ‌بهادران</option><option>زواره</option></select>
+  <a class="btn o sm" href="#shops">فروشگاه‌ها</a>
+  <button class="btn sm" id="authbtn">ورود / ثبت‌نام</button>
+  <button class="btn o sm cartb" id="cartbtn" aria-label="سبد خرید">سبد خرید<b id="cartn" hidden>0</b></button>
+ </div>
+ <div class="cats" id="cats"></div>
+</header>
+<main id="view"></main>
+<footer><div class="in">
+ <div><b>موبایل‌تست</b>مقایسهٔ قیمت گوشی و لوازم جانبی در فروشگاه‌های عضو. فقط فروشگاه‌هایی که عضو سایت هستند اینجا نمایش داده می‌شوند.</div>
+ <div><b>برای خریداران</b><a href="#home">همهٔ کالاها</a><a href="#shops">فهرست فروشگاه‌ها</a></div>
+ <div><b>برای فروشندگان</b>فروشگاه دارید؟ با اشتراک پنل فروشندگان، ویترین اختصاصی و لینک خودتان را بگیرید.</div>
+ <div><b>نمونه</b>همهٔ فروشگاه‌ها، قیمت‌ها، امتیازها و آدرس‌های این صفحه نمونه‌اند.</div>
+</div></footer>
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+{
+const fa=n=>Math.round(n).toLocaleString('fa-IR');
+const fd=(n,d=1)=>Number(n).toLocaleString('fa-IR',{maximumFractionDigits:d,minimumFractionDigits:d});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),2000)};
+const IC={pin:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',phone:'<path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',ig:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/>',shield:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>'};
+const ic=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+
+/* ---------- data (sample) ---------- */
+const CHEX={'مشکی':'#24272b','سفید':'#f1f1f1','سبز':'#5fbf8f','بنفش':'#a184e0','آبی':'#5b8de8','خاکستری':'#8b9199','صورتی':'#f3a9c3','زرد':'#f2c230','طلایی':'#d9b66a','نقره‌ای':'#c9cdd2','نارنجی':'#f08a3c','—':'#bbb'};
+const CATS=[['all','همه'],['phone','گوشی موبایل'],['tablet','تبلت'],['watch','ساعت هوشمند'],['audio','هندزفری و هدفون'],['power','پاوربانک'],['charger','شارژر'],['holder','هولدر'],['flash','فلش و رم'],['console','کنسول بازی'],['parts','قطعات']];
+const RAW=[
+['phone','Samsung','Galaxy A07','۶۴ گیگ · رم ۴',40.8,['مشکی','سبز','بنفش'],'۶.۷ اینچ · باتری ۵۰۰۰'],
+['phone','Samsung','Galaxy A07','۱۲۸ گیگ · رم ۴',46.3,['مشکی','سبز','بنفش'],'۶.۷ اینچ · باتری ۵۰۰۰'],
+['phone','Samsung','Galaxy A17','۱۲۸ گیگ · رم ۶',66.9,['مشکی','آبی','خاکستری'],'۶.۷ اینچ AMOLED · ۵۰ مگاپیکسل'],
+['phone','Samsung','Galaxy A26','۱۲۸ گیگ · رم ۶',92.3,['مشکی','سفید','صورتی'],'۵G · ضدآب IP67'],
+['phone','Samsung','Galaxy A36','۱۲۸ گیگ · رم ۸',104,['مشکی','سفید','بنفش'],'۵G · شارژ ۴۵ وات'],
+['phone','Samsung','Galaxy A56','۲۵۶ گیگ · رم ۸',142,['مشکی','خاکستری','صورتی'],'۵G · بدنهٔ فلزی'],
+['phone','Samsung','Galaxy S25 FE','۲۵۶ گیگ · رم ۸',178,['مشکی','آبی','سفید'],'پرچمدار · ۵G'],
+['phone','Xiaomi','Redmi A7 Pro','۶۴ گیگ · رم ۳',36.9,['مشکی','آبی'],'۶.۸ اینچ · باتری ۵۲۰۰'],
+['phone','Xiaomi','Redmi 15C','۱۲۸ گیگ · رم ۶',51.2,['مشکی','سبز','آبی'],'۶.۹ اینچ · ۹۰ هرتز'],
+['phone','Xiaomi','Redmi Note 15','۲۵۶ گیگ · رم ۸',71.6,['مشکی','بنفش','آبی'],'AMOLED · ۱۰۸ مگاپیکسل'],
+['phone','Xiaomi','Redmi Note 15 Pro','۲۵۶ گیگ · رم ۸',96.4,['مشکی','بنفش','سفید'],'۲۰۰ مگاپیکسل · ضدآب'],
+['phone','Xiaomi','Poco X7 Pro','۵۱۲ گیگ · رم ۱۲',118,['مشکی','زرد','سبز'],'گیمینگ · ۹۰ وات'],
+['phone','Apple','iPhone 16','۱۲۸ گیگ',312,['مشکی','سفید','صورتی'],'A18 · رجیستر شده'],
+['phone','Apple','iPhone 17 Pro','۲۵۶ گیگ',498,['نقره‌ای','آبی','نارنجی'],'A19 Pro · رجیستر شده'],
+['phone','Honor','Honor X7c','۲۵۶ گیگ · رم ۸',58.7,['مشکی','سبز'],'باتری ۶۰۰۰'],
+['phone','Realme','Realme C75','۲۵۶ گیگ · رم ۸',55.1,['مشکی','طلایی'],'ضدآب IP69'],
+['phone','Nokia','Nokia 105','ساده',4.9,['مشکی','آبی'],'دو سیم‌کارت'],
+['tablet','Samsung','Galaxy Tab A9+','۶۴ گیگ',48.5,['خاکستری','نقره‌ای'],'۱۱ اینچ'],
+['tablet','Xiaomi','Redmi Pad 2','۱۲۸ گیگ · رم ۶',52.9,['خاکستری','سبز'],'۱۱ اینچ ۲.۵K'],
+['watch','Samsung','Galaxy Watch 8','۴۴ میلی‌متر',84.5,['مشکی','نقره‌ای'],'سلامت و ورزش'],
+['watch','Xiaomi','Redmi Watch 5','اکتیو',11.9,['مشکی','نقره‌ای'],'باتری ۱۸ روز'],
+['audio','Apple','AirPods 4','ANC',48.2,['سفید'],'نویزگیر'],
+['audio','Samsung','Galaxy Buds 3 FE','',17.8,['مشکی','خاکستری'],'نویزگیر'],
+['audio','Xiaomi','Redmi Buds 6 Active','',2.9,['مشکی','سفید'],'بلوتوث ۵.۴'],
+['power','Anker','PowerCore 20000','۲۰ وات',4.6,['مشکی'],'۲۰۰۰۰ میلی‌آمپر'],
+['power','Xiaomi','Mi Power Bank 20000','۲۲.۵ وات',3.8,['مشکی','سفید'],'۲۰۰۰۰ میلی‌آمپر'],
+['charger','Samsung','شارژر ۲۵ وات سامسونگ','Type-C',1.9,['سفید','مشکی'],'فست شارژ'],
+['charger','UGREEN','UGREEN Nexode 65W','GaN',4.1,['مشکی','سفید'],'سه پورت'],
+['holder','Baseus','هولدر مغناطیسی Baseus','داشبورد',1.2,['مشکی'],''],
+['flash','Samsung','رم Samsung EVO 128GB','microSD',1.05,['سفید'],'کلاس ۱۰'],
+['console','Sony','PlayStation 5 Slim','دیجیتال',338,['سفید'],'۱ ترابایت'],
+['parts','Samsung','LCD Galaxy A15','سرویس‌پک',4.2,['مشکی'],'با نصب'],
+['parts','Apple','باتری iPhone 13','های‌کپی',2.6,['—'],'با نصب']];
+const PRODUCTS=RAW.map((r,i)=>({id:i,cat:r[0],brand:r[1],name:r[2],spec:r[3],base:r[4]*1e6,colors:r[5],feat:r[6],hist:Array.from({length:30},(_,d)=>r[4]*1e6*(1.04-d*0.0012+Math.sin(d/3+i)*0.006))}));
+const SHOPS=[
+['kiateck','موبایل کیاتک','اصفهان','خیابان چهارباغ عباسی، مجتمع تجاری، طبقهٔ دوم، پلاک ۲۱۴','۰۳۱-۵۵۵۰۱۲۳۴','۱۰ تا ۲۰','@kiateck.mobile',4.8,312,'#139a83','نمایندگی رسمی فروش گوشی و لوازم جانبی، با گارانتی معتبر و ارسال فوری در اصفهان.',2017],
+['arya','موبایل آریا','اصفهان','خیابان چهارباغ بالا، پلاک ۱۸','۰۳۱-۵۵۵۰۲۲۱۱','۹:۳۰ تا ۲۱','@aryamobile',4.6,188,'#3b6fd8','فروش گوشی نو و کارکرده با ضمانت تست.',2014],
+['digiphone','دیجی‌فون','نجف‌آباد','خیابان امام، پاساژ مرکزی، واحد ۱۲','۰۳۱-۵۵۵۰۳۳۴۵','۱۰ تا ۱۹:۳۰','@digiphone.ir',4.4,97,'#e0674a','عرضهٔ گوشی‌های سامسونگ و شیائومی با قیمت همکاری.',2019],
+['hamrah-shop','همراه‌شاپ','کاشان','خیابان امیرکبیر، مجتمع نور، طبقهٔ اول','۰۳۱-۵۵۵۰۴۴۱۰','۱۰ تا ۲۱','@hamrahshop',4.7,141,'#8a4fd0','از سال ۱۳۹۲ در کنار شما. تعمیرات تخصصی آیفون در کاشان.',2013],
+['tekland','تک‌لند','خمینی‌شهر','بلوار منتظری، مجتمع تجاری، واحد ۵۰۸','۰۳۱-۵۵۵۰۵۵۶۷','۱۰ تا ۲۲','@tekland',4.5,76,'#c99a12','مرکز لوازم جانبی موبایل در خمینی‌شهر.',2018],
+['parseh','پارسه موبایل','شاهین‌شهر','خیابان عطار، پاساژ مرکزی، طبقهٔ سوم','۰۳۱-۵۵۵۰۶۶۷۸','۹ تا ۱۹','@parsehmobile',4.2,58,'#d64570','فروش عمده و خرده.',2016],
+['fonsara','فون‌سرا','اصفهان','خیابان شیخ صدوق، مجتمع پارک، طبقهٔ دوم','۰۳۱-۵۵۵۰۷۷۸۹','۱۰ تا ۲۱','@fonsara',4.9,233,'#1d8fb0','بهترین قیمت گوشی در اصفهان با ضمانت بازگشت وجه.',2015],
+['kiantel','کیان‌تل','اصفهان','خیابان نظر، مجتمع تجاری، پلاک ۴۰۲','۰۳۱-۵۵۵۰۸۸۹۰','۱۰ تا ۲۰','@kiantel',4.3,64,'#5a7d2a','گوشی، تبلت و کنسول بازی.',2020],
+['setareh','ستاره همراه','شهرضا','خیابان طالقانی، پلاک ۷','۰۳۱-۵۵۵۰۹۹۰۱','۱۰ تا ۲۱:۳۰','@setarehhamrah',4.6,119,'#b5651d','قطعات و تعمیرات موبایل با نصب در محل.',2012],
+['novin','نوین موبایل','فولادشهر','بلوار ولایت، پاساژ مرکزی، واحد ۲۴','۰۳۱-۵۵۵۰۱۱۲۲','۹:۳۰ تا ۲۱','@novinmobile',4.1,39,'#2f9e6e','فروش اقساطی گوشی.',2021]
+].map((s,k)=>({k,slug:s[0],name:s[1],city:s[2],addr:s[3],tel:s[4],hours:s[5],ig:s[6],rate:s[7],votes:s[8],col:s[9],about:s[10],since:s[11]}));
+/* هر فروشگاه حداکثر ۳۰ محصول در ویترین */
+SHOPS.forEach((s,i)=>{s.ver=![5,7,9].includes(i);s.snapp=[0,1,3,6,8].includes(i);s.card='۶۰۳۷-۹۹۱۸-'+String(1000+i*137).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d])+'-۵۶۷۸';s.holder='مالک '+s.name});
+const TICK=(z=18)=>`<svg viewBox="0 0 24 24" width="${z}" height="${z}" style="vertical-align:-3px;flex:none" role="img" aria-label="فروشگاه تأییدشده"><path fill="#1d9bf0" d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.4 13 2.1 9.8l3-1.7.9-3.3 3.4.4z"/><path d="M7.5 12.2l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const tk=s=>s.ver?' '+TICK():'';
+const OFFERS=[];
+SHOPS.forEach(s=>{const ids=[...PRODUCTS.keys()].sort(()=>rnd()-.5).slice(0,14+Math.floor(rnd()*16));
+  ids.forEach(id=>{const p=PRODUCTS[id];const c=p.colors[Math.floor(rnd()*p.colors.length)];OFFERS.push({s:s.k,p:id,c,price:Math.round(p.base*(0.97+rnd()*0.08)/10000)*10000,war:p.cat==='parts'?'ضمانت نصب':rnd()<.7?'گارانتی ۱۸ ماهه':'گارانتی ۶ ماهه',stock:rnd()<.85,day:Math.floor(rnd()*6),used:false})})});
+SHOPS.forEach(s=>{if(rnd()<.6){[12,14,5,9].filter(()=>rnd()<.5).forEach(id=>{const p=PRODUCTS[id];OFFERS.push({s:s.k,p:null,custom:{name:p.name+' '+p.spec.split(' · ')[0],src:id},c:p.colors[0],price:Math.round(p.base*(0.72+rnd()*0.1)/100000)*100000,war:'ضمانت تست ۷ روزه',stock:true,day:Math.floor(rnd()*6),used:true,batt:80+Math.floor(rnd()*19),cond:['در حد نو','خیلی خوب','خوب'][Math.floor(rnd()*3)]})})}});
+[[0,'قاب سیلیکونی اورجینال A56','مشکی',450000],[0,'گلس سرامیکی ضدضربه','—',180000],[3,'تعویض باتری آیفون با نصب','—',2900000],[4,'کابل شارژ Type-C دو متری','سفید',220000],[6,'کیف چرمی دست‌دوز','قهوه‌ای',950000],[8,'تعویض ال‌سی‌دی سامسونگ A سری','—',4600000]].forEach(c=>OFFERS.push({s:c[0],p:null,custom:{name:c[1]},c:c[2],price:c[3],war:'ضمانت فروشگاه',stock:true,day:1,used:false}));
+OFFERS.forEach((o,i)=>o.k=i);
+/* کالاهایی که فروشنده فاکتورشان را زده: تا وقتی خودش حذف کند «فروخته شد» می‌مانند */
+SHOPS.forEach(s=>{const mine=OFFERS.filter(o=>o.s===s.k);[mine[1],mine.find(o=>o.used)].forEach(o=>{if(o&&(s.k===0||rnd()<.4)){o.sold=true;o.stock=false}})});
+const offersOf=id=>OFFERS.filter(o=>o.p===id);
+const newOf=id=>offersOf(id).filter(o=>!o.used&&!o.sold);
+const minOf=id=>{const o=newOf(id);return o.length?Math.min(...o.map(x=>x.price)):0};
+const shopBy=slug=>SHOPS.find(s=>s.slug===slug);
+
+/* ---------- drawings ---------- */
+const phoneSvg=(p,c,h=130)=>{const col=CHEX[c]||'#999';const w=h*0.5;
+  if(p.cat==='phone')return`<svg viewBox="0 0 100 200" height="${h}" width="${w}"><defs><linearGradient id="g${p.id}${h}" x1="0" x2="1"><stop offset="0" stop-color="${col}"/><stop offset="1" stop-color="${col}" stop-opacity=".75"/></linearGradient></defs><rect x="6" y="4" width="88" height="192" rx="16" fill="url(#g${p.id}${h})" stroke="rgba(0,0,0,.25)"/><rect x="14" y="14" width="34" height="${p.brand==='Apple'?36:48}" rx="10" fill="rgba(0,0,0,.18)"/><circle cx="25" cy="26" r="7" fill="#1b1f22" stroke="#555"/><circle cx="25" cy="${p.brand==='Apple'?40:44}" r="7" fill="#1b1f22" stroke="#555"/>${p.brand!=='Apple'?`<circle cx="38" cy="26" r="3" fill="#ffe9a8"/>`:''}<text x="50" y="178" font-size="11" text-anchor="middle" fill="rgba(0,0,0,.35)" font-family="sans-serif">${esc(p.brand)}</text></svg>`;
+  if(p.cat==='tablet')return`<svg viewBox="0 0 160 200" height="${h}"><rect x="6" y="6" width="148" height="188" rx="14" fill="${col}" stroke="rgba(0,0,0,.25)"/><rect x="16" y="16" width="128" height="168" rx="6" fill="#1b2a2e"/><path d="M16 120l50-40 40 30 38-26v100H16z" fill="#2c6e63" opacity=".6"/></svg>`;
+  if(p.cat==='watch')return`<svg viewBox="0 0 100 200" height="${h}"><rect x="32" y="4" width="36" height="192" rx="12" fill="${col}" opacity=".7"/><rect x="18" y="60" width="64" height="80" rx="20" fill="#222"/><rect x="25" y="67" width="50" height="66" rx="15" fill="#0e4d43"/><text x="50" y="106" font-size="16" text-anchor="middle" fill="#fff" font-family="sans-serif">10:09</text></svg>`;
+  if(p.cat==='audio')return`<svg viewBox="0 0 140 140" height="${h*0.8}"><rect x="20" y="40" width="100" height="80" rx="30" fill="${col}" stroke="rgba(0,0,0,.2)"/><line x1="20" y1="72" x2="120" y2="72" stroke="rgba(0,0,0,.15)"/><circle cx="70" cy="95" r="4" fill="#6c6"/></svg>`;
+  if(p.cat==='console')return`<svg viewBox="0 0 120 200" height="${h}"><path d="M30 6h40l20 188H22z" fill="#f4f4f4" stroke="#bbb"/><path d="M50 6h20l-4 188H44z" fill="#1b1f22"/></svg>`;
+  return`<svg viewBox="0 0 140 140" height="${h*0.75}"><rect x="30" y="20" width="80" height="100" rx="16" fill="${col}" stroke="rgba(0,0,0,.2)"/><rect x="58" y="6" width="24" height="18" rx="4" fill="#999"/><path d="M62 60l14-16-4 14h10l-14 18 4-16z" fill="${col==='#24272b'?'#f3c74b':'#0e4d43'}"/></svg>`};
+const stars=r=>'★'.repeat(Math.round(r))+'☆'.repeat(5-Math.round(r));
+
+/* ---------- state ---------- */
+const S={cat:'all',q:'',sort:'pop',brands:[],max:0,city:'همهٔ شهرهای استان اصفهان',oSort:'cheap',oColor:'all',oCond:'all',oStock:false,oWar:false,sq:'',sCat:'all',filt:false};
+const setUrl=u=>$('#url').textContent='www.mobiletest.ir'+u;
+$('#cats').innerHTML=CATS.map(c=>`<button data-cat="${c[0]}">${c[1]}</button>`).join('');
+const markCats=()=>document.querySelectorAll('#cats button').forEach(b=>b.classList.toggle('on',b.dataset.cat===S.cat));
+
+
+const POSTERS=[
+ {t:'گلکسی A56 رسید',d:'قیمت همهٔ فروشگاه‌های عضو را مقایسه کنید',cta:'مقایسهٔ قیمت',href:'#p-5',bg:'linear-gradient(120deg,#0e4d43,#139a83)',art:[5,'صورتی',5,'مشکی']},
+ {t:'آیفون ۱۷ پرو، رجیستر شده',d:'از معتبرترین فروشگاه‌ها با گارانتی',cta:'مشاهده',href:'#p-13',bg:'linear-gradient(120deg,#1d2b3a,#3b4c63)',art:[13,'نارنجی',13,'آبی']},
+ {t:'هندزفری و هدفون',d:'تا ۱۵٪ ارزان‌تر در جشنوارهٔ یلدا',cta:'خرید لوازم جانبی',href:'#c-audio',bg:'linear-gradient(120deg,#c4412b,#f07a5c)',art:[21,'سفید',22,'مشکی']},
+ {t:'ویترین موبایل کیاتک',d:'پاساژ علاءالدین · ارسال فوری در اصفهان',cta:'دیدن فروشگاه',href:'#kiateck',bg:'linear-gradient(120deg,#139a83,#3fd6b8)',art:[9,'بنفش',11,'زرد']},
+ {t:'خرید اقساطی گوشی',d:'در فروشگاه‌های عضو با پیش‌پرداخت کم',cta:'فروشگاه‌های اقساطی',href:'#novin',bg:'linear-gradient(120deg,#5b3fb0,#8a4fd0)',art:[2,'آبی',3,'سفید']},
+ {t:'پلی‌استیشن ۵ اسلیم',d:'ارزان‌ترین قیمت روز در یک نگاه',cta:'مقایسهٔ قیمت',href:'#p-30',bg:'linear-gradient(120deg,#14211e,#2a3c38)',art:[30,'سفید']}];
+let sIdx=0,sTimer=null;
+const slider=()=>`<div class="slider" id="slider"><div class="slides" id="slides">${POSTERS.map((p,i)=>`<a class="slide" href="${p.href}" style="background:${p.bg}" aria-label="${esc(p.t)}"><span class="circ" style="width:340px;height:340px;left:-80px;top:-120px"></span><span class="circ" style="width:180px;height:180px;left:28%;bottom:-90px"></span><div style="position:relative"><h2>${esc(p.t)}</h2><p>${esc(p.d)}</p><span class="cta">${esc(p.cta)}</span></div><div class="art">${p.art.length>2?phoneSvg(PRODUCTS[p.art[2]],p.art[3],150):''}${phoneSvg(PRODUCTS[p.art[0]],p.art[1],210)}</div></a>`).join('')}</div>
+ <button class="sbtn r" data-sl="-1" aria-label="قبلی">›</button><button class="sbtn l" data-sl="1" aria-label="بعدی">‹</button>
+ <div class="sdots">${POSTERS.map((_,i)=>`<button data-sd="${i}" class="${i===sIdx?'on':''}" aria-label="پوستر ${fa(i+1)}"></button>`).join('')}</div></div>`;
+const topShops=()=>`<section class="card"><div class="bar sp" style="margin-bottom:10px"><h2 style="margin:0">فروشگاه‌های برتر</h2><a href="#shops" style="font-size:13px">همهٔ فروشگاه‌ها ›</a></div><div class="tops">${[...SHOPS].sort((a,b)=>b.rate-a.rate).slice(0,7).map((s,i)=>`<a href="#${s.slug}"><span class="lg" style="background:${s.col}">${esc(s.name.replace('موبایل ','')[0])}<span class="rk">${fa(i+1)}</span></span><b>${esc(s.name)}${s.ver?' '+TICK(15):''}</b><span class="note"><span class="stars">★</span> ${fd(s.rate)} · ${esc(s.city)}</span></a>`).join('')}</div></section>`;
+const goSlide=i=>{const el=$('#slides');if(!el)return;sIdx=(i+POSTERS.length)%POSTERS.length;el.scrollTo({left:-sIdx*el.clientWidth,behavior:'smooth'});document.querySelectorAll('.sdots button').forEach((b,k)=>b.classList.toggle('on',k===sIdx))};
+const startAuto=()=>{clearInterval(sTimer);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;sTimer=setInterval(()=>{if($('#slides'))goSlide(sIdx+1)},5000)};
+/* ---------- home ---------- */
+const cityOK=o=>S.city==='همهٔ شهرهای استان اصفهان'||SHOPS[o.s].city===S.city;
+const home=()=>{setUrl('/');
+  let list=PRODUCTS.filter(p=>(S.cat==='all'||p.cat===S.cat)&&(!S.brands.length||S.brands.includes(p.brand))&&(!S.q||(p.name+p.brand+p.spec).toLowerCase().includes(S.q.toLowerCase())));
+  list=list.map(p=>{const o=newOf(p.id).filter(cityOK);return{p,u:false,n:o.length,min:o.length?Math.min(...o.map(x=>x.price)):0}}).filter(x=>x.n&&(!S.max||x.min<=S.max*1e6));
+  const so={pop:(a,b)=>b.n-a.n,cheap:(a,b)=>a.min-b.min,exp:(a,b)=>b.min-a.min,new:(a,b)=>b.p.id-a.p.id};list.sort(so[S.sort]);
+  const brands=[...new Set(PRODUCTS.filter(p=>S.cat==='all'||p.cat===S.cat).map(p=>p.brand))];
+  const hero=S.cat==='all'&&!S.q?slider()+topShops():'';
+  return`${hero}<div class="lay"><aside class="side card ${S.filt?'on':''}" id="side">
+   <div><h2>برند</h2>${brands.map(b=>`<label><input type="checkbox" data-br="${esc(b)}" ${S.brands.includes(b)?'checked':''}>${esc(b)}</label>`).join('')}</div>
+   <div><h2>حداکثر قیمت</h2><select id="max" style="width:100%"><option value="0">بدون محدودیت</option>${[10,50,80,120,200,350].map(v=>`<option value="${v}" ${S.max===v?'selected':''}>تا ${fa(v)} میلیون تومان</option>`).join('')}</select></div>
+   ${S.brands.length||S.max?'<button class="btn o sm" data-act="clear">پاک کردن فیلترها</button>':''}</aside>
+  <section style="display:flex;flex-direction:column;gap:12px"><div class="bar sp"><div class="bar"><button class="btn o sm fbtn" data-act="filt">فیلترها</button><b>${S.q?'نتایج «'+esc(S.q)+'»':CATS.find(c=>c[0]===S.cat)[1]}</b><span class="mu">${fa(list.length)} کالا</span></div>
+   <div class="seg">${[['pop','پرفروشگاه‌ترین'],['cheap','ارزان‌ترین'],['exp','گران‌ترین'],['new','جدیدترین']].map(o=>`<button data-sort="${o[0]}" class="${S.sort===o[0]?'on':''}">${o[1]}</button>`).join('')}</div></div>
+   ${list.length?`<div class="grid">${list.map(x=>`<a class="pc" href="#p-${x.p.id}" style="text-decoration:none;color:inherit"><div class="im">${phoneSvg(x.p,x.p.colors[0])}</div><span class="nm">${esc(x.p.name)}</span><span class="mu" style="font-size:12.5px">${esc(x.p.spec)}</span><div class="dots">${x.p.colors.map(c=>`<i style="background:${CHEX[c]||'#bbb'}" title="${esc(c)}"></i>`).join('')}</div><span class="mu" style="font-size:12.5px">از</span><span class="pr num">${fa(x.min)} <small style="font-weight:400">تومان</small></span><span class="bar" style="gap:4px"><span class="tag t-dn">در ${fa(x.n)} فروشگاه</span>${x.u?'<span class="tag t-sun">کارکرده هم دارد</span>':''}</span></a>`).join('')}</div>`:'<div class="card empty">کالایی با این فیلتر پیدا نشد</div>'}
+  </section></div>`};
+
+/* ---------- product ---------- */
+const product=id=>{const p=PRODUCTS[id];if(!p)return home();setUrl('/product/'+id);
+  let o=offersOf(id).filter(cityOK).filter(x=>(S.oColor==='all'||x.c===S.oColor)&&(!S.oStock||x.stock)&&(!S.oWar||x.war.includes('۱۸'))&&(S.oCond==='all'||(S.oCond==='used')===x.used));
+  const so={cheap:(a,b)=>a.price-b.price,rate:(a,b)=>SHOPS[b.s].rate-SHOPS[a.s].rate,new:(a,b)=>a.day-b.day};o.sort(so[S.oSort]);
+  const all=newOf(id);const mn=Math.min(...all.map(x=>x.price)),avg=all.reduce((a,b)=>a+b.price,0)/all.length;
+  const h=p.hist,hm=Math.min(...h),hx=Math.max(...h);const pts=h.map((v,i)=>`${i/29*300},${70-(v-hm)/(hx-hm||1)*60}`).join(' ');
+  return`<div class="crumb"><a href="#home">خانه</a> › <a href="#home" data-cat="${p.cat}">${CATS.find(c=>c[0]===p.cat)[1]}</a> › ${esc(p.name)}</div>
+  <div class="pp"><div class="card"><div class="big">${phoneSvg(p,S.oColor!=='all'?S.oColor:p.colors[0],230)}</div><div class="chips" style="margin-top:10px;justify-content:center">${p.colors.map(c=>`<button class="chip ${S.oColor===c?'on':''}" data-ocol="${esc(c)}"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${CHEX[c]};margin-inline-end:4px"></span>${esc(c)}</button>`).join('')}</div></div>
+   <div style="display:flex;flex-direction:column;gap:14px"><div class="card"><h1>${esc(p.name)}</h1><div class="mu" style="margin:4px 0 12px">${esc(p.brand)} · ${esc(p.spec)}${p.feat?' · '+esc(p.feat):''}</div>
+    <div class="kv"><div><span class="mu">ارزان‌ترین</span><b class="num dn">${fa(mn)}</b></div><div><span class="mu">میانگین قیمت</span><b class="num">${fa(avg)}</b></div><div><span class="mu">فروشگاه‌ها</span><b>${fa(new Set(all.map(x=>x.s)).size)}</b></div><div><span class="mu">موجود</span><b>${fa(all.filter(x=>x.stock).length)}</b></div></div></div>
+    <div class="card"><div class="bar sp"><h2 style="margin:0">روند قیمت ۳۰ روز</h2><span class="note">کمترین ${fd(hm/1e6)} · بیشترین ${fd(hx/1e6)} میلیون</span></div><svg viewBox="0 0 300 76" style="width:100%;height:90px;direction:ltr" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--teal)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div></div></div>
+  <div class="card"><div class="bar sp" style="margin-bottom:8px"><h2 style="margin:0">قیمت در فروشگاه‌ها <span class="tag t-n">${fa(o.length)}</span></h2>
+    <div class="bar"><div class="seg">${[['cheap','ارزان‌ترین'],['rate','بهترین امتیاز'],['new','تازه‌ترین']].map(x=>`<button data-osort="${x[0]}" class="${S.oSort===x[0]?'on':''}">${x[1]}</button>`).join('')}</div>
+    <label class="chip"><input type="checkbox" id="ostock" ${S.oStock?'checked':''} style="min-height:0"> فقط موجود</label><label class="chip"><input type="checkbox" id="owar" ${S.oWar?'checked':''} style="min-height:0"> گارانتی ۱۸ ماهه</label>${S.oColor!=='all'?`<button class="chip on" data-ocol="all">${esc(S.oColor)} ✕</button>`:''}</div></div>
+   ${o.length?o.map((x,i)=>{const s=SHOPS[x.s];return`<div class="offer"><div class="bar"><a href="#${s.slug}" class="slogo" style="background:${s.col};text-decoration:none">${esc(s.name.replace('موبایل ','')[0])}</a><div><a href="#${s.slug}" style="font-weight:700;color:var(--ink);text-decoration:none">${esc(s.name)}</a>${tk(s)}${x.used?' <span class="tag t-sun">کارکرده</span>':''}${i===0&&S.oSort==='cheap'?' <span class="tag t-sun">ارزان‌ترین</span>':''}<div class="note"><span class="stars">${stars(s.rate)}</span> ${fd(s.rate)} (${fa(s.votes)} نظر) · ${esc(s.city)}</div></div></div>
+    <div><span class="mu">${esc(x.c)}</span><div class="note">${x.used?`باتری ${fa(x.batt)}٪ · ${esc(x.cond)} · `:''}${esc(x.war)}</div></div>
+    <div><b class="num" style="font-size:16px">${fa(x.price)}</b> <small class="mu">تومان</small><div class="note">${x.stock?'<span class="dn">● موجود</span>':'<span class="up">● تماس بگیرید</span>'} · ${x.day?fa(x.day)+' روز پیش':'امروز'}</div></div>
+    <div class="bar" style="gap:6px">${x.stock?`<button class="btn c sm" data-buy="${x.k}">خرید آنلاین</button>`:''}<a class="btn o sm" href="#${s.slug}">فروشگاه</a></div></div>`}).join(''):'<div class="empty">فروشگاهی با این فیلتر پیدا نشد</div>'}
+   <p class="note">فقط فروشگاه‌هایی که عضو موبایل‌تست هستند نمایش داده می‌شوند.</p></div>`};
+
+/* ---------- shop page ---------- */
+const oName=o=>o.custom?o.custom.name:PRODUCTS[o.p].name;const oCat=o=>o.custom?'other':PRODUCTS[o.p].cat;
+const shopPage=s=>{setUrl('/'+s.slug);const mine=OFFERS.filter(o=>o.s===s.k);
+  const cats=[...new Set(mine.map(oCat))];
+  const list=mine.filter(o=>(S.sCat==='all'||(S.sCat==='used'?o.used:oCat(o)===S.sCat))&&(!S.sq||oName(o).toLowerCase().includes(S.sq.toLowerCase())));
+  return`<div class="cover" style="background:linear-gradient(120deg,${s.col},#0e4d43)"><div class="slogo">${esc(s.name.replace('موبایل ','')[0])}</div><div style="flex:1"><h1>${esc(s.name)}${tk(s)}</h1><div style="opacity:.9;margin:4px 0 8px"><span class="stars">${stars(s.rate)}</span> ${fd(s.rate)} از ${fa(s.votes)} نظر · عضو از ${(s.since-621).toLocaleString('fa-IR',{useGrouping:false})} · ${esc(s.city)}</div><span class="link"><span>www.mobiletest.ir/<b>${esc(s.slug)}</b></span><button data-copy="https://www.mobiletest.ir/${esc(s.slug)}">کپی لینک</button></span></div>${s.ver?`<span class="tag" style="background:#fff;color:#1565c0;padding:4px 12px;font-size:13px">${TICK(18)} فروشگاه تأییدشده</span>`:''}</div>
+  <div class="info"><div class="card">${ic('pin')}<div><b>آدرس</b><div>${esc(s.addr)}، ${esc(s.city)}</div></div></div><div class="card">${ic('phone')}<div><b>تلفن</b><div class="num" style="direction:ltr;text-align:right">${esc(s.tel)}</div></div></div><div class="card">${ic('clock')}<div><b>ساعت کاری</b><div>شنبه تا پنجشنبه ${esc(s.hours)}</div></div></div><div class="card">${ic('ig')}<div><b>اینستاگرام</b><div style="direction:ltr;text-align:right">${esc(s.ig)}</div></div></div><div class="card"><span class="codeic" aria-hidden="true">#</span><div><b>کد فروشگاه</b><div class="num" dir="ltr" style="text-align:right">${codeFmt(s.code)}</div></div></div></div>
+  <div class="card"><b>دربارهٔ فروشگاه</b><p style="margin:6px 0 0">${esc(s.about)}</p><div class="bar sp" style="margin-top:10px;border-top:1px solid var(--line);padding-top:10px"><span class="note">مشکلی با این فروشگاه داشتید؟</span><button class="btn o sm" data-cpshop="${esc(s.slug)}">ثبت شکایت</button></div></div>
+  <div class="card"><div class="bar sp" style="margin-bottom:12px"><h2 style="margin:0">محصولات ویترین <span class="tag t-n">${fa(mine.length)} از ۳۰</span></h2><div class="bar"><input id="sq" placeholder="جستجو در این فروشگاه" value="${esc(S.sq)}" style="border-radius:999px"><div class="chips"><button class="chip ${S.sCat==='all'?'on':''}" data-scat="all">همه</button>${cats.map(c=>`<button class="chip ${S.sCat===c?'on':''}" data-scat="${c}">${c==='other'?'سایر':CATS.find(x=>x[0]===c)[1]}</button>`).join('')}${mine.some(o=>o.used)?`<button class="chip ${S.sCat==='used'?'on':''}" data-scat="used">کارکرده</button>`:''}</div></div></div>
+   <div class="grid">${list.map(o=>{const p=o.custom?null:PRODUCTS[o.p];const src=o.custom&&o.custom.src!==undefined?PRODUCTS[o.custom.src]:null;const cheapest=!o.used&&p&&o.price<=minOf(p.id);const img=p?phoneSvg(p,o.c):src?phoneSvg(src,o.c):`<svg viewBox="0 0 140 140" height="100"><rect x="25" y="25" width="90" height="90" rx="20" fill="${s.col}" opacity=".85"/><path d="M50 70h40M70 50v40" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>`;return`<div class="pc" ${o.sold?'style="opacity:.62;filter:grayscale(.7)"':''}>${p?`<a href="#p-${p.id}" class="im" aria-label="${esc(p.name)}">${img}</a>`:`<div class="im">${img}</div>`}<span class="nm">${esc(oName(o))} ${o.used?'<span class="tag t-sun">کارکرده</span>':''}</span><span class="mu" style="font-size:12.5px">${p?esc(p.spec)+' · ':''}${esc(o.c)}${o.used?` · باتری ${fa(o.batt)}٪ · ${esc(o.cond)}`:''}</span><span class="pr num">${fa(o.price)} <small style="font-weight:400">تومان</small></span><span class="note">${esc(o.war)}</span>${cheapest?'<span class="tag t-sun" style="align-self:flex-start">ارزان‌ترین در سایت</span>':''}${o.sold?'<span class="tag" style="align-self:flex-start;background:#f07a5c;color:#fff">فروخته شد</span>':o.stock?'':'<span class="tag t-up" style="align-self:flex-start">ناموجود</span>'}<div class="acts">${o.stock?`<button class="btn c sm" style="flex:1" data-buy="${o.k}">خرید</button>`:''}${p?`<a class="btn o sm" href="#p-${p.id}">مقایسه</a>`:''}</div></div>`}).join('')||'<div class="empty">چیزی پیدا نشد</div>'}</div></div>`};
+
+/* ---------- shops list ---------- */
+const shops=()=>{setUrl('/shops');return`<h1>فروشگاه‌های عضو</h1><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))">${SHOPS.filter(s=>S.city==='همهٔ شهرهای استان اصفهان'||s.city===S.city).map(s=>`<a class="card bar" href="#${s.slug}" style="text-decoration:none;color:inherit;align-items:flex-start"><span class="slogo" style="background:${s.col}">${esc(s.name.replace('موبایل ','')[0])}</span><div style="flex:1"><b>${esc(s.name)}</b>${tk(s)}<div class="note"><span class="stars">${stars(s.rate)}</span> ${fd(s.rate)} · ${esc(s.city)}</div><div class="note">${fa(OFFERS.filter(o=>o.s===s.k).length)} محصول · mobiletest.ir/${esc(s.slug)}</div></div></a>`).join('')}</div>`};
+
+
+/* ---------- cart & checkout ---------- */
+let CART={shop:null,items:[]};
+const CO={step:1,name:'',mob:'',deliv:'send',city:'اصفهان',addr:'',pay:'c2c',rec:'',track:'',code:''};
+const updCart=()=>{const n=CART.items.reduce((a,b)=>a+b.q,0);const b=$('#cartn');b.hidden=!n;b.textContent=fa(n)};
+const addCart=k=>{const o=OFFERS[k];if(CART.shop!==null&&CART.shop!==o.s&&CART.items.length){CART={shop:null,items:[]};toast('سبد فقط از یک فروشگاه پر می‌شود؛ سبد قبلی خالی شد')}CART.shop=o.s;const it=CART.items.find(x=>x.k===k);if(it)it.q++;else CART.items.push({k,q:1});updCart();CO.step=1;if(location.hash==='#cart')route();else location.hash='cart';toast('به سبد خرید اضافه شد')};
+const total=()=>CART.items.reduce((a,x)=>a+OFFERS[x.k].price*x.q,0);
+const closeCO=()=>$('#modal').classList.remove('on');
+const openCO=()=>{if(typeof USER!=='undefined'&&USER){if(!CO.name)CO.name=USER.first+' '+USER.last;if(!CO.mob)CO.mob=USER.mob}renderCO();$('#modal').classList.add('on')};
+const renderCO=()=>{const sh=$('#sheet');if(!CART.items.length&&CO.step<4){sh.innerHTML=`<div class="bar sp"><h2 style="margin:0">سبد خرید</h2><button class="btn o sm" data-co="close">بستن</button></div><div class="empty">سبد خرید خالی است. از ویترین یک فروشگاه یا صفحهٔ کالا «خرید آنلاین» را بزنید.</div>`;return}
+  if(CO.step===4){sh.innerHTML=`<div class="bar sp"><h2 style="margin:0">ثبت شد</h2><button class="btn o sm" data-co="close" aria-label="بستن">✕</button></div><div class="empty" style="color:var(--ink)"><div style="font-size:44px;color:var(--teal)">✓</div><h2>سفارش ${CO.code} ثبت شد</h2><p>${CO.pay==='snapp'?'پرداخت اقساطی شما تأیید شد و فروشنده سفارش را آماده می‌کند.':'فروشنده رسید شما را بررسی می‌کند و نتیجه به موبایلتان پیامک می‌شود.'}</p><p class="note">در نسخهٔ واقعی، پرداخت اسنپ‌پی از درگاه خود اسنپ‌پی انجام می‌شود.</p><button class="btn" data-co="close">باشه</button></div>`;return}
+  const s=SHOPS[CART.shop];const T=total();const st=`<div class="stp">${[1,2,3].map(i=>`<span class="${CO.step>=i?'on':''}"></span>`).join('')}</div>`;
+  const head=`<div class="bar sp"><h2 style="margin:0">${['','سبد خرید','اطلاعات تحویل','پرداخت','ثبت شد'][CO.step]}</h2><button class="btn o sm" data-co="close" aria-label="بستن">✕</button></div>`;
+  const shopLine=`<div class="bar" style="background:var(--bg);border-radius:12px;padding:8px 10px"><span class="slogo" style="background:${s.col};width:34px;height:34px;font-size:14px">${esc(s.name.replace('موبایل ','')[0])}</span><b>${esc(s.name)}</b>${tk(s)}<span class="note" style="margin-inline-start:auto">${esc(s.city)}</span></div>`;
+  let b='';
+  if(CO.step===1)b=`${shopLine}${CART.items.map((x,i)=>{const o=OFFERS[x.k];return`<div class="bar sp" style="border-bottom:1px solid var(--line);padding:8px 0"><div><b>${esc(oName(o))}</b> ${o.used?'<span class="tag t-sun">کارکرده</span>':''}<div class="note">${esc(o.c)} · ${esc(o.war)}</div></div><div class="bar"><span class="qty"><button data-co="inc" data-i="${i}" aria-label="بیشتر">+</button><b>${fa(x.q)}</b><button data-co="dec" data-i="${i}" aria-label="کمتر">−</button></span><b class="num">${fa(o.price*x.q)}</b></div></div>`}).join('')}
+   <div class="bar sp"><b>جمع کل</b><b class="num" style="font-size:18px">${fa(T)} تومان</b></div><div class="bar sp"><a href="#${s.slug}" class="btn o" data-co="close">ادامهٔ خرید از ${esc(s.name)}</a><button class="btn c" data-co="next">ادامه</button></div>`;
+  if(CO.step===2)b=`<div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><div class="f"><label for="co-name">نام و نام خانوادگی</label><input id="co-name" data-cof="name" value="${esc(CO.name)}"></div><div class="f"><label for="co-mob">موبایل</label><input id="co-mob" data-cof="mob" value="${esc(CO.mob)}" inputmode="numeric" placeholder="۰۹۱۲۳۴۵۶۷۸۹" style="direction:ltr;text-align:right"></div></div>
+   <div class="f"><span class="lbl">نحوهٔ تحویل</span><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px"><button class="opt ${CO.deliv==='send'?'on':''}" data-co="deliv" data-v="send"><div><b>ارسال به آدرس</b><div class="note">هزینهٔ ارسال را فروشنده اعلام می‌کند</div></div></button><button class="opt ${CO.deliv==='pickup'?'on':''}" data-co="deliv" data-v="pickup"><div><b>تحویل حضوری</b><div class="note">${esc(s.addr)}</div></div></button></div></div>
+   ${CO.deliv==='send'?`<div class="f"><label for="co-city">شهر</label><select id="co-city" data-cof="city">${[...document.querySelectorAll('#city option')].slice(1).map(o=>`<option ${CO.city===o.textContent?'selected':''}>${o.textContent}</option>`).join('')}</select></div><div class="f"><label for="co-addr">آدرس کامل</label><textarea id="co-addr" data-cof="addr">${esc(CO.addr)}</textarea></div>`:''}
+   <div class="bar sp"><button class="btn o" data-co="back">بازگشت</button><button class="btn c" data-co="next">ادامه به پرداخت</button></div>`;
+  if(CO.step===3)b=`<div class="bar sp"><span>مبلغ قابل پرداخت</span><b class="num" style="font-size:18px">${fa(T)} تومان</b></div>
+   <button class="opt ${CO.pay==='c2c'?'on':''}" data-co="pay" data-v="c2c"><div><b>کارت‌به‌کارت</b><div class="note">مبلغ را مستقیم به کارت فروشگاه واریز کنید و رسید را بفرستید.</div></div></button>
+   <button class="opt ${CO.pay==='snapp'?'on':''}" data-co="pay" data-v="snapp" ${s.snapp?'':'disabled'}><div><b>اسنپ‌پی (اقساطی)</b><div class="note">${s.snapp?`پرداخت در ۴ قسط؛ قسط اول حدود ${fa(T/4)} تومان`:'این فروشگاه اسنپ‌پی را فعال نکرده است'}</div></div></button>
+   ${CO.pay==='c2c'&&!USER?`<div class="card" style="box-shadow:none;background:var(--sunbg);display:flex;flex-direction:column;gap:8px"><b>برای کارت‌به‌کارت وارد حساب شوید</b><span class="note">مشتری‌ها برای پرداخت کارت‌به‌کارت باید با نام، نام خانوادگی، موبایل و رمز ثبت‌نام کنند تا سفارش و رسید به نامشان ثبت شود.</span><div class="bar" style="gap:8px"><button class="btn c sm" data-au2="login">ورود</button><button class="btn o sm" data-au2="register">ثبت‌نام</button></div></div>`:CO.pay==='c2c'?`<div class="card" style="box-shadow:none;display:flex;flex-direction:column;gap:8px"><span class="lbl">شمارهٔ کارت ${esc(s.name)}</span><div class="cardno">${esc(s.card)}</div><div class="bar sp"><span class="note">به نام ${esc(s.holder)}</span><button class="btn g sm" data-co="copycard">کپی شمارهٔ کارت</button></div>
+     <div class="f"><span class="lbl">عکس رسید پرداخت</span><label class="btn o sm" style="position:relative">${CO.rec?'✓ '+esc(CO.rec):'انتخاب عکس رسید'}<input type="file" accept="image/*" id="co-rec" style="position:absolute;inset:0;opacity:0" aria-label="عکس رسید"></label></div>
+     <div class="f"><label for="co-track">یا شمارهٔ پیگیری</label><input id="co-track" data-cof="track" value="${esc(CO.track)}" inputmode="numeric" style="direction:ltr;text-align:right"></div><span class="note">شمارهٔ کارت نمونه است. پول مستقیم به فروشنده می‌رسد و موبایل‌تست آن را نگه نمی‌دارد.</span></div>`:''}
+   <div class="bar sp"><button class="btn o" data-co="back">بازگشت</button><button class="btn c" data-co="submit">${CO.pay==='snapp'?'انتقال به درگاه اسنپ‌پی':'ثبت سفارش و ارسال رسید'}</button></div>`;
+  if(CO.step===4)b=`<div class="empty" style="color:var(--ink)"><div style="font-size:44px">✓</div><h2>سفارش ${CO.code} ثبت شد</h2><p>${CO.pay==='snapp'?'پرداخت اقساطی شما تأیید شد و فروشنده سفارش را آماده می‌کند.':'فروشنده رسید شما را بررسی می‌کند و نتیجه به موبایلتان پیامک می‌شود.'}</p><p class="note">در نسخهٔ واقعی، پرداخت اسنپ‌پی از درگاه خود اسنپ‌پی انجام می‌شود.</p><button class="btn" data-co="close">باشه</button></div>`;
+  sh.innerHTML=head+(CO.step<4?st:'')+b};
+const faNum=v=>v.replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+$('#cartbtn').addEventListener('click',()=>{if(CO.step===4)CO.step=1;location.hash='cart'});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'){closeCO();return}const t=e.target.closest('[data-co]');if(!t)return;const a=t.dataset.co,i=+t.dataset.i;
+  if(a==='close'){closeCO();if(CO.step===4)CO.step=1;route();return}
+  if(a==='inc')CART.items[i].q++;
+  if(a==='dec'){CART.items[i].q--;if(!CART.items[i].q)CART.items.splice(i,1);if(!CART.items.length)CART.shop=null}
+  if(a==='deliv')CO.deliv=t.dataset.v;
+  if(a==='pay'&&!t.disabled)CO.pay=t.dataset.v;
+  if(a==='back'){if(CO.step===2){closeCO();return}CO.step--}
+  if(a==='next'){if(CO.step===2){if(CO.name.trim().length<3){toast('نام را کامل بنویسید');return}if(!/^09\d{9}$/.test(faNum(CO.mob))){toast('شمارهٔ موبایل درست نیست');return}if(CO.deliv==='send'&&CO.addr.trim().length<10){toast('آدرس را کامل بنویسید');return}}CO.step++}
+  if(a==='copycard'){navigator.clipboard?.writeText(SHOPS[CART.shop].card).then(()=>toast('شمارهٔ کارت کپی شد')).catch(()=>toast(SHOPS[CART.shop].card));return}
+  if(a==='submit'){if(CO.pay==='c2c'&&!USER){openAuth('buyer','login','checkout');return}if(CO.pay==='c2c'&&!CO.rec&&!CO.track.trim()){toast('عکس رسید یا شمارهٔ پیگیری را وارد کنید');return}CO.code='MT-'+(10500+Math.floor(Math.random()*400));if(USER){USER.orders=USER.orders||[];USER.orders.unshift({code:CO.code,shop:SHOPS[CART.shop].name,total:total(),pay:CO.pay,t:'امروز'});USERS[USER.mob]=USER;ls('users',USERS);ls('user',USER)}CO.step=4;CART={shop:null,items:[]};CO.rec='';CO.track=''}
+  updCart();renderCO()});
+$('#modal').addEventListener('input',e=>{const f=e.target.dataset.cof;if(f)CO[f]=e.target.value});
+$('#modal').addEventListener('change',e=>{const t=e.target;if(t.dataset.cof)CO[t.dataset.cof]=t.value;if(t.id==='co-rec'&&t.files[0]){CO.rec=t.files[0].name;renderCO()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCO()});
+
+/* ---------- ورود و ثبت‌نام (مشتری و فروشنده) ---------- */
+const SELLER_PANEL='./seller/';
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('mt_'+k));if(v===null)localStorage.removeItem('mt_'+k);else localStorage.setItem('mt_'+k,JSON.stringify(v))}catch(e){return null}};
+let USER=ls('user');const USERS=ls('users')||{};
+const AU={role:'buyer',mode:'login',f:{},next:null,err:''};
+const updAuthBtn=()=>{const b=$('#authbtn');b.textContent=USER?USER.first:'ورود / ثبت‌نام';b.setAttribute('aria-label',USER?'حساب کاربری '+USER.first:'ورود یا ثبت‌نام')};
+const inp=(k,l,type='text',extra='')=>`<div class="f"><label for="au-${k}">${l}</label><input id="au-${k}" data-auf="${k}" type="${type}" value="${esc(AU.f[k]||'')}" ${extra}></div>`;
+const CITYOPTS=()=>[...$('#city').options].slice(1).map(o=>o.value);
+const renderAuth=()=>{const sh=$('#sheet');const R=AU.role,M=AU.mode;
+ const head=`<div class="bar sp"><h2 style="margin:0">${M==='otp'?'کد تأیید':M==='done'?'خوش آمدید':M==='forgot'?'بازیابی رمز':R==='buyer'?(M==='login'?'ورود مشتری':'ثبت‌نام مشتری'):(M==='login'?'ورود فروشنده':'ثبت‌نام فروشنده')}</h2><button class="btn o sm" data-au="close" aria-label="بستن">✕</button></div>`;
+ const tabs=M==='login'||M==='register'?`<div class="seg2"><button data-au="role" data-v="buyer" class="${R==='buyer'?'on':''}">خریدار هستم</button><button data-au="role" data-v="seller" class="${R==='seller'?'on':''}">فروشنده هستم</button></div>`:'';
+ const why=AU.next==='checkout'&&R==='buyer'&&M!=='done'?`<div class="card" style="box-shadow:none;background:var(--sunbg);padding:10px 12px">برای پرداخت کارت‌به‌کارت باید وارد حساب خود شوید یا ثبت‌نام کنید تا سفارش و رسید به نام شما ثبت شود.</div>`:'';
+ let b='';
+ if(M==='login')b=`${inp('mob','شمارهٔ موبایل','tel','inputmode="numeric" autocomplete="username" placeholder="۰۹۱۳…" dir="ltr"')}${inp('pass','رمز عبور','password','autocomplete="current-password" dir="ltr"')}
+  <button class="btn c" data-au="dologin">ورود</button><div class="bar sp"><button class="lnk" data-au="mode" data-v="forgot">رمز را فراموش کرده‌ام</button><button class="lnk" data-au="mode" data-v="register">${R==='buyer'?'حساب ندارید؟ ثبت‌نام':'فروشگاه ندارید؟ ثبت‌نام فروشگاه'}</button></div>`;
+ if(M==='register'&&R==='buyer')b=`<div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">${inp('first','نام','text','autocomplete="given-name"')}${inp('last','نام خانوادگی','text','autocomplete="family-name"')}</div>
+  ${inp('mob','شمارهٔ موبایل','tel','inputmode="numeric" autocomplete="tel" placeholder="۰۹۱۳…" dir="ltr"')}<div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">${inp('pass','رمز عبور (حداقل ۶ حرف)','password','autocomplete="new-password" dir="ltr"')}${inp('pass2','تکرار رمز','password','autocomplete="new-password" dir="ltr"')}</div>
+  <button class="btn c" data-au="doreg">ثبت‌نام و دریافت کد</button><button class="lnk" data-au="mode" data-v="login">حساب دارید؟ ورود</button>`;
+ if(M==='register'&&R==='seller')b=`<div class="grid" style="grid-template-columns:1fr 1fr;gap:10px">${inp('shop','نام فروشگاه','text','placeholder="مثلاً موبایل مهر"')}<div class="f"><label for="au-type">صنف</label><select id="au-type" data-auf="type">${['موبایل‌فروشی','لوازم جانبی','تعمیرات موبایل'].map(x=>`<option ${AU.f.type===x?'selected':''}>${x}</option>`).join('')}</select></div>
+  ${inp('first','نام صاحب فروشگاه','text','autocomplete="given-name"')}${inp('last','نام خانوادگی','text','autocomplete="family-name"')}
+  ${inp('mob','شمارهٔ موبایل','tel','inputmode="numeric" autocomplete="tel" placeholder="۰۹۱۳…" dir="ltr"')}<div class="f"><label for="au-city">شهر</label><select id="au-city" data-auf="city">${CITYOPTS().map(c=>`<option ${AU.f.city===c?'selected':''}>${c}</option>`).join('')}</select></div>
+  ${inp('pass','رمز عبور (حداقل ۶ حرف)','password','autocomplete="new-password" dir="ltr"')}${inp('pass2','تکرار رمز','password','autocomplete="new-password" dir="ltr"')}</div>
+  <div class="f"><label for="au-slug">لینک اختصاصی فروشگاه</label><div class="slugin"><span>www.mobiletest.ir/</span><input id="au-slug" data-auf="slug" value="${esc(AU.f.slug||'')}" placeholder="mehr" dir="ltr"></div><span class="note" id="au-slugmsg">${slugMsg(AU.f.slug||'')}</span></div>
+  <p class="note" style="margin:0">بعد از ثبت‌نام ${'۲'} روز اشتراک آزمایشی رایگان دارید. برای تیک آبی، مدارک را از داخل پنل بفرستید.</p>
+  <button class="btn c" data-au="doreg">ثبت‌نام و دریافت کد</button><button class="lnk" data-au="mode" data-v="login">قبلاً ثبت‌نام کرده‌اید؟ ورود</button>`;
+ if(M==='forgot')b=`${inp('mob','شمارهٔ موبایل','tel','inputmode="numeric" placeholder="۰۹۱۳…" dir="ltr"')}<button class="btn c" data-au="doforgot">ارسال کد بازیابی</button><button class="lnk" data-au="mode" data-v="login">بازگشت به ورود</button>`;
+ if(M==='otp')b=`<p class="note" style="margin:0">کد ۵ رقمی به شمارهٔ <b dir="ltr">${esc(AU.f.mob)}</b> پیامک شد. در این نمونه هر ۵ رقمی قبول است.</p>${inp('otp','کد تأیید','text','inputmode="numeric" maxlength="5" autocomplete="one-time-code" dir="ltr" style="letter-spacing:8px;text-align:center;font-size:22px"')}
+  ${AU.forgot?inp('npass','رمز جدید','password','autocomplete="new-password" dir="ltr"'):''}<button class="btn c" data-au="dootp">تأیید</button><button class="lnk" data-au="resend">ارسال دوباره کد</button>`;
+ if(M==='done')b=R==='buyer'?`<div class="empty" style="color:var(--ink)"><div style="font-size:40px">✓</div><h2>${esc(USER.first)} عزیز، خوش آمدید</h2><p class="note">از این به بعد سفارش‌ها و رسیدهایتان در «حساب من» ثبت می‌شود.</p></div><button class="btn c" data-au="${AU.next==='checkout'?'tocheckout':'close'}">${AU.next==='checkout'?'ادامهٔ پرداخت':'بستن'}</button>`
+  :`<div class="empty" style="color:var(--ink)"><div style="font-size:40px">✓</div><h2>${esc(AU.seller.shop)} ثبت شد</h2><p class="note">اشتراک آزمایشی ۲ روزه فعال شد. ویترین شما در <b dir="ltr">www.mobiletest.ir/${esc(AU.seller.slug)}</b> آماده است.</p><div class="codebox"><span>کد اختصاصی فروشگاه شما</span><b>${codeFmt(AU.seller.code)}</b><small>این کد بر اساس شهر ${esc(AU.seller.city)} ساخته شد و تغییر نمی‌کند.</small></div></div><a class="btn c" href="${SELLER_PANEL}" target="_blank" rel="noopener">ورود به پنل فروشنده</a>`;
+ sh.innerHTML=head+tabs+why+(AU.err?`<div class="aerr" role="alert">${esc(AU.err)}</div>`:'')+`<div class="authf">${b}</div>`;
+ const f=sh.querySelector('.authf input');if(f&&!AU.err)f.focus()};
+const slugMsg=v=>!v?'فقط حروف انگلیسی، عدد و خط تیره':v.length<3?'حداقل ۳ حرف':SHOPS.some(s=>s.slug===v)||(ls('sellers')||{})[v]?'این لینک قبلاً گرفته شده':'✓ این لینک آزاد است';
+const openAuth=(role='buyer',mode='login',next=null)=>{Object.assign(AU,{role,mode,next,after:null,err:'',f:{city:'اصفهان',type:'موبایل‌فروشی'},forgot:false});if(USER){AU.f.mob=USER.mob}renderAuth();$('#modal').classList.add('on')};
+const accountSheet=()=>{const sh=$('#sheet');const O=(USER.orders||[]);sh.innerHTML=`<div class="bar sp"><h2 style="margin:0">حساب من</h2><button class="btn o sm" data-au="close" aria-label="بستن">✕</button></div>
+ <div class="card" style="box-shadow:none"><b>${esc(USER.first)} ${esc(USER.last)}</b><div class="note" dir="ltr" style="text-align:right">${esc(USER.mob)}</div></div>
+ <h3 style="margin:4px 0">سفارش‌های من</h3>${O.length?O.map(o=>`<div class="bar sp" style="border-bottom:1px solid var(--line);padding:8px 0"><div><b>${o.code}</b><div class="note">${esc(o.shop)} · ${o.pay==='c2c'?'کارت‌به‌کارت':'اسنپ‌پی'} · ${o.t}</div></div><div style="text-align:left"><b class="num">${fa(o.total)}</b><div><span class="tag t-sun">${o.pay==='c2c'?'منتظر تأیید رسید':'پرداخت شد'}</span></div></div></div>`).join(''):'<div class="empty">هنوز سفارشی ثبت نکرده‌اید</div>'}
+ <button class="btn o" data-au="logout">خروج از حساب</button>`};
+const afterLogin=()=>{if(AU.next==='checkout')return false;if(AU.after){closeCO();const h=AU.after;AU.after=null;if(location.hash==='#'+h.slice(1))route();else location.hash=h.slice(1);toast('خوش آمدید '+USER.first);return true}if(location.hash.startsWith('#me')){closeCO();route();toast('خوش آمدید '+USER.first);return true}return false};
+const AUTHERR=m=>{AU.err=m;renderAuth()};
+$('#modal').addEventListener('click',e=>{const t=e.target.closest('[data-au]');if(!t)return;const a=t.dataset.au;AU.err='';const F=AU.f;const mob=faNum(F.mob||'').trim();
+ if(a==='close'){closeCO();return}
+ if(a==='role'){AU.role=t.dataset.v;renderAuth();return}
+ if(a==='mode'){AU.mode=t.dataset.v;AU.forgot=false;renderAuth();return}
+ if(a==='logout'){USER=null;ls('user',null);updAuthBtn();closeCO();toast('از حساب خارج شدید');return}
+ if(a==='dologin'){if(!/^09\d{9}$/.test(mob))return AUTHERR('شمارهٔ موبایل درست نیست');if((F.pass||'').length<6)return AUTHERR('رمز عبور را وارد کنید');
+  if(AU.role==='buyer'){const u=USERS[mob];if(!u)return AUTHERR('با این شماره حسابی نیست. اول ثبت‌نام کنید.');USER=u;ls('user',u);updAuthBtn();if(afterLogin())return;AU.mode='done';renderAuth();return}
+  const sl=Object.values(ls('sellers')||{}).find(s=>s.mob===mob);AU.seller=sl||{shop:'موبایل کیاتک',slug:'kiateck',code:SHOPS[0].code,city:'اصفهان'};AU.mode='done';renderAuth();return}
+ if(a==='doreg'){if(!F.first||F.first.trim().length<2)return AUTHERR('نام را بنویسید');if(!F.last||F.last.trim().length<2)return AUTHERR('نام خانوادگی را بنویسید');if(!/^09\d{9}$/.test(mob))return AUTHERR('شمارهٔ موبایل باید ۱۱ رقم و با ۰۹ شروع شود');
+  if((F.pass||'').length<6)return AUTHERR('رمز عبور حداقل ۶ حرف باشد');if(F.pass!==F.pass2)return AUTHERR('تکرار رمز با رمز یکی نیست');
+  if(AU.role==='buyer'&&USERS[mob])return AUTHERR('این شماره قبلاً ثبت‌نام کرده. وارد شوید.');
+  if(AU.role==='seller'){if(!F.shop||F.shop.trim().length<3)return AUTHERR('نام فروشگاه را بنویسید');if(!slugMsg(F.slug||'').startsWith('✓'))return AUTHERR('لینک اختصاصی: '+slugMsg(F.slug||''))}
+  F.mob=mob;AU.mode='otp';renderAuth();return}
+ if(a==='doforgot'){if(!/^09\d{9}$/.test(mob))return AUTHERR('شمارهٔ موبایل درست نیست');F.mob=mob;AU.forgot=true;AU.mode='otp';renderAuth();return}
+ if(a==='resend'){toast('کد دوباره پیامک شد');return}
+ if(a==='dootp'){if(!/^\d{5}$/.test(faNum(F.otp||'')))return AUTHERR('کد ۵ رقمی را وارد کنید');
+  if(AU.forgot){if((F.npass||'').length<6)return AUTHERR('رمز جدید حداقل ۶ حرف باشد');AU.forgot=false;AU.mode='login';F.pass='';F.otp='';toast('رمز تغییر کرد. وارد شوید.');renderAuth();return}
+  if(AU.role==='buyer'){USER={first:F.first.trim(),last:F.last.trim(),mob:F.mob,orders:[]};USERS[F.mob]=USER;ls('users',USERS);ls('user',USER);updAuthBtn();if(afterLogin())return}
+  else{const S2=ls('sellers')||{};AU.seller={code:newShopCode(F.city),shop:F.shop.trim(),slug:F.slug,mob:F.mob,first:F.first.trim(),last:F.last.trim(),type:F.type,city:F.city};S2[F.slug]=AU.seller;ls('sellers',S2)}
+  AU.mode='done';renderAuth();return}
+ if(a==='tocheckout'){if(!CO.name)CO.name=USER.first+' '+USER.last;if(!CO.mob)CO.mob=USER.mob;renderCO();return}});
+$('#modal').addEventListener('input',e=>{const t=e.target;if(!t.dataset.auf)return;let v=t.value;if(t.dataset.auf==='slug'){v=v.toLowerCase().replace(/[^a-z0-9-]/g,'');if(v!==t.value)t.value=v;const m=$('#au-slugmsg');if(m)m.textContent=slugMsg(v)}AU.f[t.dataset.auf]=v});
+$('#modal').addEventListener('change',e=>{const t=e.target;if(t.dataset.auf&&t.tagName==='SELECT')AU.f[t.dataset.auf]=t.value});
+$('#modal').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.auf){const b=$('#sheet').querySelector('.authf .btn.c');b&&b.click()}});
+$('#authbtn').addEventListener('click',()=>{if(USER)location.hash='me';else openAuth()});
+updAuthBtn();
+
+$('#modal').addEventListener('click',e=>{const t=e.target.closest('[data-au2]');if(t)openAuth('buyer',t.dataset.au2,'checkout')});
+
+/* ---------- کد ۱۰ رقمی فروشگاه: ۳۱ (استان اصفهان) + ۲ رقم کد شهر + ۶ رقم تصادفی ---------- */
+const CITYCODES=[...document.querySelectorAll('#city option')].slice(1).map(o=>o.value);
+const cityCode=c=>String(Math.max(0,CITYCODES.indexOf(c))+1).padStart(2,'0');
+const takenCodes=()=>new Set([...SHOPS.map(s=>s.code),...Object.values(ls('sellers')||{}).map(s=>s.code)]);
+const newShopCode=city=>{const T=takenCodes();let c;do{c='31'+cityCode(city)+String(Math.floor(Math.random()*1e6)).padStart(6,'0')}while(T.has(c));return c};
+SHOPS.forEach((s,i)=>{let h=(i+7)*2654435761%1e6;s.code='31'+cityCode(s.city)+String(Math.floor(h)).padStart(6,'0')});
+const faD=v=>String(v).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const codeFmt=c=>faD(c.slice(0,2)+'-'+c.slice(2,4)+'-'+c.slice(4));
+
+/* ---------- صفحهٔ سبد خرید ---------- */
+const oImg=(o,h=96)=>{const p=o.custom?null:PRODUCTS[o.p];const src=o.custom&&o.custom.src!==undefined?PRODUCTS[o.custom.src]:null;return p?phoneSvg(p,o.c,h):src?phoneSvg(src,o.c,h):`<svg viewBox="0 0 140 140" height="${h*.75}"><rect x="25" y="25" width="90" height="90" rx="20" fill="${SHOPS[o.s].col}" opacity=".85"/><path d="M50 70h40M70 50v40" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>`};
+const cartPage=()=>{setUrl('/cart');
+ if(!CART.items.length)return`<div class="cartempty"><svg viewBox="0 0 120 100" width="150" aria-hidden="true"><rect x="10" y="80" width="100" height="6" rx="3" fill="var(--line)"/><path d="M22 18h12l10 46h46l10-32H40" fill="none" stroke="var(--teal)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="74" r="6" fill="var(--coral)"/><circle cx="84" cy="74" r="6" fill="var(--coral)"/></svg><h1>سبد خرید شما خالی است</h1><p class="note">از ویترین فروشگاه‌های عضو، گوشی و لوازم جانبی را با بهترین قیمت پیدا کنید.</p><a class="btn c" href="#home">شروع خرید</a></div>`;
+ const s=SHOPS[CART.shop];const T=total();const n=CART.items.reduce((a,x)=>a+x.q,0);const more=OFFERS.filter(o=>o.s===s.k&&o.stock&&!o.sold&&!CART.items.some(x=>x.k===o.k)).slice(0,4);
+ return`<div class="cartsteps"><span class="on"><b>۱</b>سبد خرید</span><i></i><span><b>۲</b>اطلاعات تحویل</span><i></i><span><b>۳</b>پرداخت</span></div>
+ <div class="cartwrap"><div style="display:flex;flex-direction:column;gap:12px">
+  <div class="card cshop"><span class="slogo" style="background:${s.col}">${esc(s.name.replace('موبایل ','')[0])}</span><div style="flex:1"><b>${esc(s.name)}</b>${tk(s)}<div class="note">${esc(s.city)} · <span class="stars">${stars(s.rate)}</span> ${fd(s.rate)} · کد فروشگاه ${codeFmt(s.code)}</div></div><a class="btn o sm" href="#${s.slug}">ویترین</a></div>
+  ${CART.items.map((x,i)=>{const o=OFFERS[x.k];return`<div class="card citem"><div class="cimg">${oImg(o)}</div><div class="cinfo"><b>${esc(oName(o))}</b> ${o.used?'<span class="tag t-sun">کارکرده</span>':''}
+   <div class="cmeta"><span><i class="cdot" style="background:${CHEX[o.c]||'#999'}"></i>${esc(o.c)}</span><span>🛡 ${esc(o.war)}</span>${o.used?`<span>باتری ${fa(o.batt)}٪</span>`:''}<span>🚚 ارسال توسط فروشنده</span></div>
+   <div class="cbot"><div class="qty2"><button data-ct="inc" data-i="${i}" aria-label="افزایش">+</button><b>${fa(x.q)}</b><button data-ct="${x.q>1?'dec':'del'}" data-i="${i}" aria-label="${x.q>1?'کاهش':'حذف'}">${x.q>1?'−':'🗑'}</button></div><div style="text-align:left"><b class="num" style="font-size:18px">${fa(o.price*x.q)}</b> <small>تومان</small>${x.q>1?`<div class="note">هر عدد ${fa(o.price)}</div>`:''}</div></div></div></div>`}).join('')}
+  ${more.length?`<div class="card"><h3 style="margin:0 0 10px">از همین فروشگاه</h3><div class="cmore">${more.map(o=>`<div class="cm"><div class="cimg sm">${oImg(o,70)}</div><b>${esc(oName(o))}</b><span class="num">${fa(o.price)}</span><button class="btn o sm" data-buy="${o.k}">+ افزودن</button></div>`).join('')}</div></div>`:''}</div>
+ <aside class="card csum"><h2 style="margin:0">خلاصهٔ سفارش</h2>
+  <div class="bar sp"><span class="note">قیمت کالاها (${fa(n)})</span><span class="num">${fa(T)}</span></div>
+  <div class="bar sp"><span class="note">هزینهٔ ارسال</span><span>با هماهنگی فروشنده</span></div>
+  <div class="bar sp ctot"><b>جمع سبد خرید</b><b class="num">${fa(T)} <small>تومان</small></b></div>
+  <button class="btn c" data-ct="checkout" style="width:100%">ادامهٔ خرید</button>
+  <div class="cpays"><span>💳 کارت‌به‌کارت</span>${s.snapp?'<span>🟢 اسنپ‌پی (۴ قسط)</span>':''}</div>
+  <p class="note" style="margin:0">پول مستقیم به حساب فروشگاه واریز می‌شود و سفارش در «حساب من» ثبت می‌شود.</p>
+  <button class="lnk" data-ct="clear">خالی کردن سبد</button></aside></div>`};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-ct]');if(!t)return;const a=t.dataset.ct,i=+t.dataset.i;
+ if(a==='inc')CART.items[i].q++;if(a==='dec')CART.items[i].q--;if(a==='del'){CART.items.splice(i,1);toast('از سبد حذف شد')}
+ if(a==='clear')CART.items=[];if(!CART.items.length)CART.shop=null;
+ if(a==='checkout'){CO.step=2;openCO();return}
+ updCart();route()});
+
+/* ---------- پنل مشتری ---------- */
+const REASONS=['کالا بعد از پرداخت ارسال نشد','فروشگاه فاکتور نمی‌دهد','قیمت در مغازه با قیمت سایت فرق داشت','کالا با مشخصات اعلام‌شده فرق داشت','کالا تقلبی یا غیراصل بود','گارانتی را قبول نمی‌کند','مرجوعی یا برگشت پول انجام نشد','برخورد نامناسب فروشنده','متن دلخواه'];
+const NOINV='فروشگاه فاکتور نمی‌دهد';
+const normCode=v=>faNum(String(v||'')).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g,'');
+let CP={shop:'',addr:'',code:'',bought:'',inv:'',reason:'',text:'',err:''};
+const CPST={new:['ثبت شد','t-sun'],review:['در حال بررسی','t-sun'],answered:['پاسخ داده شد','t-dn'],closed:['بسته شد','t-n']};
+const meNav=[['','پیشخوان','🏠'],['orders','سفارش‌های من','📦'],['complaints','شکایت‌ها','📣'],['profile','حساب کاربری','👤']];
+const mePage=sub=>{setUrl('/me'+(sub?'/'+sub:''));if(!USER){setTimeout(()=>openAuth('buyer','login'),0);return`<div class="cartempty"><h1>برای دیدن حساب، وارد شوید</h1><button class="btn c" data-au2b="login">ورود / ثبت‌نام</button></div>`}
+ const O=USER.orders||[],C=USER.complaints||[];const tab=sub==='new'?'complaints':sub||'';let b='';
+ if(!sub)b=`<div class="mehero"><div><h1>سلام ${esc(USER.first)} 👋</h1><p>از این‌جا سفارش‌ها و شکایت‌هایتان را پیگیری کنید.</p></div><a class="btn c" href="#home">ادامهٔ خرید</a></div>
+  <div class="mekpi"><a href="#me/orders" class="card"><span>📦</span><b>${fa(O.length)}</b><small>سفارش</small></a><a href="#me/orders" class="card"><span>⏳</span><b>${fa(O.filter(o=>o.pay==='c2c').length)}</b><small>منتظر تأیید رسید</small></a><a href="#me/complaints" class="card"><span>📣</span><b>${fa(C.filter(c=>c.st!=='closed').length)}</b><small>شکایت باز</small></a><a href="#cart" class="card"><span>🛒</span><b>${fa(CART.items.reduce((a,x)=>a+x.q,0))}</b><small>کالا در سبد</small></a></div>
+  <div class="card"><div class="bar sp"><h2 style="margin:0">آخرین سفارش</h2><a href="#me/orders" class="lnk">همه</a></div>${O[0]?orderRow(O[0]):'<div class="empty">هنوز سفارشی ندارید</div>'}</div>
+  <div class="card mecta"><div><b>از فروشگاهی ناراضی هستید؟</b><p class="note" style="margin:4px 0 0">حتی اگر از آن خرید نکرده‌اید، می‌توانید شکایت ثبت کنید. شکایت‌ها را مدیر سایت بررسی می‌کند.</p></div><a class="btn" href="#me/new">ثبت شکایت از فروشگاه</a></div>`;
+ if(sub==='orders')b=`<h1>سفارش‌های من</h1><div class="card">${O.length?O.map(orderRow).join(''):'<div class="empty">هنوز سفارشی ندارید. <a href="#home">شروع خرید</a></div>'}</div>`;
+ if(sub==='complaints')b=`<div class="bar sp"><h1>شکایت‌ها</h1><a class="btn c" href="#me/new">+ شکایت از فروشگاه</a></div>${C.length?C.map(c=>`<div class="card"><div class="bar sp"><div><b>${esc(c.shop)}</b>${c.code?` <span class="note">کد ${codeFmt(c.code)}</span>`:''}<div class="note">${esc(c.reason)} · ${c.t}</div></div>${tag2(CPST[c.st])}</div>${c.text?`<p style="margin:8px 0 0">${esc(c.text)}</p>`:''}<div class="note" style="margin-top:6px">کد پیگیری <b dir="ltr">${c.id}</b> · ${c.bought==='yes'?(c.inv?'فاکتور '+faD(c.inv):'خرید بدون فاکتور'):'بدون خرید'}</div></div>`).join(''):'<div class="card"><div class="empty">شکایتی ثبت نکرده‌اید</div></div>'}`;
+ if(sub==='new')b=complaintForm();
+ if(sub==='profile')b=`<h1>حساب کاربری</h1><div class="card authf" style="max-width:560px"><div class="grid" style="grid-template-columns:1fr 1fr;gap:10px"><div class="f"><label for="pf-f">نام</label><input id="pf-f" data-pf="first" value="${esc(USER.first)}"></div><div class="f"><label for="pf-l">نام خانوادگی</label><input id="pf-l" data-pf="last" value="${esc(USER.last)}"></div></div>
+  <div class="f"><label for="pf-m">شمارهٔ موبایل</label><input id="pf-m" value="${esc(USER.mob)}" disabled dir="ltr"><span class="note">برای تغییر شماره با پشتیبانی تماس بگیرید.</span></div>
+  <div class="f"><label for="pf-a">آدرس پیش‌فرض تحویل</label><textarea id="pf-a" data-pf="addr" style="min-height:80px">${esc(USER.addr||'')}</textarea></div>
+  <div class="bar" style="gap:8px"><button class="btn c" data-me="saveprof">ذخیره</button><button class="btn o" data-me="pass">تغییر رمز</button></div></div>`;
+ return`<div class="mewrap"><aside class="card meside"><div class="meuser"><span class="meav">${esc(USER.first[0])}</span><div><b>${esc(USER.first)} ${esc(USER.last)}</b><div class="note" dir="ltr" style="text-align:right">${esc(USER.mob)}</div></div></div>
+  <nav>${meNav.map(([k,l,i])=>`<a href="#me${k?'/'+k:''}" class="${tab===k?'on':''}"><span aria-hidden="true">${i}</span>${l}${k==='complaints'&&C.filter(c=>c.st!=='closed').length?`<b class="mebadge">${fa(C.filter(c=>c.st!=='closed').length)}</b>`:''}</a>`).join('')}<a href="#cart"><span aria-hidden="true">🛒</span>سبد خرید</a></nav>
+  <button class="btn o sm" data-me="logout" style="margin-top:auto">خروج از حساب</button></aside><div class="memain">${b}</div></div>`};
+const tag2=([t,c])=>`<span class="tag ${c}">${t}</span>`;
+const orderRow=o=>`<div class="bar sp orow"><div><b>${o.code}</b><div class="note">${esc(o.shop)} · ${o.pay==='c2c'?'کارت‌به‌کارت':'اسنپ‌پی'} · ${o.t}</div></div><div style="text-align:left"><b class="num">${fa(o.total)}</b> <small>تومان</small><div>${o.pay==='c2c'?tag2(['منتظر تأیید رسید','t-sun']):tag2(['پرداخت شد','t-dn'])}</div></div></div>`;
+const complaintForm=()=>{const m=SHOPS.find(s=>s.name===CP.shop.trim());const needInv=CP.bought==='yes'&&CP.reason!==NOINV;
+ return`<a href="#me/complaints" class="lnk">→ بازگشت به شکایت‌ها</a><h1>ثبت شکایت از فروشگاه</h1>
+ ${CP.err?`<div class="aerr" role="alert">${esc(CP.err)}</div>`:''}
+ <div class="card cpf"><h3>۱. مشخصات شما <span class="note">(خودکار)</span></h3><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px"><div class="f"><label>نام و نام خانوادگی</label><input value="${esc(USER.first+' '+USER.last)}" disabled></div><div class="f"><label>موبایل</label><input value="${esc(USER.mob)}" disabled dir="ltr"></div></div></div>
+ <div class="card cpf"><h3>۲. مشخصات فروشگاه</h3><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px">
+  <div class="f"><label for="cp-shop">نام فروشگاه</label><input id="cp-shop" data-cp="shop" list="cp-shops" value="${esc(CP.shop)}" placeholder="نام فروشگاه را بنویسید یا انتخاب کنید"><datalist id="cp-shops">${SHOPS.map(s=>`<option value="${esc(s.name)}">`).join('')}</datalist></div>
+  <div class="f"><label for="cp-code">کد ۱۰ رقمی فروشگاه (اگر دارید)</label><div class="bar" style="gap:6px"><input id="cp-code" data-cp="code" value="${esc(CP.code)}" inputmode="numeric" maxlength="14" dir="ltr" placeholder="3101050327" style="flex:1;min-width:0"><button class="btn o" data-me="checkcode">بررسی</button></div><span class="note">با خط تیره یا بدون آن، فارسی یا انگلیسی</span>${CP.codeMsg?`<span class="note" style="color:${CP.codeOk?'var(--down)':'var(--up)'}">${esc(CP.codeMsg)}</span>`:''}</div>
+  <div class="f" style="grid-column:1/-1"><label for="cp-addr">آدرس فروشگاه</label><input id="cp-addr" data-cp="addr" value="${esc(CP.addr)}" placeholder="شهر، خیابان، پاساژ، پلاک"></div></div>
+  ${m&&CP.codeOk!==false?`<div class="cpmatch"><span class="slogo" style="background:${m.col}">${esc(m.name.replace('موبایل ','')[0])}</span><div><b>${esc(m.name)}</b>${tk(m)}<div class="note">عضو سایت · کد ${codeFmt(m.code)} · ${esc(m.city)}</div></div></div>`:CP.shop.trim().length>2?'<p class="note" style="margin:8px 0 0">این فروشگاه عضو سایت نیست یا نامش را کامل ننوشته‌اید. شکایت باز هم ثبت و بررسی می‌شود.</p>':''}</div>
+ <div class="card cpf"><h3>۳. موضوع شکایت</h3><div class="reasons">${REASONS.map(r=>`<button class="rsn ${CP.reason===r?'on':''}" data-me="reason" data-v="${esc(r)}">${esc(r)}</button>`).join('')}</div>
+  <div class="f" style="margin-top:10px"><label for="cp-text">${CP.reason==='متن دلخواه'?'متن شکایت':'توضیح بیشتر (اختیاری)'}</label><textarea id="cp-text" data-cp="text" style="min-height:100px" placeholder="ماجرا را کوتاه و دقیق بنویسید: چه چیزی، چه روزی، چه مبلغی">${esc(CP.text)}</textarea></div></div>
+ <div class="card cpf"><h3>۴. از این فروشگاه خرید کرده‌اید؟</h3><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px"><button class="opt ${CP.bought==='yes'?'on':''}" data-me="bought" data-v="yes"><b>بله، خرید کرده‌ام</b></button><button class="opt ${CP.bought==='no'?'on':''}" data-me="bought" data-v="no"><b>خیر، خرید نکرده‌ام</b></button></div>
+  ${needInv?`<div class="f" style="margin-top:10px"><label for="cp-inv">شمارهٔ فاکتور</label><input id="cp-inv" data-cp="inv" value="${esc(CP.inv)}" inputmode="numeric" dir="ltr" placeholder="مثلاً 1002"><span class="note">شمارهٔ بالای فاکتور فروشگاه. اگر فاکتور نگرفته‌اید، موضوع «${NOINV}» را انتخاب کنید.</span></div>`:CP.bought==='yes'?`<p class="note" style="margin:10px 0 0">چون موضوع شکایت «${NOINV}» است، شمارهٔ فاکتور لازم نیست.</p>`:''}</div>
+ <div class="bar sp"><span class="note">شکایت برای مدیر سایت فرستاده می‌شود و نتیجه به موبایل شما پیامک می‌شود.</span><button class="btn c" data-me="submitcp">ثبت شکایت</button></div>`};
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.cp){CP[t.dataset.cp]=t.value;if(t.dataset.cp==='code'){CP.codeMsg='';CP.codeOk=undefined}if(t.dataset.cp==='shop'){const m=SHOPS.find(s=>s.name===t.value.trim());if(m){CP.addr=m.addr+'، '+m.city;CP.code=m.code;route()}}}
+ if(t.dataset.pf)USER[t.dataset.pf]=t.value});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-me],[data-au2b],[data-cpshop]');if(!t)return;const a=t.dataset.me;
+ if(t.dataset.au2b){openAuth('buyer','login');return}
+ if(t.dataset.cpshop){const s=shopBy(t.dataset.cpshop);CP={shop:s.name,addr:s.addr+'، '+s.city,code:s.code,bought:'',inv:'',reason:'',text:'',err:''};if(!USER){openAuth('buyer','login');AU.after='#me/new';return}location.hash='me/new';return}
+ if(a==='logout'){USER=null;ls('user',null);updAuthBtn();location.hash='home';toast('از حساب خارج شدید');return}
+ if(a==='saveprof'){USERS[USER.mob]=USER;ls('users',USERS);ls('user',USER);updAuthBtn();toast('ذخیره شد');return}
+ if(a==='pass'){toast('کد تغییر رمز به موبایل شما پیامک شد (نمایشی)');return}
+ if(a==='checkcode'){const c=normCode(CP.code);if(c.length!==10){CP.codeOk=false;CP.codeMsg='کد باید ۱۰ رقم باشد';route();return}const m=SHOPS.find(s=>s.code===c)||Object.values(ls('sellers')||{}).find(s=>s.code===c);
+  if(m){CP.shop=m.name||m.shop;CP.addr=m.addr?m.addr+'، '+m.city:m.city||'';CP.code=c;CP.codeOk=true;CP.codeMsg='✓ فروشگاه پیدا شد و در شکایت ثبت شد'}else{CP.codeOk=false;CP.codeMsg='فروشگاهی با این کد پیدا نشد. نام و آدرس را دستی بنویسید.'}route();return}
+ if(a==='reason'){CP.reason=t.dataset.v;CP.err=''}
+ if(a==='bought'){CP.bought=t.dataset.v;CP.err=''}
+ if(a==='submitcp'){const code=normCode(CP.code);
+  CP.err=CP.shop.trim().length<2?'نام فروشگاه را بنویسید':CP.addr.trim().length<5?'آدرس فروشگاه را بنویسید':code&&code.length!==10?'کد فروشگاه باید ۱۰ رقم باشد':!CP.reason?'موضوع شکایت را انتخاب کنید':CP.reason==='متن دلخواه'&&CP.text.trim().length<10?'متن شکایت را بنویسید (حداقل ۱۰ حرف)':!CP.bought?'مشخص کنید از این فروشگاه خرید کرده‌اید یا نه':CP.bought==='yes'&&CP.reason!==NOINV&&!faNum(CP.inv||'').trim()?'شمارهٔ فاکتور را وارد کنید':'';
+  if(CP.err){route();scrollTo(0,0);return}
+  const id='C-'+(40000+Math.floor(Math.random()*9999));USER.complaints=USER.complaints||[];USER.complaints.unshift({id,shop:CP.shop.trim(),addr:CP.addr.trim(),code,reason:CP.reason,text:CP.text.trim(),bought:CP.bought,inv:CP.bought==='yes'&&CP.reason!==NOINV?faNum(CP.inv).trim():'',st:'new',t:'امروز'});
+  USERS[USER.mob]=USER;ls('users',USERS);ls('user',USER);CP={shop:'',addr:'',code:'',bought:'',inv:'',reason:'',text:'',err:''};location.hash='me/complaints';toast('شکایت ثبت شد. کد پیگیری: '+id);return}
+ route()});
+
+/* ---------- router ---------- */
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';let html;
+  if(h==='home')html=home();else if(/^c-/.test(h)&&CATS.some(c=>c[0]===h.slice(2))){S.cat=h.slice(2);html=home()}else if(h==='shops')html=shops();else if(h==='cart')html=cartPage();else if(h==='me'||h.startsWith('me/'))html=mePage(h.slice(3));else if(/^p-\d+$/.test(h))html=product(+h.slice(2));else{const s=shopBy(h);html=s?shopPage(s):home()}
+  $('#view').innerHTML=html;markCats();const el=$('#slides');if(el){sIdx=0;el.addEventListener('scroll',()=>{const k=Math.round(Math.abs(el.scrollLeft)/el.clientWidth);if(k!==sIdx){sIdx=k;document.querySelectorAll('.sdots button').forEach((b,j)=>b.classList.toggle('on',j===sIdx))}},{passive:true});startAuto()}};
+window.addEventListener('hashchange',()=>{S.oColor='all';S.sq='';S.sCat='all';route();scrollTo(0,0)});
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;let re=false;
+  if(d.cat){S.cat=d.cat;S.brands=[];if(location.hash&&location.hash!=='#home'){location.hash='home';return}re=true}
+  if(d.sl){goSlide(sIdx+ +d.sl);startAuto();return}
+  if(d.sd){goSlide(+d.sd);startAuto();return}
+  if(d.sort){S.sort=d.sort;re=true}
+  if(d.ocol){S.oColor=d.ocol;re=true}
+  if(d.osort){S.oSort=d.osort;re=true}
+  if(d.ocond){S.oCond=d.ocond;re=true}
+  if(d.buy){addCart(+d.buy);return}
+  if(d.scat){S.sCat=d.scat;re=true}
+  if(d.copy){navigator.clipboard?.writeText(d.copy).then(()=>toast('لینک کپی شد')).catch(()=>toast(d.copy))}
+  if(d.act==='clear'){S.brands=[];S.max=0;re=true}
+  if(d.act==='filt'){S.filt=!S.filt;re=true}
+  if(re)route()});
+document.addEventListener('change',e=>{const t=e.target;
+  if(t.dataset.br){S.brands=t.checked?[...S.brands,t.dataset.br]:S.brands.filter(b=>b!==t.dataset.br)}
+  else if(t.id==='max')S.max=+t.value;else if(t.id==='ostock')S.oStock=t.checked;else if(t.id==='owar')S.oWar=t.checked;else if(t.id==='city')S.city=t.value;else return;route()});
+$('#q').addEventListener('input',e=>{S.q=e.target.value;if(location.hash&&location.hash!=='#home'){location.hash='home'}else route()});
+document.addEventListener('input',e=>{if(e.target.id==='sq'){S.sq=e.target.value;const pos=e.target.selectionStart;route();const n=$('#sq');n.focus();n.setSelectionRange(pos,pos)}});
+route();
+}
+</script>
+</body>
+</html>
